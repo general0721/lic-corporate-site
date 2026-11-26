@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LINEブロック率の平均は？原因の調べ方と下げる5つの改善策｜株式会社Lic.</title>
+<link rel="canonical" href="https://lic-inc.co.jp/column/line-block-prevention/">
+<meta property="og:site_name" content="株式会社Lic.">
+<meta property="og:locale" content="ja_JP">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://lic-inc.co.jp/#org", "name": "株式会社Lic.", "alternateName": "Lic.", "url": "https://lic-inc.co.jp/", "logo": "https://lic-inc.co.jp/images/favicon.png", "address": {"@type": "PostalAddress", "postalCode": "154-0004", "addressRegion": "東京都", "addressLocality": "世田谷区", "streetAddress": "太子堂4丁目18番15号 TASUKI PRIME SANGENJAYA 3F-3", "addressCountry": "JP"}, "founder": {"@type": "Person", "name": "野田貫太"}, "sameAs": ["https://x.com/licinc_official", "https://www.youtube.com/@lic.inc-official"]}, {"@type": "WebSite", "@id": "https://lic-inc.co.jp/#website", "url": "https://lic-inc.co.jp/", "name": "株式会社Lic.", "inLanguage": "ja", "publisher": {"@id": "https://lic-inc.co.jp/#org"}}]}</script>
+<meta name="description" content="LINE公式アカウントのブロック率の計算方法と平均の目安の扱い方、管理画面で原因を突き止める手順を解説。配信ログの表と、頻度・内容・タイミング・セグメント配信など5つの改善策、急増時の対応手順もまとめました。">
+<meta property="og:title" content="LINEブロック率の平均は？原因の調べ方と下げる5つの改善策｜株式会社Lic.">
+<meta property="og:description" content="LINE公式アカウントのブロック率の計算方法と平均の目安の扱い方、管理画面で原因を突き止める手順を解説。配信ログの表と、頻度・内容・タイミング・セグメント配信など5つの改善策、急増時の対応手順もまとめました。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://lic-inc.co.jp/column/line-block-prevention/">
+<meta property="og:image" content="https://lic-inc.co.jp/images/column/line-block-prevention.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="/images/favicon.png">
+<link rel="apple-touch-icon" href="/images/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css?v=20261126a">
+<link rel="alternate" type="application/rss+xml" title="株式会社Lic. コラム" href="https://lic-inc.co.jp/column/feed.xml"><meta property="article:published_time" content="2026-11-02T09:00:00+09:00"><meta property="article:modified_time" content="2026-11-02T09:00:00+09:00"><meta property="article:section" content="Web広告"><meta property="article:tag" content="LINE公式アカウント"><meta property="article:tag" content="LINE配信"><meta property="article:tag" content="ブロック率"><meta property="article:tag" content="ブロック対策"><meta property="article:tag" content="セグメント配信"><link rel="preload" as="image" href="/images/column/line-block-prevention.webp" fetchpriority="high">
+</head>
+<body>
+
+<header class="header" id="header">
+  <a href="/" class="header__logo" aria-label="株式会社Lic. トップへ"><span class="logo-mark"></span></a>
+  <nav class="gnav" aria-label="メインメニュー"><ul><li><a href="/about/"><span class="flip"><span class="en">About us</span></span></a></li><li><a href="/business/"><span class="flip"><span class="en">Business</span></span></a></li><li><a href="/sustainability/"><span class="flip"><span class="en">Sustainability</span></span></a></li><li><a href="/news/"><span class="flip"><span class="en">News</span></span></a></li><li><a href="/recruit/"><span class="flip"><span class="en">Recruit</span></span></a></li><li><a href="/column/" aria-current="page"><span class="flip"><span class="en">Column</span></span></a></li></ul></nav>
+  <a href="/contact/" class="head-contact">Contact</a>
+  <button class="menu-btn" id="menuBtn" aria-label="メニュー" aria-expanded="false"><i></i><i></i></button>
+</header>
+<div class="drawer" aria-label="メニュー">
+  <ul><li><a href="/about/"><span class="en">About us</span><span class="ja">当社について</span></a></li><li><a href="/business/"><span class="en">Business</span><span class="ja">事業内容</span></a></li><li><a href="/sustainability/"><span class="en">Sustainability</span><span class="ja">サステナビリティ</span></a></li><li><a href="/news/"><span class="en">News</span><span class="ja">ニュース</span></a></li><li><a href="/recruit/"><span class="en">Recruit</span><span class="ja">リクルート</span></a></li><li><a href="/column/"><span class="en">Column</span><span class="ja">コラム</span></a></li></ul>
+  <a href="/contact/" class="btn btn--white">お問い合わせ<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
+</div>
+
+<main>
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "LINEブロック率の平均は？原因の調べ方と下げる5つの改善策", "description": "LINE公式アカウントのブロック率の計算方法と平均の目安の扱い方、管理画面で原因を突き止める手順を解説。配信ログの表と、頻度・内容・タイミング・セグメント配信など5つの改善策、急増時の対応手順もまとめました。", "image": {"@type": "ImageObject", "url": "https://lic-inc.co.jp/images/column/line-block-prevention.jpg", "width": 1200, "height": 630}, "datePublished": "2026-11-02T09:00:00+09:00", "dateModified": "2026-11-02T09:00:00+09:00", "author": {"@type": "Organization", "name": "株式会社Lic. 編集部", "url": "https://lic-inc.co.jp/column/policy/"}, "publisher": {"@type": "Organization", "name": "株式会社Lic.", "url": "https://lic-inc.co.jp/", "logo": {"@type": "ImageObject", "url": "https://lic-inc.co.jp/images/favicon.png"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://lic-inc.co.jp/column/line-block-prevention/"}, "articleSection": "Web広告", "keywords": "LINE公式アカウント,LINE配信,ブロック率,ブロック対策,セグメント配信", "wordCount": 5479, "inLanguage": "ja", "isPartOf": {"@id": "https://lic-inc.co.jp/#website"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "ブロックした人に、もう一度アプローチする方法はありますか？", "acceptedAnswer": {"@type": "Answer", "text": "ブロックした人にはメッセージを届けられません。店頭や広告、SNSなど、LINE以外の接点で改めて友だち追加をしてもらう必要があります。だからこそ、ブロックされる前の設計が重要です。"}}, {"@type": "Question", "name": "誰がブロックしたかは確認できますか？", "acceptedAnswer": {"@type": "Answer", "text": "管理画面の分析で確認できるのは、ブロック数の推移や友だち追加経路ごとのブロック数といった「数」です。個々の友だちを特定して追いかけるより、どの配信のあと、どの経路から来た人のブロックが増えたかを見るほうが、改善につながります。"}}, {"@type": "Question", "name": "ブロック率が高いのは、友だち集めのやり方が悪いのでしょうか？", "acceptedAnswer": {"@type": "Answer", "text": "その可能性はあります。特典だけを強く打ち出して友だちを集めると、特典を使ったあとにブロックされやすくなります。経路ごとのブロックを確認し、特定の入口に偏っていないかを見てみましょう。"}}, {"@type": "Question", "name": "配信頻度を下げたら、売上も下がりませんか？", "acceptedAnswer": {"@type": "Answer", "text": "頻度を下げても、必要な人に絞って質の高い配信を届ければ、反応が上がることは珍しくありません。全員への配信を減らし、反応のよいセグメントへの配信を厚くするなど、総量ではなく配分で考えましょう。"}}]}</script>
+<section class="art-head art-head--c">
+  <div class="wrap">
+    <div class="art-head__meta"><a href="/column/category/ads/" class="card__cat">Web広告</a><time datetime="2026-11-02">公開 2026.11.02</time><span>約10分で読めます</span></div>
+    <h1 class="art-head__title">LINEブロック率の平均は？原因の調べ方と下げる5つの改善策</h1>
+    <p class="art-head__by">株式会社Lic. 編集部</p>
+  </div>
+</section>
+<nav class="crumbs wrap" aria-label="パンくずリスト"><ol><li><a href="/">ホーム</a></li><li><a href="/column/">コラム</a></li><li><a href="/column/category/ads/">Web広告</a></li><li><span aria-current="page">LINEブロック率の平均は？原因の調べ方と下げる5つの改善策</span></li></ol></nav><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://lic-inc.co.jp/"}, {"@type": "ListItem", "position": 2, "name": "コラム", "item": "https://lic-inc.co.jp/column/"}, {"@type": "ListItem", "position": 3, "name": "Web広告", "item": "https://lic-inc.co.jp/column/category/ads/"}, {"@type": "ListItem", "position": 4, "name": "LINEブロック率の平均は？原因の調べ方と下げる5つの改善策"}]}</script>
+<div class="wrap"><figure class="art-hero art-hero--c"><img src="/images/column/line-block-prevention.webp" alt="LINEブロック率の平均は？原因の調べ方と下げる5つの改善策" width="1200" height="630" fetchpriority="high"></figure></div>
+<div class="wrap art">
+  <nav class="art-toc" aria-label="目次">
+    <p class="art-toc__label">Contents ／ 目次</p>
+    <ol><li><a href="#s1">ブロック率の見方</a></li><li><a href="#s2">なぜブロックされるのか</a></li><li><a href="#s3">管理画面で原因を突き止める</a></li><li><a href="#s4">改善策1：友だち追加の時点で期待をそろえる</a></li><li><a href="#s5">改善策2：頻度とタイミングを見直す</a></li><li><a href="#s6">改善策3：内容を「お知らせ」から「役に立つ情報」へ</a></li><li><a href="#s7">改善策4：セグメント配信とステップ配信</a></li><li><a href="#s8">改善策5：配信しないことも選択肢にする</a></li><li><a href="#s9">業種別・配信設計の考え方</a></li><li><a href="#s10">ブロックが急増したときの対応手順</a></li><li><a href="#s11">よくある質問</a></li><li><a href="#s12">まとめ</a></li></ol>
+  </nav>
+  <article class="prose prose--c">
+<p>LINEのブロック率には、LINEヤフーが公式に示す平均値がなく、解説記事でよく見る20〜30%程度という目安も算出の条件はまちまちです。そのためブロック率は、他社と比べるより、どの配信のあとに、どこから来た人が離れたかを見つけるための数字として使います。LINEは通知で気づいてもらいやすいぶん、不要だと感じられた瞬間にブロックされてしまうメディアでもあります。ブロック率の見方、管理画面のデータを使った原因の突き止め方、頻度・内容・タイミング・出し分けの改善策を、診断の順番に沿って解説します。</p>
+<h2 id="s1"><span class="h2__no">01</span><span class="h2__t">ブロック率の見方</span></h2>
+<h3>ブロック率の計算方法</h3>
+<p>一般的には、ブロック率は次のように計算されます。</p>
+<ul class="list"><li>ブロック率＝ブロック数 ÷ 友だち数（累計の友だち追加数）</li></ul>
+<p><a href="/column/line-oa-setup/" class="in-link">LINE公式アカウント</a>の管理画面では、「分析」の「友だち」で、友だち追加数、ターゲットリーチ、ブロック数の推移を確認できます。ターゲットリーチは、メッセージを届けられる友だちの数の目安で、ブロックが増えると減っていきます。</p>
+<h3>「平均ブロック率」に振り回されない</h3>
+<p>ブロック率の平均として、LINE運用ツールを提供する会社の解説記事では「20〜30%程度」という目安がよく紹介されています。ただし、LINEヤフーが公式に平均値や業種別の基準値を示しているわけではなく、各社の数字も算出の条件や根拠がまちまちです。また、ブロック率は業種、友だちの集め方（クーポン目当てか、予約のためか）、運用期間によって大きく変わります。</p>
+<p>他社の数字と比べるより、次の2つを自社の中で追いかけるほうが、改善につながります。</p>
+<ul class="list"><li>配信ごとに、ブロック数がどれだけ増えたか</li><li>友だち追加の経路ごとに、ブロックがどれだけ発生しているか</li></ul>
+<aside class="note"><p class="note__label">Point</p><p>ブロックをゼロにすることはできません。目指すのは「ブロックが急に増えた配信の原因を説明できる状態」をつくることです。原因が説明できれば、次の配信で直せます。</p></aside>
+<h2 id="s2"><span class="h2__no">02</span><span class="h2__t">なぜブロックされるのか</span></h2>
+<p>ブロックが起きる理由は、ほとんどの場合「このアカウントからのメッセージは、自分には必要ない」と感じられたことにあります。</p>
+<div class="tbl"><table><thead><tr><th>原因</th><th>よくある状況</th></tr></thead><tbody><tr><td>量が多い</td><td>配信の頻度が高く、通知がわずらわしい</td></tr><tr><td>関係がない</td><td>自分の属性や興味と関係のない内容が届く</td></tr><tr><td>売り込みばかり</td><td>セールや新商品のお知らせしか届かない</td></tr><tr><td>目的を果たした</td><td>クーポンを使ったので、もう必要ない</td></tr><tr><td>時間が合わない</td><td>深夜や早朝など、生活リズムに合わない時間に届く</td></tr><tr><td>期待と違う</td><td>友だち追加のときに想像していた内容と違う</td></tr></tbody></table></div>
+<h2 id="s3"><span class="h2__no">03</span><span class="h2__t">管理画面で原因を突き止める</span></h2>
+<h3>配信ログをつける</h3>
+<p>ブロックの原因を探るいちばん確実な方法は、配信ごとの記録です。次のような表を用意し、配信のたびに埋めていきましょう。</p>
+<div class="tbl"><table><thead><tr><th>配信日時</th><th>配信対象</th><th>内容のテーマ</th><th>形式</th><th>開封・クリック</th><th>翌日までのブロック増加</th></tr></thead><tbody><tr><td>例：〇月〇日 12時</td><td>全員</td><td>セール告知</td><td>画像</td><td>記入</td><td>記入</td></tr><tr><td>例：〇月〇日 19時</td><td>来店2回以上</td><td>新メニュー紹介</td><td>カード</td><td>記入</td><td>記入</td></tr></tbody></table></div>
+<p>数回分たまると、「全員向けのセール告知のあとにブロックが増える」「夜の配信は少ない」といった傾向が見えてきます。</p>
+<p>配信の種類が少ないうちは、この表だけで十分に原因を追えます。配信の種類や友だち追加の入口が増えると記入の手間も増え、担当者が他の業務と兼務している場合は、配信だけ続いて記録が止まることがよくあります。無理なく埋められる項目に絞ってでも、続けることを優先しましょう。</p>
+<h3>友だち追加経路ごとのブロックを見る</h3>
+<p>分析画面の「友だち追加経路」では、経路ごとの友だち追加数とブロック数を確認できます。見るときは、次の仕様に注意してください。</p>
+<ul class="list"><li>期間は最大90日まで選べ、表示されるブロック数は「その期間中に発生したブロック」の数</li><li>友だちになって90日以上たった人のブロックは、「その他」にまとめて数えられる</li><li>経路ごとの数字は、期間内に20回以上の追加またはブロックがある場合に表示される</li></ul>
+<p>この仕様を踏まえると、経路別のブロックは「追加から間もない時期の離脱」を見るのに向いています。特定の経路だけブロックが多い場合、その入口で約束した内容と、実際に届く配信がずれている可能性があります。入口が広告なら、直す先は配信ではなく、広告の訴求やその手前のLPかもしれません。配信の担当と広告の担当が分かれていると見落としやすい部分なので、広告で何を約束しているかを配信の担当も確認できるようにしておきましょう。</p>
+<h3>原因を絞り込む診断の順番</h3>
+<ul class="list"><li>追加直後にブロックが多い → 友だち追加の理由やあいさつメッセージを見直す</li><li>特定の配信のあとに急増 → その配信の内容・対象・時間を見直す</li><li>じわじわと増え続ける → 配信の頻度と、内容の偏り（売り込みばかりになっていないか）を見直す</li><li>特定の経路だけ多い → その入口での約束と、届く配信のずれを見直す</li></ul>
+<h2 id="s4"><span class="h2__no">04</span><span class="h2__t">改善策1：友だち追加の時点で期待をそろえる</span></h2>
+<p>ブロック対策は、配信の前、友だち追加の瞬間から始まっています。</p>
+<h3>追加の理由と、届く内容を一致させる</h3>
+<p>「クーポン目当て」で追加した人に、クーポンと関係のない配信ばかりが届けば、ブロックにつながります。友だち追加を呼びかけるときには、特典だけでなく「このアカウントから何が届くのか」も伝えておきましょう。</p>
+<h3>あいさつメッセージで頻度を伝える</h3>
+<p>あいさつメッセージで、配信の内容と頻度の目安を伝えておくと、ユーザーは心の準備ができます。「季節のおすすめとお得な情報を、月に2回ほどお届けします」のように、具体的な言葉で伝えるのがポイントです。</p>
+<h2 id="s5"><span class="h2__no">05</span><span class="h2__t">改善策2：頻度とタイミングを見直す</span></h2>
+<h3>頻度に一律の正解はない</h3>
+<p>来店頻度の高い飲食店と、検討期間の長い住宅や高額商材とでは、ちょうどよい頻度が大きく違います。同じアカウントでも、何度も利用している人と、追加したばかりの人とでは受け取り方が違います。配信ログをもとに、自社にとってのちょうどよい頻度を探りましょう。</p>
+<h3>頻度はコストにも関わる</h3>
+<p>メッセージ通数は「配信回数×送った友だちの数」で数えられ、月の無料通数を超えるとプランの見直しや追加料金が必要になります。全員に頻繁に送ると、ブロックのリスクだけでなくコストも増えていきます。必要な人に絞って送ることは、ブロック対策であると同時にコスト対策でもあります。</p>
+<h3>「必要とされる時間」に届ける</h3>
+<p>ランチの案内なら昼前、仕事帰りに寄ってほしいなら夕方、じっくり読んでほしい内容なら夜など、ユーザーがその情報を必要とするタイミングを想像して設定します。深夜や早朝の配信は通知がわずらわしく感じられやすいため避けましょう。</p>
+<h2 id="s6"><span class="h2__no">06</span><span class="h2__t">改善策3：内容を「お知らせ」から「役に立つ情報」へ</span></h2>
+<h3>役立つ情報の中に、案内を織り込む</h3>
+<p>セールや新商品のお知らせは、企業にとっては伝えたい情報でも、受け取る側にとっては開く理由になりません。使い方、選び方のコツ、季節に合わせた提案など、役に立つ情報を中心にして、その中に案内を織り込む構成を意識しましょう。</p>
+<h3>一通一テーマ、一行動</h3>
+<p>一回の配信に情報を詰め込みすぎると、何を伝えたいのかがわかりません。一通につき伝えるテーマは一つ、してほしい行動も一つに絞ります。</p>
+<h3>冒頭の一文で「自分ごと」にする</h3>
+<p>通知やトーク一覧では、メッセージの冒頭が表示されます。ここで「自分に関係がある」と感じてもらえるかが、開封にもブロックにも影響します。冒頭には、受け取る人にとってのメリットや具体的な内容を置きましょう。</p>
+<h3>スマートフォンで見やすい形式にする</h3>
+<p>テキスト、画像、動画、リッチメッセージ、カードタイプメッセージ、クーポンなど、形式は内容に合わせて使い分けます。画像の文字が小さすぎる、情報が多すぎるといった見づらさは逆効果です。配信前に、必ず実機で見え方を確認しましょう。</p>
+<h2 id="s7"><span class="h2__no">07</span><span class="h2__t">改善策4：セグメント配信とステップ配信</span></h2>
+<h3>セグメント配信で「自分に関係ない」をなくす</h3>
+<p>友だち全員に同じ内容を送るのではなく、属性や行動に応じて配信先を絞り込むのがセグメント配信です。</p>
+<ul class="list"><li>友だち追加の経路ごと（店頭・Webサイト・広告など）</li><li>アンケートで回答してもらった興味・関心ごと</li><li>来店や購入の履歴ごと</li><li>過去の配信を開封した人、リンクをクリックした人ごと</li></ul>
+<p>管理画面の性別・年代・地域による絞り込みには、ターゲットリーチが100人以上必要などの条件があります。友だちが少ないうちは、アンケートの回答や配信への反応など、自社で集めた情報をもとに出し分けましょう。</p>
+<h3>ステップ配信で関係を育てる</h3>
+<p><a href="/column/line-step-delivery/" class="in-link">ステップ配信</a>は、友だち追加などをきっかけに、あらかじめ用意したメッセージを順番に自動で届ける機能です。追加直後はアカウントの使い方や基本情報、数日後によくある質問への回答、その後に特典の案内、というように関係が深まる順番で届けることで、いきなり売り込む印象を避けられます。</p>
+<h2 id="s8"><span class="h2__no">08</span><span class="h2__t">改善策5：配信しないことも選択肢にする</span></h2>
+<p>伝えることが特にない週に、「配信の回数を守るため」に送るのは逆効果です。送らない判断も、ブロック対策のひとつです。そのぶん、リッチメニューやショップカード、チャットなど、ユーザーが必要なときに自分から使える機能を充実させておきましょう。</p>
+<h2 id="s9"><span class="h2__no">09</span><span class="h2__t">業種別・配信設計の考え方</span></h2>
+<p>ちょうどよい頻度や内容は業種によって違います。自社に近いものを出発点に、配信ログで調整していきましょう。</p>
+<div class="tbl"><table><thead><tr><th>業種の例</th><th>友だちが求めていること</th><th>配信の軸</th><th>ブロックを招きやすい配信</th></tr></thead><tbody><tr><td>飲食店</td><td>お得な情報、新メニュー</td><td>来店のきっかけになるクーポンや季節の提案</td><td>毎日の一斉配信、遠方の店舗の情報</td></tr><tr><td>美容室・サロン</td><td>予約のしやすさ、ケアの情報</td><td>来店周期に合わせたリマインドとケアのコツ</td><td>来店直後のキャンペーン告知</td></tr><tr><td>EC・D2C</td><td>使い方、再購入のタイミング</td><td>購入後の使い方ガイドと、なくなる頃の案内</td><td>購入直後からのセール連発</td></tr><tr><td>BtoB・高額商材</td><td>判断材料、事例</td><td>検討段階に合わせた資料やよくある質問</td><td>検討初期の人への商談の誘い</td></tr></tbody></table></div>
+<h2 id="s10"><span class="h2__no">10</span><span class="h2__t">ブロックが急増したときの対応手順</span></h2>
+<ul class="list"><li>その配信の内容・対象・時間を配信ログで確認する</li><li>友だち追加経路ごとのブロックを見て、特定の入口に偏っていないか確認する</li><li>同じ種類の配信を当面止め、対象を絞るか、内容を変えて小さく試す</li><li>あいさつメッセージで伝えている内容と、実際の配信がずれていないか見直す</li><li>次回以降の配信ログに、変えた点を記録して効果を確かめる</li></ul>
+<h2 id="s11"><span class="h2__no">11</span><span class="h2__t">よくある質問</span></h2>
+<h3>ブロックした人に、もう一度アプローチする方法はありますか？</h3>
+<p>ブロックした人にはメッセージを届けられません。店頭や広告、SNSなど、LINE以外の接点で改めて友だち追加をしてもらう必要があります。だからこそ、ブロックされる前の設計が重要です。</p>
+<h3>誰がブロックしたかは確認できますか？</h3>
+<p>管理画面の分析で確認できるのは、ブロック数の推移や友だち追加経路ごとのブロック数といった「数」です。個々の友だちを特定して追いかけるより、どの配信のあと、どの経路から来た人のブロックが増えたかを見るほうが、改善につながります。</p>
+<h3>ブロック率が高いのは、友だち集めのやり方が悪いのでしょうか？</h3>
+<p>その可能性はあります。特典だけを強く打ち出して友だちを集めると、特典を使ったあとにブロックされやすくなります。経路ごとのブロックを確認し、特定の入口に偏っていないかを見てみましょう。</p>
+<h3>配信頻度を下げたら、売上も下がりませんか？</h3>
+<p>頻度を下げても、必要な人に絞って質の高い配信を届ければ、反応が上がることは珍しくありません。全員への配信を減らし、反応のよいセグメントへの配信を厚くするなど、総量ではなく配分で考えましょう。</p>
+<h2 id="s12" class="is-sum"><span class="h2__no">12</span><span class="h2__t">まとめ</span></h2>
+<ul class="list"><li>ブロック率は他社と比べるより、配信ごと・経路ごとの変化で見る</li><li>原因は「自分には必要ない」と感じられること。量・関係性・売り込み・時間・期待のずれを疑う</li><li>配信ログと友だち追加経路の分析で、原因をひとつずつ特定する</li><li>友だち追加の時点で期待をそろえ、頻度とタイミングを自社のデータで決める</li><li>内容は役立つ情報を中心に、一通一テーマ一行動で</li><li>セグメント配信とステップ配信で、必要な人に必要な順番で届ける</li></ul>
+<p>LINE公式アカウントは、お客様と直接つながり続けられる貴重な場所です。配信の量を増やすより一通一通の価値を高め、入口で約束した内容と届く配信をそろえることが、ブロックを減らす土台になります。Lic.では、LINE公式アカウントの構築を、広告やLPと分けずに設計しています。</p>
+<p class="ref-head">参考</p>
+<ul class="ref"><li>LINEヤフー for Business「分析 - 友だち マニュアル」 <a href="https://www.lycbiz.com/jp/manual/OfficialAccountManager/insight_friends/" target="_blank" rel="noopener">https://www.lycbiz.com/jp/manual/OfficialAccountManager/insight_friends/</a></li><li>LINEヤフー for Business「絞り込み配信 マニュアル」 <a href="https://www.lycbiz.com/jp/manual/OfficialAccountManager/broadcast-demographic/" target="_blank" rel="noopener">https://www.lycbiz.com/jp/manual/OfficialAccountManager/broadcast-demographic/</a></li><li>LINEヤフー for Business「LINE公式アカウント 料金プラン」 <a href="https://www.lycbiz.com/jp/service/line-official-account/plan/" target="_blank" rel="noopener">https://www.lycbiz.com/jp/service/line-official-account/plan/</a></li><li>L Message「LINE公式アカウントのブロック率の平均は？確認方法や計算式も」 <a href="https://lme.jp/media/?p=21619" target="_blank" rel="noopener">https://lme.jp/media/?p=21619</a></li><li>Lステップ公式ブログ「LINE公式アカウントをブロックされない運用のコツ6選」 <a href="https://linestep.jp/2022/07/06/lineofficial-block-trick" target="_blank" rel="noopener">https://linestep.jp/2022/07/06/lineofficial-block-trick</a></li></ul>
+    <p class="art-tags"><span>#LINE公式アカウント</span><span>#LINE配信</span><span>#ブロック率</span><span>#ブロック対策</span><span>#セグメント配信</span></p>
+    
+    <aside class="art-author">
+      <p class="art-author__label">この記事を書いた人</p>
+      <p class="art-author__name">株式会社Lic. 編集部</p>
+      <p class="art-author__d">SNS広告・採用広告の運用と、LP・映像などのクリエイティブ制作を手がける株式会社Lic.の編集部です。日々の運用で得た知見をもとに、媒体の公式情報を出典として確認しながら執筆しています。</p>
+      <p class="art-author__links"><a href="/about/">会社概要</a><a href="/column/policy/">編集方針</a></p>
+    </aside>
+    <aside class="art-cv">
+      <p class="art-cv__en">Contact</p>
+      <p class="art-cv__t">広告運用・採用広告のご相談はLic.へ</p>
+      <p class="art-cv__d">採用SNS広告・リードSNS広告の運用から、インハウス化の支援まで。記事の内容を自社に当てはめるとどうなるか、一緒に考えます。</p>
+      <p class="art-cv__btns"><a href="/contact/" class="art-cv__btn">お問い合わせ<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a><a href="/business/#marketing" class="art-cv__btn art-cv__btn--line">マーケティング事業を見る<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a></p>
+    </aside>
+    <nav class="art-pn" aria-label="前後の記事"><a href="/column/cta-button-design/" class="art-pn__prev"><small>前の記事</small><span>CTAボタンのデザインと文言｜押される3つの要素と改善例</span></a><a href="/column/sns-banner-design/" class="art-pn__next"><small>次の記事</small><span>バナーデザインのコツ15選｜クリックされるSNS広告の作り方</span></a></nav>
+  </article>
+</div>
+<section class="sec sec--white sec--tight">
+  <div class="wrap">
+    <div class="sec-title sec-title--row rv">
+      <div><span class="eyebrow">Related</span><h2 class="h-ja">あわせて読みたい</h2></div>
+      <a href="/column/category/ads/" class="more"><span class="ja">Web広告の記事をもっと見る</span><span class="more__arrow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span></a>
+    </div>
+    <div class="cards">
+    <a href="/column/line-oa-build-cost/" class="card card--j rv">
+      <div class="card__img"><img src="/images/column/line-oa-build-cost-s.webp" alt="LINE公式アカウント構築の費用｜作業範囲と公式料金との違い" width="640" height="336" loading="lazy"></div>
+      <p class="card__meta"><span class="card__cat">Web広告</span><time datetime="2026-11-02">2026.11.02</time></p>
+      <h3 class="card__title">LINE公式アカウント構築の費用｜作業範囲と公式料金との違い</h3>
+    </a>
+    <a href="/column/sns-ad-to-line/" class="card card--j rv rv-d1">
+      <div class="card__img"><img src="/images/column/sns-ad-to-line-s.webp" alt="SNS広告からLINEへの導線｜LP直送との違いと向く商材" width="640" height="336" loading="lazy"></div>
+      <p class="card__meta"><span class="card__cat">Web広告</span><time datetime="2026-11-02">2026.11.02</time></p>
+      <h3 class="card__title">SNS広告からLINEへの導線｜LP直送との違いと向く商材</h3>
+    </a>
+    <a href="/column/line-step-delivery/" class="card card--j rv rv-d2">
+      <div class="card__img"><img src="/images/column/line-step-delivery-s.webp" alt="LINEステップ配信のシナリオ設計｜6つの手順と通数の考え方" width="640" height="336" loading="lazy"></div>
+      <p class="card__meta"><span class="card__cat">Web広告</span><time datetime="2026-11-02">2026.11.02</time></p>
+      <h3 class="card__title">LINEステップ配信のシナリオ設計｜6つの手順と通数の考え方</h3>
+    </a></div>
+  </div>
+</section>
+
+<section class="cta on-dark">
+  <a href="/contact/" class="cta__link" aria-label="お問い合わせページへ">
+    <div class="cta__bg"><img src="/images/cinema.jpg" alt="" loading="lazy"></div>
+    <div class="wrap cta__in">
+      <div class="cta__head rv">
+        <p class="cta__en">Contact</p>
+        <span class="cta__arrow" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span>
+      </div>
+      <div class="cta__side rv rv-d1">
+        <p class="cta__ja">お問い合わせ</p>
+        <p class="txt">ご相談やお見積りのご依頼など<br>お気軽にお問い合わせください。</p>
+      </div>
+    </div>
+  </a>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <div class="footer__id">
+          <a href="/" class="footer__logo" aria-label="株式会社Lic."><span class="logo-mark"></span></a>
+          <ul class="sns"><li><a href="https://x.com/licinc_official" target="_blank" rel="noopener" aria-label="X"><span class="sns__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 4h4.2l10.8 16h-4.2zM19.2 4l-6.1 7M10.9 13l-6.1 7"/></svg></span></a></li><li><a href="https://www.youtube.com/@lic.inc-official" target="_blank" rel="noopener" aria-label="YouTube"><span class="sns__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5.5" width="19" height="13" rx="3.5"/><path d="M10 9.2v5.6l4.8-2.8z"/></svg></span></a></li></ul>
+        </div>
+        <p class="footer__addr"><strong>株式会社Lic.</strong>〒154-0004<br>東京都世田谷区太子堂4丁目18番15号<br>TASUKI PRIME SANGENJAYA 3F-3</p>
+      </div>
+      <nav class="footer__col footer__col--menu" aria-label="フッターメニュー">
+        <ul class="footer__nav"><li><a href="/about/"><span class="en">About us</span></a></li><li><a href="/business/"><span class="en">Business</span></a></li><li><a href="/sustainability/"><span class="en">Sustainability</span></a></li><li><a href="/news/"><span class="en">News</span></a></li><li><a href="/recruit/"><span class="en">Recruit</span></a></li><li><a href="/column/"><span class="en">Column</span></a></li></ul>
+      </nav>
+    </div>
+    <div class="footer__bottom">
+      <small>© 2026 Lic. All Rights Reserved.</small>
+      <span class="footer__links"><a href="/privacy-policy/">プライバシーポリシー</a>
+      <a href="#" class="totop" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">Back to top<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a></span>
+    </div>
+  </div>
+</footer>
+<script src="/assets/main.js?v=20261126a"></script>
+</body>
+</html>

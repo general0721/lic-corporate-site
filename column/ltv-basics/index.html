@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LTVとは？計算式と広告にかけられる上限の決め方を解説｜株式会社Lic.</title>
+<link rel="canonical" href="https://lic-inc.co.jp/column/ltv-basics/">
+<meta property="og:site_name" content="株式会社Lic.">
+<meta property="og:locale" content="ja_JP">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://lic-inc.co.jp/#org", "name": "株式会社Lic.", "alternateName": "Lic.", "url": "https://lic-inc.co.jp/", "logo": "https://lic-inc.co.jp/images/favicon.png", "address": {"@type": "PostalAddress", "postalCode": "154-0004", "addressRegion": "東京都", "addressLocality": "世田谷区", "streetAddress": "太子堂4丁目18番15号 TASUKI PRIME SANGENJAYA 3F-3", "addressCountry": "JP"}, "founder": {"@type": "Person", "name": "野田貫太"}, "sameAs": ["https://x.com/licinc_official", "https://www.youtube.com/@lic.inc-official"]}, {"@type": "WebSite", "@id": "https://lic-inc.co.jp/#website", "url": "https://lic-inc.co.jp/", "name": "株式会社Lic.", "inLanguage": "ja", "publisher": {"@id": "https://lic-inc.co.jp/#org"}}]}</script>
+<meta name="description" content="LTV（顧客生涯価値）の意味と計算式を、売り切り・リピート・サブスク・BtoBの型別に解説。上限CPAを出す手順と計算例、回収期間の考え方、数字を過大に見積もるよくある失敗、LTVを伸ばす施策がわかります。">
+<meta property="og:title" content="LTVとは？計算式と広告にかけられる上限の決め方を解説｜株式会社Lic.">
+<meta property="og:description" content="LTV（顧客生涯価値）の意味と計算式を、売り切り・リピート・サブスク・BtoBの型別に解説。上限CPAを出す手順と計算例、回収期間の考え方、数字を過大に見積もるよくある失敗、LTVを伸ばす施策がわかります。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://lic-inc.co.jp/column/ltv-basics/">
+<meta property="og:image" content="https://lic-inc.co.jp/images/column/ltv-basics.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="/images/favicon.png">
+<link rel="apple-touch-icon" href="/images/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css?v=20261126a">
+<link rel="alternate" type="application/rss+xml" title="株式会社Lic. コラム" href="https://lic-inc.co.jp/column/feed.xml"><meta property="article:published_time" content="2026-11-02T09:00:00+09:00"><meta property="article:modified_time" content="2026-11-16T09:00:00+09:00"><meta property="article:section" content="Web広告"><meta property="article:tag" content="LTV"><meta property="article:tag" content="顧客生涯価値"><meta property="article:tag" content="上限CPA"><meta property="article:tag" content="広告運用"><meta property="article:tag" content="リピート"><link rel="preload" as="image" href="/images/column/ltv-basics.webp" fetchpriority="high">
+</head>
+<body>
+
+<header class="header" id="header">
+  <a href="/" class="header__logo" aria-label="株式会社Lic. トップへ"><span class="logo-mark"></span></a>
+  <nav class="gnav" aria-label="メインメニュー"><ul><li><a href="/about/"><span class="flip"><span class="en">About us</span></span></a></li><li><a href="/business/"><span class="flip"><span class="en">Business</span></span></a></li><li><a href="/sustainability/"><span class="flip"><span class="en">Sustainability</span></span></a></li><li><a href="/news/"><span class="flip"><span class="en">News</span></span></a></li><li><a href="/recruit/"><span class="flip"><span class="en">Recruit</span></span></a></li><li><a href="/column/" aria-current="page"><span class="flip"><span class="en">Column</span></span></a></li></ul></nav>
+  <a href="/contact/" class="head-contact">Contact</a>
+  <button class="menu-btn" id="menuBtn" aria-label="メニュー" aria-expanded="false"><i></i><i></i></button>
+</header>
+<div class="drawer" aria-label="メニュー">
+  <ul><li><a href="/about/"><span class="en">About us</span><span class="ja">当社について</span></a></li><li><a href="/business/"><span class="en">Business</span><span class="ja">事業内容</span></a></li><li><a href="/sustainability/"><span class="en">Sustainability</span><span class="ja">サステナビリティ</span></a></li><li><a href="/news/"><span class="en">News</span><span class="ja">ニュース</span></a></li><li><a href="/recruit/"><span class="en">Recruit</span><span class="ja">リクルート</span></a></li><li><a href="/column/"><span class="en">Column</span><span class="ja">コラム</span></a></li></ul>
+  <a href="/contact/" class="btn btn--white">お問い合わせ<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
+</div>
+
+<main>
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "LTVとは？計算式と広告にかけられる上限の決め方を解説", "description": "LTV（顧客生涯価値）の意味と計算式を、売り切り・リピート・サブスク・BtoBの型別に解説。上限CPAを出す手順と計算例、回収期間の考え方、数字を過大に見積もるよくある失敗、LTVを伸ばす施策がわかります。", "image": {"@type": "ImageObject", "url": "https://lic-inc.co.jp/images/column/ltv-basics.jpg", "width": 1200, "height": 630}, "datePublished": "2026-11-02T09:00:00+09:00", "dateModified": "2026-11-16T09:00:00+09:00", "author": {"@type": "Organization", "name": "株式会社Lic. 編集部", "url": "https://lic-inc.co.jp/column/policy/"}, "publisher": {"@type": "Organization", "name": "株式会社Lic.", "url": "https://lic-inc.co.jp/", "logo": {"@type": "ImageObject", "url": "https://lic-inc.co.jp/images/favicon.png"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://lic-inc.co.jp/column/ltv-basics/"}, "articleSection": "Web広告", "keywords": "LTV,顧客生涯価値,上限CPA,広告運用,リピート", "wordCount": 5201, "inLanguage": "ja", "isPartOf": {"@id": "https://lic-inc.co.jp/#website"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "新しい商品で、LTVのデータがまだありません。どうすればいいですか？", "acceptedAnswer": {"@type": "Answer", "text": "最初は、初回購入の粗利だけで上限CPAを決め、小さく始めるのが安全です。数か月分の継続データがたまったら、その実績でLTVを計算し直し、上限CPAを段階的に引き上げます。"}}, {"@type": "Question", "name": "LTVとCPAは、どちらを重視すべきですか？", "acceptedAnswer": {"@type": "Answer", "text": "日々の運用ではCPAを見ますが、そのCPAが高いか安いかを判断する基準がLTVです。2つはセットで使うものと考えてください。"}}, {"@type": "Question", "name": "BtoBのサービスでもLTVは使えますか？", "acceptedAnswer": {"@type": "Answer", "text": "使えます。契約の平均月額と平均契約期間がわかれば計算できます。BtoBでは問い合わせから契約までの率も必要になるため、「問い合わせ1件あたりの想定LTV ＝ LTV × 成約率」として、問い合わせのCPAと比べます。"}}]}</script>
+<section class="art-head art-head--c">
+  <div class="wrap">
+    <div class="art-head__meta"><a href="/column/category/ads/" class="card__cat">Web広告</a><time datetime="2026-11-02">公開 2026.11.02</time><time datetime="2026-11-16">更新 2026.11.16</time><span>約9分で読めます</span></div>
+    <h1 class="art-head__title">LTVとは？計算式と広告にかけられる上限の決め方を解説</h1>
+    <p class="art-head__by">株式会社Lic. 編集部</p>
+  </div>
+</section>
+<nav class="crumbs wrap" aria-label="パンくずリスト"><ol><li><a href="/">ホーム</a></li><li><a href="/column/">コラム</a></li><li><a href="/column/category/ads/">Web広告</a></li><li><span aria-current="page">LTVとは？計算式と広告にかけられる上限の決め方を解説</span></li></ol></nav><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://lic-inc.co.jp/"}, {"@type": "ListItem", "position": 2, "name": "コラム", "item": "https://lic-inc.co.jp/column/"}, {"@type": "ListItem", "position": 3, "name": "Web広告", "item": "https://lic-inc.co.jp/column/category/ads/"}, {"@type": "ListItem", "position": 4, "name": "LTVとは？計算式と広告にかけられる上限の決め方を解説"}]}</script>
+<div class="wrap"><figure class="art-hero art-hero--c"><img src="/images/column/ltv-basics.webp" alt="LTVとは？計算式と広告にかけられる上限の決め方を解説" width="1200" height="630" fetchpriority="high"></figure></div>
+<div class="wrap art">
+  <nav class="art-toc" aria-label="目次">
+    <p class="art-toc__label">Contents ／ 目次</p>
+    <ol><li><a href="#s1">LTVとは：1人のお客様がもたらす価値の合計</a></li><li><a href="#s2">LTVの計算式：商材の型別テンプレ</a></li><li><a href="#s3">LTVから上限CPAを出す手順</a></li><li><a href="#s4">回収期間（ペイバック）の考え方</a></li><li><a href="#s5">LTVの計算でよくある失敗：数字を過大に見積もるパターン</a></li><li><a href="#s6">LTVの集計方法：申し込み月ごとに追うコホート分析</a></li><li><a href="#s7">LTVを伸ばす施策</a></li><li><a href="#s8">広告運用でLTVを使うときのチェックリスト</a></li><li><a href="#s9">よくある質問</a></li><li><a href="#s10">まとめ</a></li></ol>
+  </nav>
+  <article class="prose prose--c">
+<p>広告の獲得に1件いくらまで払えるかを決める基準が、LTV（顧客生涯価値）です。今の<a href="/column/ad-metrics-guide/" class="in-link">CPA</a>が本当に高いのか、競合がより高い単価で広告を出しても利益を出せるのはなぜかといった疑問の答えも、多くはLTVの考え方にあります。</p>
+<p>意味と計算式を商材の型ごとに整理し、LTVから上限CPAを出す手順と、よくある失敗を紹介します。LTVは「売上」ではなく「粗利」で、「一生」ではなく「回収したい期間」で計算すると、広告の判断に使える数字になります。</p>
+<h2 id="s1"><span class="h2__no">01</span><span class="h2__t">LTVとは：1人のお客様がもたらす価値の合計</span></h2>
+<p>LTV（Life Time Value）は、日本語で「顧客生涯価値」と訳され、1人のお客様が取引を始めてから終えるまでに、自社にもたらす価値の合計を指します。</p>
+<p>1回の購入で終わる商品なら、LTVはほぼ初回の購入額です。一方、定期購入やサブスク、リピートの多い商品では、2回目以降の購入が積み重なるため、LTVは初回の購入額よりずっと大きくなります。</p>
+<h3>広告でLTVが重要な理由</h3>
+<p>広告の費用は、多くの場合「最初の1回」を獲得するためにかかります。初回の購入額だけで広告費を判断すると、2回目以降に回収できるはずのお客様まで「割に合わない」と見なしてしまいます。</p>
+<p>LTVがわかると、次のような判断ができるようになります。</p>
+<ul class="list"><li>1件の獲得にいくらまで払ってよいか（上限CPA）</li><li>初回は赤字でも続けてよい広告はどれか</li><li>どの媒体・どの訴求から来たお客様が、長く続いているか</li></ul>
+<h2 id="s2"><span class="h2__no">02</span><span class="h2__t">LTVの計算式：商材の型別テンプレ</span></h2>
+<p>LTVの計算方法は、商材の売り方によって変わります。ここでは、広告の判断に使いやすい「粗利ベース」の式で整理します。</p>
+<h3>基本の式</h3>
+<ul class="list"><li><strong>LTV ＝ 平均購入単価 × 粗利率 × 平均購入回数</strong></li></ul>
+<p>「平均購入回数」は、一定期間の中で1人が平均何回購入するかです。売上ベースで計算する方法もありますが、広告費の上限を考えるなら、原価を引いた粗利で計算するほうが安全です。</p>
+<h3>型別の計算テンプレ</h3>
+<div class="tbl"><table><thead><tr><th>商材の型</th><th>計算式</th><th>必要なデータ</th></tr></thead><tbody><tr><td>売り切り（家具・家電など）</td><td>購入単価 × 粗利率 ×（1 ＋ 再購入率）</td><td>平均単価、粗利率、再購入率</td></tr><tr><td>リピート（化粧品・食品など）</td><td>平均単価 × 粗利率 × 期間内の平均購入回数</td><td>購入履歴</td></tr><tr><td>サブスク（月額課金）</td><td>月額 × 粗利率 × 平均継続月数</td><td>月額、解約率</td></tr><tr><td>BtoB（継続契約）</td><td>月額契約額 × 粗利率 × 平均契約月数 ＋ 初期費用の粗利</td><td>契約データ</td></tr><tr><td>問い合わせ型（1回の成約）</td><td>平均成約単価 × 粗利率</td><td>成約単価、粗利率</td></tr></tbody></table></div>
+<h3>サブスクは「1 ÷ 解約率」で継続月数を出す</h3>
+<p>サブスクで平均継続月数がまだわからない場合は、月の解約率から目安を出せます。</p>
+<ul class="list"><li><strong>平均継続月数の目安 ＝ 1 ÷ 月の解約率</strong></li></ul>
+<p>月の解約率が10％なら、平均継続月数の目安は10か月です。月額5,000円・粗利率60％なら、LTVは5,000 × 0.6 × 10 ＝ 30,000円になります。ただし、解約率は申し込みから最初の数か月が高く、その後落ち着くことが多いため、実データがたまったら継続月数を直接集計して置き換えましょう。</p>
+<h2 id="s3"><span class="h2__no">03</span><span class="h2__t">LTVから上限CPAを出す手順</span></h2>
+<p>LTVを広告に生かす中心は、「1件の獲得にいくらまで払えるか」を決めることです。</p>
+<h3>ステップ1：回収したい期間を決める</h3>
+<p>LTVは理屈の上では「一生」の価値ですが、広告費の判断では「何か月で回収したいか」を先に決めます。資金に余裕がなければ短めに、長く続くことがデータで確かめられていれば長めに設定します。</p>
+<ul class="list"><li><strong>期間付きLTV ＝ その期間内の1人あたり粗利</strong></li></ul>
+<p>たとえば「12か月で回収する」と決めたら、12か月分のLTVを使います。</p>
+<h3>ステップ2：上限CPAと目標CPAを出す</h3>
+<ul class="list"><li><strong>上限CPA ＝ 期間付きLTV</strong>（これを超えると、その期間内では赤字）</li><li><strong><a href="/column/target-cpa/" class="in-link">目標CPA</a> ＝ 期間付きLTV − 確保したい利益</strong></li></ul>
+<h3>計算例</h3>
+<p>定期購入の健康食品を例にします。</p>
+<ul class="list"><li>初回価格：2,000円（粗利 500円）</li><li>2回目以降：月4,000円（粗利 2,400円）</li><li>12か月間の平均継続：初回を含めて5回（初回1回＋2回目以降4回）</li></ul>
+<p>12か月のLTVは、500円 ＋ 2,400円 × 4回 ＝ 10,100円です。1人あたり3,000円の利益を残したいなら、目標CPAは約7,000円になります。初回の粗利500円だけで考えると「CPA 7,000円は高すぎる」と感じますが、LTVで見ると成り立つ水準です。</p>
+<aside class="note"><p class="note__label">Point</p><p>上限CPAは「期間付きLTV」から出します。期間を決めずにLTVを使うと、回収が何年も先になり、手元の資金が先に尽きることがあります。</p></aside>
+<h2 id="s4"><span class="h2__no">04</span><span class="h2__t">回収期間（ペイバック）の考え方</span></h2>
+<p>LTVで上限CPAを決めると、「最初は赤字、あとで回収」という運用になります。このとき押さえておきたいのが、回収期間です。</p>
+<ul class="list"><li><strong>回収期間 ＝ 広告費を、1人あたりの粗利の積み上げで取り戻すまでの期間</strong></li></ul>
+<p>先ほどの例で、CPAが7,000円なら、初回の粗利500円に2回目以降の2,400円を足していき、4回目の購入（初回から3か月後）で累計の粗利が7,700円となり、回収できる計算です。</p>
+<p>回収期間が長いほど、広告を増やすほど一時的に手元の資金が減ります。広告を急に伸ばすときは、売上だけでなく、資金繰りの面からも無理がないかを確認しておきましょう。</p>
+<h2 id="s5"><span class="h2__no">05</span><span class="h2__t">LTVの計算でよくある失敗：数字を過大に見積もるパターン</span></h2>
+<p>LTVは、前提の置き方で数字が大きく変わります。都合の良い前提を置くと、広告費を使いすぎる原因になります。</p>
+<div class="tbl"><table><thead><tr><th>よくある失敗</th><th>起きること</th><th>対策</th></tr></thead><tbody><tr><td>売上でLTVを計算する</td><td>原価を含んだ数字で上限CPAを決め、赤字になる</td><td>粗利で計算する</td></tr><tr><td>既存の優良顧客の平均を使う</td><td>新しく広告で来る人より長く続く人の数字で、過大評価になる</td><td>広告経由の新規顧客だけで集計する</td></tr><tr><td>期間を決めずに「生涯」で計算する</td><td>回収までが長すぎ、資金が尽きる</td><td>6か月・12か月など期間を区切る</td></tr><tr><td>初期の解約を無視する</td><td>最初の数か月の解約が反映されず、継続月数が長く見える</td><td>申し込み月ごとに継続率を追う</td></tr><tr><td>媒体ごとの違いを見ない</td><td>続かない層を集める媒体にも同じ上限CPAを適用してしまう</td><td>流入元ごとにLTVを比べる</td></tr></tbody></table></div>
+<h3>媒体・訴求ごとにLTVは違う</h3>
+<p>同じ商品でも、「初回980円」を強く打ち出した広告から来たお客様と、商品の良さを丁寧に伝えた広告から来たお客様では、続く割合が違うことがあります。CPAが安い広告ほど、続かないお客様を集めている可能性もあります。</p>
+<p>LTVを流入元ごとに見るには、申し込み時に「どの媒体・どの広告から来たか」を記録しておく必要があります。UTMパラメータで流入元を残し、顧客データと結びつけておくと、後から比べられます。</p>
+<h2 id="s6"><span class="h2__no">06</span><span class="h2__t">LTVの集計方法：申し込み月ごとに追うコホート分析</span></h2>
+<p>LTVを正しく出すには、顧客全体の平均ではなく、「同じ月に申し込んだ人たち」をひとまとまりにして、その後の購入や継続を追うのが確実です。この集計の形はコホート分析と呼ばれ、GA4にも獲得日などでユーザーをまとめて推移を見る「コホートデータ探索」があります。</p>
+<div class="tbl"><table><thead><tr><th>申し込み月</th><th>人数</th><th>1か月後も継続</th><th>3か月後も継続</th><th>6か月後も継続</th><th>6か月の1人あたり粗利</th></tr></thead><tbody><tr><td>1月</td><td>人数を記入</td><td>継続率を記入</td><td>継続率を記入</td><td>継続率を記入</td><td>金額を記入</td></tr><tr><td>2月</td><td>人数を記入</td><td>継続率を記入</td><td>継続率を記入</td><td>継続率を記入</td><td>金額を記入</td></tr><tr><td>3月</td><td>人数を記入</td><td>継続率を記入</td><td>継続率を記入</td><td>（未到達）</td><td>（未到達）</td></tr></tbody></table></div>
+<p>この表を広告の媒体別・訴求別にも作ると、「CPAは安いが3か月後に残っていない」「CPAは高いが長く続いている」といった違いが見えてきます。スプレッドシートで十分につくれるので、まずは手元の購入データを申し込み月ごとに並べるところから始めてみてください。</p>
+<p>手間がかかるのは、表そのものより、その前のデータをつなぐ部分です。広告の管理画面、購入データ、LINEやメールの反応は別々の場所にあり、同じお客様の動きとして見るには、申し込み時に流入元を残す設計が先に必要になります。顧客数が少なく流入元も限られるうちは、手元のスプレッドシートで十分です。媒体や訴求が増えると毎月の更新が兼務の担当者には重くなりやすいので、誰が更新するかまで決めておきましょう。</p>
+<h3>集計のときに決めておくこと</h3>
+<ul class="list"><li>「継続」の定義（解約していない、期間内に購入があった、など）</li><li>返品・キャンセルの扱い</li><li>粗利率を商品ごとに分けるか、平均で置くか</li><li>広告経由かどうかを、何で判定するか（UTMパラメータ、申し込み時のアンケートなど）</li></ul>
+<h2 id="s7"><span class="h2__no">07</span><span class="h2__t">LTVを伸ばす施策</span></h2>
+<p>上限CPAは、LTVが伸びれば引き上げられます。広告で獲得したあとの体験を整えることも、広告の成果を左右します。</p>
+<ul class="list"><li><strong>初回の体験を丁寧にする</strong>：届いてすぐの使い方案内、最初の1週間のフォロー</li><li><strong>2回目の購入までの間をつなぐ</strong>：<a href="/column/line-oa-setup/" class="in-link">LINE公式アカウント</a>やメールで、使い方や活用例を届ける</li><li><strong>継続する理由をつくる</strong>：まとめ買いや継続の特典、会員向けの情報</li><li><strong>解約の理由を聞く</strong>：解約時のアンケートで、改善につながる声を集める</li><li><strong>合う人を集める</strong>：広告の訴求を「安さ」だけに寄せず、続けてくれる人に響く内容にする</li></ul>
+<p>特に最後の点は見落とされがちです。広告の訴求は、獲得の効率だけでなく、どんなお客様が来るかにも影響します。広告で約束したこと、LPで見せる内容、購入後にLINEで届ける案内がつながっていないと、どれか1つを直してもLTVは伸びにくいものです。</p>
+<h2 id="s8"><span class="h2__no">08</span><span class="h2__t">広告運用でLTVを使うときのチェックリスト</span></h2>
+<ul class="list"><li>粗利で計算しているか</li><li>回収したい期間を決めているか</li><li>広告経由の新規顧客だけで集計しているか</li><li>申し込み月ごとの継続率を追えているか</li><li>媒体・訴求ごとにLTVを比べられる仕組みがあるか</li><li>上限CPAと目標CPAを分けて決めているか</li><li>広告を伸ばしたときの資金繰りを確認したか</li></ul>
+<h2 id="s9"><span class="h2__no">09</span><span class="h2__t">よくある質問</span></h2>
+<h3>新しい商品で、LTVのデータがまだありません。どうすればいいですか？</h3>
+<p>最初は、初回購入の粗利だけで上限CPAを決め、小さく始めるのが安全です。数か月分の継続データがたまったら、その実績でLTVを計算し直し、上限CPAを段階的に引き上げます。</p>
+<h3>LTVとCPAは、どちらを重視すべきですか？</h3>
+<p>日々の運用ではCPAを見ますが、そのCPAが高いか安いかを判断する基準がLTVです。2つはセットで使うものと考えてください。</p>
+<h3>BtoBのサービスでもLTVは使えますか？</h3>
+<p>使えます。契約の平均月額と平均契約期間がわかれば計算できます。BtoBでは問い合わせから契約までの率も必要になるため、「問い合わせ1件あたりの想定LTV ＝ LTV × 成約率」として、問い合わせのCPAと比べます。</p>
+<h2 id="s10" class="is-sum"><span class="h2__no">10</span><span class="h2__t">まとめ</span></h2>
+<ul class="list"><li>LTVは、1人のお客様がもたらす価値の合計。広告では粗利ベースで計算する</li><li>売り切り・リピート・サブスク・BtoBで計算式が変わる。サブスクは「1 ÷ 解約率」で継続月数の目安を出せる</li><li>上限CPAは「期間付きLTV」から出し、目標CPAは確保したい利益を引いて決める</li><li>優良顧客の平均や「生涯」の前提でLTVを過大に見積もらない。流入元ごとに比べる</li><li>獲得後の体験を整えてLTVを伸ばすことが、広告の上限CPAを引き上げる</li></ul>
+<p>LTVは、広告と、その後のお客様との関係をつなぐ数字です。Lic.では、広告の獲得だけでなく、LINE公式アカウントなどを使った獲得後の導線まで含めて、成果を設計することを大切にしています。</p>
+<p class="ref-head">参考</p>
+<ul class="ref"><li>三井住友フィナンシャルグループ DX-link「LTV（顧客生涯価値）とは？注目の背景や計算方法、マーケティングへの活用法」 <a href="https://www.smfg.co.jp/dx_link/dictionary/0064.html" target="_blank" rel="noopener">https://www.smfg.co.jp/dx_link/dictionary/0064.html</a></li><li>ChurnZero「Customer Lifetime Value (CLV) Formula &amp; Example」 <a href="https://churnzero.com/churnopedia/lifetime-customer/" target="_blank" rel="noopener">https://churnzero.com/churnopedia/lifetime-customer/</a></li><li>Google 広告 ヘルプ「「目標アクション単価」入札戦略について」 <a href="https://support.google.com/google-ads/answer/6268632?hl=ja" target="_blank" rel="noopener">https://support.google.com/google-ads/answer/6268632?hl=ja</a></li><li>Google 広告 ヘルプ「顧客ライフサイクル目標について」 <a href="https://support.google.com/google-ads/answer/12080169?hl=ja" target="_blank" rel="noopener">https://support.google.com/google-ads/answer/12080169?hl=ja</a></li><li>アナリティクス ヘルプ「[GA4] コホートデータ探索」 <a href="https://support.google.com/analytics/answer/9670133?hl=ja" target="_blank" rel="noopener">https://support.google.com/analytics/answer/9670133?hl=ja</a></li><li>アナリティクス ヘルプ「URL 生成ツール: カスタム URL でキャンペーン データを収集する」 <a href="https://support.google.com/analytics/answer/10917952?hl=ja" target="_blank" rel="noopener">https://support.google.com/analytics/answer/10917952?hl=ja</a></li></ul>
+    <p class="art-tags"><span>#LTV</span><span>#顧客生涯価値</span><span>#上限CPA</span><span>#広告運用</span><span>#リピート</span></p>
+    
+    <aside class="art-author">
+      <p class="art-author__label">この記事を書いた人</p>
+      <p class="art-author__name">株式会社Lic. 編集部</p>
+      <p class="art-author__d">SNS広告・採用広告の運用と、LP・映像などのクリエイティブ制作を手がける株式会社Lic.の編集部です。日々の運用で得た知見をもとに、媒体の公式情報を出典として確認しながら執筆しています。</p>
+      <p class="art-author__links"><a href="/about/">会社概要</a><a href="/column/policy/">編集方針</a></p>
+    </aside>
+    <aside class="art-cv">
+      <p class="art-cv__en">Contact</p>
+      <p class="art-cv__t">広告運用・採用広告のご相談はLic.へ</p>
+      <p class="art-cv__d">採用SNS広告・リードSNS広告の運用から、インハウス化の支援まで。記事の内容を自社に当てはめるとどうなるか、一緒に考えます。</p>
+      <p class="art-cv__btns"><a href="/contact/" class="art-cv__btn">お問い合わせ<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a><a href="/business/#marketing" class="art-cv__btn art-cv__btn--line">マーケティング事業を見る<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a></p>
+    </aside>
+    <nav class="art-pn" aria-label="前後の記事"><a href="/column/roas-basics/" class="art-pn__prev"><small>前の記事</small><span>ROASとは？計算式・ROIとの違いと改善する4つの方法</span></a><a href="/column/cvr-improvement/" class="art-pn__next"><small>次の記事</small><span>CVRの改善方法｜LP修正の前に見直す広告とのズレと12の打ち手</span></a></nav>
+  </article>
+</div>
+<section class="sec sec--white sec--tight">
+  <div class="wrap">
+    <div class="sec-title sec-title--row rv">
+      <div><span class="eyebrow">Related</span><h2 class="h-ja">あわせて読みたい</h2></div>
+      <a href="/column/category/ads/" class="more"><span class="ja">Web広告の記事をもっと見る</span><span class="more__arrow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span></a>
+    </div>
+    <div class="cards">
+    <a href="/column/target-cpa/" class="card card--j rv">
+      <div class="card__img"><img src="/images/column/target-cpa-s.webp" alt="目標CPA・限界CPAの決め方｜計算式と赤字を防ぐテンプレ" width="640" height="336" loading="lazy"></div>
+      <p class="card__meta"><span class="card__cat">Web広告</span><time datetime="2026-11-02">2026.11.02</time></p>
+      <h3 class="card__title">目標CPA・限界CPAの決め方｜計算式と赤字を防ぐテンプレ</h3>
+    </a>
+    <a href="/column/agency-switch/" class="card card--j rv rv-d1">
+      <div class="card__img"><img src="/images/column/agency-switch-s.webp" alt="広告代理店の乗り換え手順｜引き継ぎ確認10項目と切替時の注意点" width="640" height="336" loading="lazy"></div>
+      <p class="card__meta"><span class="card__cat">Web広告</span><time datetime="2026-11-02">2026.11.02</time></p>
+      <h3 class="card__title">広告代理店の乗り換え手順｜引き継ぎ確認10項目と切替時の注意点</h3>
+    </a>
+    <a href="/column/x-ad-agency/" class="card card--j rv rv-d2">
+      <div class="card__img"><img src="/images/column/x-ad-agency-s.webp" alt="X広告の運用代行で見る6つの基準｜自社運用との分かれ目と質問例" width="640" height="336" loading="lazy"></div>
+      <p class="card__meta"><span class="card__cat">Web広告</span><time datetime="2026-11-02">2026.11.02</time></p>
+      <h3 class="card__title">X広告の運用代行で見る6つの基準｜自社運用との分かれ目と質問例</h3>
+    </a></div>
+  </div>
+</section>
+
+<section class="cta on-dark">
+  <a href="/contact/" class="cta__link" aria-label="お問い合わせページへ">
+    <div class="cta__bg"><img src="/images/cinema.jpg" alt="" loading="lazy"></div>
+    <div class="wrap cta__in">
+      <div class="cta__head rv">
+        <p class="cta__en">Contact</p>
+        <span class="cta__arrow" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span>
+      </div>
+      <div class="cta__side rv rv-d1">
+        <p class="cta__ja">お問い合わせ</p>
+        <p class="txt">ご相談やお見積りのご依頼など<br>お気軽にお問い合わせください。</p>
+      </div>
+    </div>
+  </a>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <div class="footer__id">
+          <a href="/" class="footer__logo" aria-label="株式会社Lic."><span class="logo-mark"></span></a>
+          <ul class="sns"><li><a href="https://x.com/licinc_official" target="_blank" rel="noopener" aria-label="X"><span class="sns__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 4h4.2l10.8 16h-4.2zM19.2 4l-6.1 7M10.9 13l-6.1 7"/></svg></span></a></li><li><a href="https://www.youtube.com/@lic.inc-official" target="_blank" rel="noopener" aria-label="YouTube"><span class="sns__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5.5" width="19" height="13" rx="3.5"/><path d="M10 9.2v5.6l4.8-2.8z"/></svg></span></a></li></ul>
+        </div>
+        <p class="footer__addr"><strong>株式会社Lic.</strong>〒154-0004<br>東京都世田谷区太子堂4丁目18番15号<br>TASUKI PRIME SANGENJAYA 3F-3</p>
+      </div>
+      <nav class="footer__col footer__col--menu" aria-label="フッターメニュー">
+        <ul class="footer__nav"><li><a href="/about/"><span class="en">About us</span></a></li><li><a href="/business/"><span class="en">Business</span></a></li><li><a href="/sustainability/"><span class="en">Sustainability</span></a></li><li><a href="/news/"><span class="en">News</span></a></li><li><a href="/recruit/"><span class="en">Recruit</span></a></li><li><a href="/column/"><span class="en">Column</span></a></li></ul>
+      </nav>
+    </div>
+    <div class="footer__bottom">
+      <small>© 2026 Lic. All Rights Reserved.</small>
+      <span class="footer__links"><a href="/privacy-policy/">プライバシーポリシー</a>
+      <a href="#" class="totop" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">Back to top<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a></span>
+    </div>
+  </div>
+</footer>
+<script src="/assets/main.js?v=20261126a"></script>
+</body>
+</html>

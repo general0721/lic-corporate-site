@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>サードパーティCookie規制とは？広告への影響と3つの対策｜株式会社Lic.</title>
+<link rel="canonical" href="https://lic-inc.co.jp/column/cookie-regulation-ads/">
+<meta property="og:site_name" content="株式会社Lic.">
+<meta property="og:locale" content="ja_JP">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://lic-inc.co.jp/#org", "name": "株式会社Lic.", "alternateName": "Lic.", "url": "https://lic-inc.co.jp/", "logo": "https://lic-inc.co.jp/images/favicon.png", "address": {"@type": "PostalAddress", "postalCode": "154-0004", "addressRegion": "東京都", "addressLocality": "世田谷区", "streetAddress": "太子堂4丁目18番15号 TASUKI PRIME SANGENJAYA 3F-3", "addressCountry": "JP"}, "founder": {"@type": "Person", "name": "野田貫太"}, "sameAs": ["https://x.com/licinc_official", "https://www.youtube.com/@lic.inc-official"]}, {"@type": "WebSite", "@id": "https://lic-inc.co.jp/#website", "url": "https://lic-inc.co.jp/", "name": "株式会社Lic.", "inLanguage": "ja", "publisher": {"@id": "https://lic-inc.co.jp/#org"}}]}</script>
+<meta name="description" content="サードパーティCookie規制が広告に与える影響を整理。Chromeの廃止撤回までの経緯、SafariやiOSの制限、日本の外部送信規律、計測・リターゲティングへの影響と、中小企業がやるべき対策を優先度つきで解説します。">
+<meta property="og:title" content="サードパーティCookie規制とは？広告への影響と3つの対策｜株式会社Lic.">
+<meta property="og:description" content="サードパーティCookie規制が広告に与える影響を整理。Chromeの廃止撤回までの経緯、SafariやiOSの制限、日本の外部送信規律、計測・リターゲティングへの影響と、中小企業がやるべき対策を優先度つきで解説します。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://lic-inc.co.jp/column/cookie-regulation-ads/">
+<meta property="og:image" content="https://lic-inc.co.jp/images/column/cookie-regulation-ads.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="/images/favicon.png">
+<link rel="apple-touch-icon" href="/images/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css?v=20261126a">
+<link rel="alternate" type="application/rss+xml" title="株式会社Lic. コラム" href="https://lic-inc.co.jp/column/feed.xml"><meta property="article:published_time" content="2026-11-02T09:00:00+09:00"><meta property="article:modified_time" content="2026-11-16T09:00:00+09:00"><meta property="article:section" content="Web広告"><meta property="article:tag" content="サードパーティCookie"><meta property="article:tag" content="Cookie規制"><meta property="article:tag" content="広告計測"><meta property="article:tag" content="コンバージョンAPI"><meta property="article:tag" content="外部送信規律"><link rel="preload" as="image" href="/images/column/cookie-regulation-ads.webp" fetchpriority="high">
+</head>
+<body>
+
+<header class="header" id="header">
+  <a href="/" class="header__logo" aria-label="株式会社Lic. トップへ"><span class="logo-mark"></span></a>
+  <nav class="gnav" aria-label="メインメニュー"><ul><li><a href="/about/"><span class="flip"><span class="en">About us</span></span></a></li><li><a href="/business/"><span class="flip"><span class="en">Business</span></span></a></li><li><a href="/sustainability/"><span class="flip"><span class="en">Sustainability</span></span></a></li><li><a href="/news/"><span class="flip"><span class="en">News</span></span></a></li><li><a href="/recruit/"><span class="flip"><span class="en">Recruit</span></span></a></li><li><a href="/column/" aria-current="page"><span class="flip"><span class="en">Column</span></span></a></li></ul></nav>
+  <a href="/contact/" class="head-contact">Contact</a>
+  <button class="menu-btn" id="menuBtn" aria-label="メニュー" aria-expanded="false"><i></i><i></i></button>
+</header>
+<div class="drawer" aria-label="メニュー">
+  <ul><li><a href="/about/"><span class="en">About us</span><span class="ja">当社について</span></a></li><li><a href="/business/"><span class="en">Business</span><span class="ja">事業内容</span></a></li><li><a href="/sustainability/"><span class="en">Sustainability</span><span class="ja">サステナビリティ</span></a></li><li><a href="/news/"><span class="en">News</span><span class="ja">ニュース</span></a></li><li><a href="/recruit/"><span class="en">Recruit</span><span class="ja">リクルート</span></a></li><li><a href="/column/"><span class="en">Column</span><span class="ja">コラム</span></a></li></ul>
+  <a href="/contact/" class="btn btn--white">お問い合わせ<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
+</div>
+
+<main>
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "サードパーティCookie規制とは？広告への影響と3つの対策", "description": "サードパーティCookie規制が広告に与える影響を整理。Chromeの廃止撤回までの経緯、SafariやiOSの制限、日本の外部送信規律、計測・リターゲティングへの影響と、中小企業がやるべき対策を優先度つきで解説します。", "image": {"@type": "ImageObject", "url": "https://lic-inc.co.jp/images/column/cookie-regulation-ads.jpg", "width": 1200, "height": 630}, "datePublished": "2026-11-02T09:00:00+09:00", "dateModified": "2026-11-16T09:00:00+09:00", "author": {"@type": "Organization", "name": "株式会社Lic. 編集部", "url": "https://lic-inc.co.jp/column/policy/"}, "publisher": {"@type": "Organization", "name": "株式会社Lic.", "url": "https://lic-inc.co.jp/", "logo": {"@type": "ImageObject", "url": "https://lic-inc.co.jp/images/favicon.png"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://lic-inc.co.jp/column/cookie-regulation-ads/"}, "articleSection": "Web広告", "keywords": "サードパーティCookie,Cookie規制,広告計測,コンバージョンAPI,外部送信規律", "wordCount": 6277, "inLanguage": "ja", "isPartOf": {"@id": "https://lic-inc.co.jp/#website"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Chromeの廃止撤回で、もう対策は不要になったのでは？", "acceptedAnswer": {"@type": "Answer", "text": "ChromeでサードパーティCookieが当面使える状態は続きますが、Safari、iPhoneのアプリ、Firefoxなどではすでに制限が入っています。とくにスマホ中心のSNS広告では影響が大きいため、対策の必要性は変わっていません。"}}, {"@type": "Question", "name": "リターゲティング広告はもう使えないのですか？", "acceptedAnswer": {"@type": "Answer", "text": "使えなくなったわけではありません。媒体内で動画を見た人や投稿に反応した人のリスト、顧客リスト、サーバー連携で返したイベントなど、サードパーティCookieに頼らないリストもあります。ただし、サイト訪問者のリストは以前より小さくなりやすいため、規模を前提にした計画は見直しが必要です。"}}, {"@type": "Question", "name": "小さな会社でも外部送信規律への対応が必要ですか？", "acceptedAnswer": {"@type": "Answer", "text": "対象かどうかは会社の規模ではなく、提供しているサービスの内容で決まります。自社のサイトやアプリが対象になるかは、総務省が公開している資料で確認し、判断に迷う場合は専門家に相談してください。対象外の場合でも、外部送信の内容をプライバシーポリシーなどで説明しておくことは、利用者の信頼につながります。"}}]}</script>
+<section class="art-head art-head--c">
+  <div class="wrap">
+    <div class="art-head__meta"><a href="/column/category/ads/" class="card__cat">Web広告</a><time datetime="2026-11-02">公開 2026.11.02</time><time datetime="2026-11-16">更新 2026.11.16</time><span>約11分で読めます</span></div>
+    <h1 class="art-head__title">サードパーティCookie規制とは？広告への影響と3つの対策</h1>
+    <p class="art-head__by">株式会社Lic. 編集部</p>
+  </div>
+</section>
+<nav class="crumbs wrap" aria-label="パンくずリスト"><ol><li><a href="/">ホーム</a></li><li><a href="/column/">コラム</a></li><li><a href="/column/category/ads/">Web広告</a></li><li><span aria-current="page">サードパーティCookie規制とは？広告への影響と3つの対策</span></li></ol></nav><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://lic-inc.co.jp/"}, {"@type": "ListItem", "position": 2, "name": "コラム", "item": "https://lic-inc.co.jp/column/"}, {"@type": "ListItem", "position": 3, "name": "Web広告", "item": "https://lic-inc.co.jp/column/category/ads/"}, {"@type": "ListItem", "position": 4, "name": "サードパーティCookie規制とは？広告への影響と3つの対策"}]}</script>
+<div class="wrap"><figure class="art-hero art-hero--c"><img src="/images/column/cookie-regulation-ads.webp" alt="サードパーティCookie規制とは？広告への影響と3つの対策" width="1200" height="630" fetchpriority="high"></figure></div>
+<div class="wrap art">
+  <nav class="art-toc" aria-label="目次">
+    <p class="art-toc__label">Contents ／ 目次</p>
+    <ol><li><a href="#s1">サードパーティCookieとは</a></li><li><a href="#s2">サードパーティCookie規制と各社の方針のこれまでの経緯</a></li><li><a href="#s3">Cookie規制は広告のどこに影響するのか</a></li><li><a href="#s4">Cookie規制に向けて今やるべき対策（優先度つき）</a></li><li><a href="#s5">やってはいけない対応</a></li><li><a href="#s6">自社の状況を確認するチェックリスト</a></li><li><a href="#s7">よくある質問</a></li><li><a href="#s8">まとめ</a></li></ol>
+  </nav>
+  <article class="prose prose--c">
+<p>サードパーティCookie規制は、Chromeでの廃止が撤回されたあとも広告に影響しています。ChromeのサードパーティCookieは当面残ることになりましたが、SafariやiPhoneのアプリでは何年も前から制限がかかり、広告の計測はすでに欠けているためです。日本の法律でも、Cookieなどを外部に送る際のルールが整えられました。</p>
+<p>基本と経緯、広告のどこに影響が出るのかを押さえたうえで、中小企業がいま取り組むべき対策を優先度つきで示します。やるべきことは、媒体のサーバー連携（コンバージョンAPIなど）を入れる、自社で持てるデータを増やす、1つの数字に頼らない評価の仕組みにする、の3つです。</p>
+<h2 id="s1"><span class="h2__no">01</span><span class="h2__t">サードパーティCookieとは</span></h2>
+<p>Cookieは、Webサイトがブラウザに保存する小さなデータです。ログイン状態やカートの中身を覚えておくために使われます。</p>
+<h3>ファーストパーティとサードパーティの違い</h3>
+<div class="tbl"><table><thead><tr><th>種類</th><th>発行元</th><th>主な用途</th><th>規制の影響</th></tr></thead><tbody><tr><td>ファーストパーティCookie</td><td>いま見ているサイト自身</td><td>ログイン保持、カート、自社サイトのアクセス解析</td><td>比較的受けにくい（期間の制限などはある）</td></tr><tr><td>サードパーティCookie</td><td>見ているサイトとは別のドメイン（広告配信会社など）</td><td>サイトをまたいだ行動の追跡、リターゲティング、広告の成果計測</td><td>強く受ける</td></tr></tbody></table></div>
+<p>サードパーティCookieを使うと、Aというサイトを見た人が、別のBというサイトに移っても同じ人だと判別できます。これが<a href="/column/retargeting-ad-basics/" class="in-link">リターゲティング広告</a>や、広告を見た人が後で購入したかどうかの計測を支えてきました。プライバシーの観点で問題視されてきたのも、この「サイトをまたいだ追跡」の部分です。</p>
+<h2 id="s2"><span class="h2__no">02</span><span class="h2__t">サードパーティCookie規制と各社の方針のこれまでの経緯</span></h2>
+<p>「Cookie規制」とひとまとめに語られますが、実際にはブラウザ各社の方針、スマホOSの方針、各国の法律という3つの流れがあります。</p>
+<h3>ブラウザ・OSの動き</h3>
+<ul class="list"><li><strong>Safari（Apple）</strong>：2020年3月、iOS 13.4・macOS 10.15.4などのSafariで、サードパーティCookieを標準ですべてブロックする仕組みが導入された</li><li><strong>iPhoneのアプリ（Apple）</strong>：iOS 14.5以降、アプリがほかの会社のアプリやサイトをまたいでユーザーを追跡するには、ユーザーの許可を得る仕組み（App Tracking Transparency）が必要になった</li><li><strong>Firefox（Mozilla）</strong>：2022年6月、サイトごとにCookieを分けて保存する「Total Cookie Protection」をデスクトップ版の全ユーザーに標準で有効にした</li><li><strong>Chrome（Google）</strong>：サードパーティCookieの段階的廃止を発表し、延期を重ねたのち、2024年7月に方針を転換。2025年4月には、サードパーティCookieの扱いを現行の設定方式のまま維持し、新たな選択画面も導入しないと発表した。さらに2025年10月、代替技術として進めていたプライバシーサンドボックスの多くの技術を、普及が進まなかったことなどを理由に終了すると発表した</li></ul>
+<p>つまり、Chromeでは「廃止されなかった」一方で、SafariとiPhoneアプリではすでに追跡が大きく制限されています。Statcounterの2026年10月の集計では、日本のモバイル端末からのWebアクセスに占めるiOSの割合は53.8%で、世界全体の27.61%より高くなっています。MMD研究所の2026年8月の調査では、メインで使うスマートフォンはiPhoneが45.6%、Androidが54.1%でした。調べ方で順位は変わりますが、日本ではiPhoneの利用者の割合が大きいので、この影響は小さくありません。</p>
+<h3>日本の法律の動き</h3>
+<ul class="list"><li><strong>個人情報保護法の改正（2022年4月施行）</strong>：Cookieなどの「個人関連情報」を、提供先が個人データとして取得することが想定される場合、提供元は本人の同意が得られていることを確認する義務が設けられた</li><li><strong>電気通信事業法の外部送信規律（2023年6月16日施行）</strong>：Webサイトやアプリが、タグなどを使って利用者の情報を外部（広告配信会社や解析ツールなど）に送信させる場合、送信される情報の内容や送信先などを通知・公表することが求められるようになった</li></ul>
+<p>外部送信規律の対象になるかどうかは、事業の内容によって変わります。自社が対象か、どこまでの対応が必要かは、総務省の資料や専門家の確認を経て判断してください。</p>
+<h2 id="s3"><span class="h2__no">03</span><span class="h2__t">Cookie規制は広告のどこに影響するのか</span></h2>
+<p>規制の影響は、広告運用の4つの場面に出ます。</p>
+<div class="tbl"><table><thead><tr><th>場面</th><th>起きること</th><th>体感としての変化</th></tr></thead><tbody><tr><td>成果の計測</td><td>広告を見た・クリックした人が、後で成果に至ったかを結びつけにくくなる</td><td>管理画面のCV数が実態より少なく出る</td></tr><tr><td>配信の最適化</td><td>成果データが減ると、媒体のAIが「どんな人が成果に至るか」を学習しにくくなる</td><td>CPAが不安定になる、学習が終わりにくい</td></tr><tr><td>リターゲティング</td><td>サイト訪問者のリストがたまりにくく、保持期間も短くなる</td><td>リストが小さく、配信量が出ない</td></tr><tr><td>効果の比較</td><td>媒体ごとに欠け方が違うため、単純な比較がしにくくなる</td><td>媒体間で数字の信頼度に差が出る</td></tr></tbody></table></div>
+<h3>「CVが減った」は、本当に減ったとは限らない</h3>
+<p>計測の欠けで特に厄介なのは、成果そのものが減ったのか、数えられなくなっただけなのかが見分けにくいことです。管理画面のCV数だけを見て「この広告は効いていない」と止めてしまうと、実際には成果を生んでいた広告を切ることになりかねません。</p>
+<h3>SNS広告への影響は「アプリ内」で起きやすい</h3>
+<p>Meta、TikTok、Xなどの広告は、多くの場合スマホアプリの中で表示され、クリックするとアプリ内のブラウザでLPが開きます。iPhoneでは、アプリの追跡許可を得られなかった人の行動が媒体に戻りにくくなるため、SNS広告はとくに計測の欠けを受けやすい媒体です。</p>
+<h2 id="s4"><span class="h2__no">04</span><span class="h2__t">Cookie規制に向けて今やるべき対策（優先度つき）</span></h2>
+<p>対策は数多くありますが、中小企業が取り組みやすい順に並べると次のとおりです。</p>
+<div class="tbl"><table><thead><tr><th>優先度</th><th>対策</th><th>目的</th><th>手間</th></tr></thead><tbody><tr><td>高</td><td>媒体のサーバー連携（Meta・TikTok・XのコンバージョンAPI、Google広告の拡張コンバージョンなど）を入れる</td><td>ブラウザを通さずに成果を媒体へ返し、計測の欠けを補う</td><td>中（ツール連携で簡単になることも多い）</td></tr><tr><td>高</td><td>自社ドメインでの計測を整える（GA4、UTMの統一）</td><td>媒体に頼らず、自社の物差しで成果を見る</td><td>小</td></tr><tr><td>高</td><td>プライバシーポリシーと外部送信の公表内容を見直す</td><td>法令への対応と、利用者の信頼の確保</td><td>小〜中</td></tr><tr><td>中</td><td>問い合わせ・会員登録・LINE友だちなど、自社で持てる接点を増やす</td><td>Cookieに頼らないリターゲティングや再接触の手段を持つ</td><td>中</td></tr><tr><td>中</td><td>顧客リストを使ったターゲティングを試す</td><td>既存顧客の除外や、似た人への配信に使う</td><td>中（同意と取り扱いのルールが前提）</td></tr><tr><td>中</td><td>評価の物差しを複数持つ（媒体の数字、GA4、社内の実数）</td><td>1つの数字の欠けで判断を誤らない</td><td>小</td></tr><tr><td>低</td><td>広告を止めた期間・地域との比較で増分を確かめる</td><td>広告が本当に成果を上乗せしているかを確認する</td><td>大（一定の予算規模が必要）</td></tr></tbody></table></div>
+<h3>1. コンバージョンAPIなどのサーバー連携を最優先で入れる</h3>
+<p>コンバージョンAPIは、問い合わせや購入の情報を、ブラウザのタグではなく自社のサーバーやツールから媒体に直接送る仕組みです。ブラウザの制限を受けにくいため、タグだけの計測に比べて成果の取りこぼしを減らせます。</p>
+<p>ECのカートシステムや予約システム、フォームツールの中には、設定画面から媒体と連携できるものもあります。開発が必要だと思い込まず、まず使っているツールの連携機能を確認しましょう。設定画面で連携できるなら自社で十分に進められます。複数のシステムをつなぐ開発が必要な場合は、社内に担当できる人がいるかを確かめてから進め方を決めましょう。</p>
+<h3>2. 自社で持てる接点を増やす</h3>
+<p>サードパーティCookieは他社のデータに頼る仕組みでした。これからは、資料請求や会員登録、<a href="/column/line-oa-setup/" class="in-link">LINE公式アカウント</a>の友だち追加など、本人の同意のうえで自社が直接つながれる接点の価値が上がります。広告で「いきなり購入」だけを狙うのではなく、まず接点をつくり、そこから育てる導線を持っておくと、計測の変化に左右されにくくなります。</p>
+<p>ただし、接点を増やすと見る場所も増えます。広告の数字は媒体の管理画面、LPの数字は解析ツール、友だち追加後の反応はLINEの管理画面と分かれるため、どの広告から来た人が成約したのかが追いにくくなります。導線を作る段階で、流入元をどこに残すかを決めておくと、後から切り分けられます。</p>
+<h3>3. 計測が欠けている前提で判断する</h3>
+<p>サーバー連携を入れても、すべての成果を数えられるとは限りません。媒体の管理画面のCV数、GA4のキーイベント数、社内で把握している問い合わせや売上の実数を並べ、その比率を見ながら判断する習慣をつけましょう。比率が安定していれば、媒体の数字が少なめに出ていても、傾向での判断は十分にできます。この比率は、LPのフォームやタグ、LINEの導線を変えるとずれることがあります。変更した日を記録しておくと、数字の変化が成果の変化なのか計測の変化なのかを見分けやすくなります。</p>
+<h2 id="s5"><span class="h2__no">05</span><span class="h2__t">やってはいけない対応</span></h2>
+<ul class="list"><li><strong>「Chromeは残るから大丈夫」と何もしない</strong>：Safari・iPhoneアプリの欠けはすでに起きている</li><li><strong>同意を得ずに顧客リストをアップロードする</strong>：個人情報の取り扱いとして問題になる。利用目的の明示と社内ルールを先に整える</li><li><strong>計測タグを増やし続ける</strong>：同じ成果を複数のタグで二重に数え、かえって数字がぶれる。何をどのタグで数えるかを一覧にしておく</li><li><strong>管理画面のCV数だけで広告を止める</strong>：数えられていない成果を見落とす。実数との比率で判断する</li></ul>
+<h2 id="s6"><span class="h2__no">06</span><span class="h2__t">自社の状況を確認するチェックリスト</span></h2>
+<ul class="list"><li>利用中の広告媒体それぞれで、ブラウザのタグに加えてサーバー連携が設定されているか</li><li>媒体の管理画面で、イベントの計測品質やマッチングの状況を確認しているか</li><li>GA4で、広告ごとに命名ルールどおりのUTMが付いているか</li><li>プライバシーポリシーに、広告や解析のために情報を外部へ送信していることが書かれているか</li><li>外部送信規律の対象かどうかを確認し、必要な公表を行っているか</li><li>問い合わせ・会員登録・LINEなど、自社が直接つながれる接点を持っているか</li><li>媒体の数字・GA4・社内の実数を並べた表を、定期的に更新しているか</li></ul>
+<h2 id="s7"><span class="h2__no">07</span><span class="h2__t">よくある質問</span></h2>
+<h3>Chromeの廃止撤回で、もう対策は不要になったのでは？</h3>
+<p>ChromeでサードパーティCookieが当面使える状態は続きますが、Safari、iPhoneのアプリ、Firefoxなどではすでに制限が入っています。とくにスマホ中心のSNS広告では影響が大きいため、対策の必要性は変わっていません。</p>
+<h3>リターゲティング広告はもう使えないのですか？</h3>
+<p>使えなくなったわけではありません。媒体内で動画を見た人や投稿に反応した人のリスト、顧客リスト、サーバー連携で返したイベントなど、サードパーティCookieに頼らないリストもあります。ただし、サイト訪問者のリストは以前より小さくなりやすいため、規模を前提にした計画は見直しが必要です。</p>
+<h3>小さな会社でも外部送信規律への対応が必要ですか？</h3>
+<p>対象かどうかは会社の規模ではなく、提供しているサービスの内容で決まります。自社のサイトやアプリが対象になるかは、総務省が公開している資料で確認し、判断に迷う場合は専門家に相談してください。対象外の場合でも、外部送信の内容をプライバシーポリシーなどで説明しておくことは、利用者の信頼につながります。</p>
+<h2 id="s8" class="is-sum"><span class="h2__no">08</span><span class="h2__t">まとめ</span></h2>
+<ul class="list"><li>サードパーティCookieは、サイトをまたいだ追跡・リターゲティング・成果計測を支えてきた</li><li>Chromeは廃止を撤回したが、SafariやiPhoneアプリ、Firefoxではすでに制限がかかっている</li><li>日本でも、個人関連情報の同意確認や外部送信規律など、Cookieまわりのルールが整えられた</li><li>影響は、成果の計測・配信の最適化・リターゲティング・効果の比較に出る</li><li>対策は、サーバー連携、自社で持てる接点づくり、複数の物差しでの判断から始める</li></ul>
+<p>Cookieをめぐる状況は今後も変わる可能性がありますが、「計測は欠ける前提で、自社の物差しを持つ」という方針はぶれません。Lic.では、SNS広告の運用とあわせて、広告からLP、LINEまでの導線と計測をひとつながりで設計することを大切にしています。</p>
+<p class="ref-head">参考</p>
+<ul class="ref"><li>WebKit「Full Third-Party Cookie Blocking and More」 <a href="https://webkit.org/blog/10218/full-third-party-cookie-blocking-and-more/" target="_blank" rel="noopener">https://webkit.org/blog/10218/full-third-party-cookie-blocking-and-more/</a></li><li>Apple Developer「User Privacy and Data Use」 <a href="https://developer.apple.com/app-store/user-privacy-and-data-use/" target="_blank" rel="noopener">https://developer.apple.com/app-store/user-privacy-and-data-use/</a></li><li>Mozilla「Firefox rolls out Total Cookie Protection by default to more users worldwide」 <a href="https://blog.mozilla.org/en/products/firefox/firefox-rolls-out-total-cookie-protection-by-default-to-all-users/" target="_blank" rel="noopener">https://blog.mozilla.org/en/products/firefox/firefox-rolls-out-total-cookie-protection-by-default-to-all-users/</a></li><li>Google Privacy Sandbox「Update on Plans for Privacy Sandbox Technologies」 <a href="https://privacysandbox.google.com/blog/update-on-plans-for-privacy-sandbox-technologies" target="_blank" rel="noopener">https://privacysandbox.google.com/blog/update-on-plans-for-privacy-sandbox-technologies</a></li><li>Web担当者Forum（2025年4月24日 サードパーティCookieに関するGoogleの方針発表の記事） <a href="https://webtan.impress.co.jp/n/2025/04/24/49074" target="_blank" rel="noopener">https://webtan.impress.co.jp/n/2025/04/24/49074</a></li><li>Statcounter「Mobile Operating System Market Share Japan」 <a href="https://gs.statcounter.com/os-market-share/mobile/japan" target="_blank" rel="noopener">https://gs.statcounter.com/os-market-share/mobile/japan</a></li><li>Statcounter「Mobile Operating System Market Share Worldwide」 <a href="https://gs.statcounter.com/os-market-share/mobile/worldwide" target="_blank" rel="noopener">https://gs.statcounter.com/os-market-share/mobile/worldwide</a></li><li>MMD研究所「2026年8月スマートフォンOSシェア調査」 <a href="https://mmdlabo.jp/investigation/detail_2567.html" target="_blank" rel="noopener">https://mmdlabo.jp/investigation/detail_2567.html</a></li><li>総務省「外部送信規律」 <a href="https://www.soumu.go.jp/main_sosiki/joho_tsusin/d_syohi/gaibusoushin_kiritsu.html" target="_blank" rel="noopener">https://www.soumu.go.jp/main_sosiki/joho_tsusin/d_syohi/gaibusoushin_kiritsu.html</a></li><li>個人情報保護委員会「法令・ガイドライン等」 <a href="https://www.ppc.go.jp/personalinfo/legal/" target="_blank" rel="noopener">https://www.ppc.go.jp/personalinfo/legal/</a></li></ul>
+    <p class="art-tags"><span>#サードパーティCookie</span><span>#Cookie規制</span><span>#広告計測</span><span>#コンバージョンAPI</span><span>#外部送信規律</span></p>
+    
+    <aside class="art-author">
+      <p class="art-author__label">この記事を書いた人</p>
+      <p class="art-author__name">株式会社Lic. 編集部</p>
+      <p class="art-author__d">SNS広告・採用広告の運用と、LP・映像などのクリエイティブ制作を手がける株式会社Lic.の編集部です。日々の運用で得た知見をもとに、媒体の公式情報を出典として確認しながら執筆しています。</p>
+      <p class="art-author__links"><a href="/about/">会社概要</a><a href="/column/policy/">編集方針</a></p>
+    </aside>
+    <aside class="art-cv">
+      <p class="art-cv__en">Contact</p>
+      <p class="art-cv__t">広告運用・採用広告のご相談はLic.へ</p>
+      <p class="art-cv__d">採用SNS広告・リードSNS広告の運用から、インハウス化の支援まで。記事の内容を自社に当てはめるとどうなるか、一緒に考えます。</p>
+      <p class="art-cv__btns"><a href="/contact/" class="art-cv__btn">お問い合わせ<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a><a href="/business/#marketing" class="art-cv__btn art-cv__btn--line">マーケティング事業を見る<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a></p>
+    </aside>
+    <nav class="art-pn" aria-label="前後の記事"><a href="/column/lookalike-audience/" class="art-pn__prev"><small>前の記事</small><span>類似オーディエンスとは？仕組みと成果が出るソースの選び方</span></a><a href="/column/creative-fatigue/" class="art-pn__next"><small>次の記事</small><span>広告クリエイティブの摩耗とは？原因と見分け方、対策</span></a></nav>
+  </article>
+</div>
+<section class="sec sec--white sec--tight">
+  <div class="wrap">
+    <div class="sec-title sec-title--row rv">
+      <div><span class="eyebrow">Related</span><h2 class="h-ja">あわせて読みたい</h2></div>
+      <a href="/column/category/ads/" class="more"><span class="ja">Web広告の記事をもっと見る</span><span class="more__arrow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span></a>
+    </div>
+    <div class="cards">
+    <a href="/column/agency-switch/" class="card card--j rv">
+      <div class="card__img"><img src="/images/column/agency-switch-s.webp" alt="広告代理店の乗り換え手順｜引き継ぎ確認10項目と切替時の注意点" width="640" height="336" loading="lazy"></div>
+      <p class="card__meta"><span class="card__cat">Web広告</span><time datetime="2026-11-02">2026.11.02</time></p>
+      <h3 class="card__title">広告代理店の乗り換え手順｜引き継ぎ確認10項目と切替時の注意点</h3>
+    </a>
+    <a href="/column/tiktok-ad-not-working/" class="card card--j rv rv-d1">
+      <div class="card__img"><img src="/images/column/tiktok-ad-not-working-s.webp" alt="TikTok広告が効果ない原因4つ｜向かない商材の見分け方も解説" width="640" height="336" loading="lazy"></div>
+      <p class="card__meta"><span class="card__cat">Web広告</span><time datetime="2026-11-02">2026.11.02</time></p>
+      <h3 class="card__title">TikTok広告が効果ない原因4つ｜向かない商材の見分け方も解説</h3>
+    </a>
+    <a href="/column/tiktok-job-ads/" class="card card--j rv rv-d2">
+      <div class="card__img"><img src="/images/column/tiktok-job-ads-s.webp" alt="TikTok求人広告とは？費用・出し方と動画構成テンプレ" width="640" height="336" loading="lazy"></div>
+      <p class="card__meta"><span class="card__cat">Web広告</span><time datetime="2026-11-02">2026.11.02</time></p>
+      <h3 class="card__title">TikTok求人広告とは？費用・出し方と動画構成テンプレ</h3>
+    </a></div>
+  </div>
+</section>
+
+<section class="cta on-dark">
+  <a href="/contact/" class="cta__link" aria-label="お問い合わせページへ">
+    <div class="cta__bg"><img src="/images/cinema.jpg" alt="" loading="lazy"></div>
+    <div class="wrap cta__in">
+      <div class="cta__head rv">
+        <p class="cta__en">Contact</p>
+        <span class="cta__arrow" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span>
+      </div>
+      <div class="cta__side rv rv-d1">
+        <p class="cta__ja">お問い合わせ</p>
+        <p class="txt">ご相談やお見積りのご依頼など<br>お気軽にお問い合わせください。</p>
+      </div>
+    </div>
+  </a>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <div class="footer__id">
+          <a href="/" class="footer__logo" aria-label="株式会社Lic."><span class="logo-mark"></span></a>
+          <ul class="sns"><li><a href="https://x.com/licinc_official" target="_blank" rel="noopener" aria-label="X"><span class="sns__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 4h4.2l10.8 16h-4.2zM19.2 4l-6.1 7M10.9 13l-6.1 7"/></svg></span></a></li><li><a href="https://www.youtube.com/@lic.inc-official" target="_blank" rel="noopener" aria-label="YouTube"><span class="sns__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5.5" width="19" height="13" rx="3.5"/><path d="M10 9.2v5.6l4.8-2.8z"/></svg></span></a></li></ul>
+        </div>
+        <p class="footer__addr"><strong>株式会社Lic.</strong>〒154-0004<br>東京都世田谷区太子堂4丁目18番15号<br>TASUKI PRIME SANGENJAYA 3F-3</p>
+      </div>
+      <nav class="footer__col footer__col--menu" aria-label="フッターメニュー">
+        <ul class="footer__nav"><li><a href="/about/"><span class="en">About us</span></a></li><li><a href="/business/"><span class="en">Business</span></a></li><li><a href="/sustainability/"><span class="en">Sustainability</span></a></li><li><a href="/news/"><span class="en">News</span></a></li><li><a href="/recruit/"><span class="en">Recruit</span></a></li><li><a href="/column/"><span class="en">Column</span></a></li></ul>
+      </nav>
+    </div>
+    <div class="footer__bottom">
+      <small>© 2026 Lic. All Rights Reserved.</small>
+      <span class="footer__links"><a href="/privacy-policy/">プライバシーポリシー</a>
+      <a href="#" class="totop" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">Back to top<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a></span>
+    </div>
+  </div>
+</footer>
+<script src="/assets/main.js?v=20261126a"></script>
+</body>
+</html>

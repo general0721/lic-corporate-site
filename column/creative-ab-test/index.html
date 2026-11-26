@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>広告のABテストのやり方｜進め方・判断基準と失敗しないコツ｜株式会社Lic.</title>
+<link rel="canonical" href="https://lic-inc.co.jp/column/creative-ab-test/">
+<meta property="og:site_name" content="株式会社Lic.">
+<meta property="og:locale" content="ja_JP">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://lic-inc.co.jp/#org", "name": "株式会社Lic.", "alternateName": "Lic.", "url": "https://lic-inc.co.jp/", "logo": "https://lic-inc.co.jp/images/favicon.png", "address": {"@type": "PostalAddress", "postalCode": "154-0004", "addressRegion": "東京都", "addressLocality": "世田谷区", "streetAddress": "太子堂4丁目18番15号 TASUKI PRIME SANGENJAYA 3F-3", "addressCountry": "JP"}, "founder": {"@type": "Person", "name": "野田貫太"}, "sameAs": ["https://x.com/licinc_official", "https://www.youtube.com/@lic.inc-official"]}, {"@type": "WebSite", "@id": "https://lic-inc.co.jp/#website", "url": "https://lic-inc.co.jp/", "name": "株式会社Lic.", "inLanguage": "ja", "publisher": {"@id": "https://lic-inc.co.jp/#org"}}]}</script>
+<meta name="description" content="広告のABテストのやり方を、検証する順番、正しい比べ方、勝ち負けの判断基準、よくある失敗まで実務の流れで解説。Meta・TikTokのテスト機能の使い方と、結果を次の制作に生かす記録テンプレも紹介します。">
+<meta property="og:title" content="広告のABテストのやり方｜進め方・判断基準と失敗しないコツ｜株式会社Lic.">
+<meta property="og:description" content="広告のABテストのやり方を、検証する順番、正しい比べ方、勝ち負けの判断基準、よくある失敗まで実務の流れで解説。Meta・TikTokのテスト機能の使い方と、結果を次の制作に生かす記録テンプレも紹介します。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://lic-inc.co.jp/column/creative-ab-test/">
+<meta property="og:image" content="https://lic-inc.co.jp/images/column/creative-ab-test.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="/images/favicon.png">
+<link rel="apple-touch-icon" href="/images/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css?v=20261126a">
+<link rel="alternate" type="application/rss+xml" title="株式会社Lic. コラム" href="https://lic-inc.co.jp/column/feed.xml"><meta property="article:published_time" content="2026-11-02T09:00:00+09:00"><meta property="article:modified_time" content="2026-11-02T09:00:00+09:00"><meta property="article:section" content="Web広告"><meta property="article:tag" content="ABテスト"><meta property="article:tag" content="広告クリエイティブ"><meta property="article:tag" content="SNS広告"><meta property="article:tag" content="Meta広告"><meta property="article:tag" content="TikTok広告"><link rel="preload" as="image" href="/images/column/creative-ab-test.webp" fetchpriority="high">
+</head>
+<body>
+
+<header class="header" id="header">
+  <a href="/" class="header__logo" aria-label="株式会社Lic. トップへ"><span class="logo-mark"></span></a>
+  <nav class="gnav" aria-label="メインメニュー"><ul><li><a href="/about/"><span class="flip"><span class="en">About us</span></span></a></li><li><a href="/business/"><span class="flip"><span class="en">Business</span></span></a></li><li><a href="/sustainability/"><span class="flip"><span class="en">Sustainability</span></span></a></li><li><a href="/news/"><span class="flip"><span class="en">News</span></span></a></li><li><a href="/recruit/"><span class="flip"><span class="en">Recruit</span></span></a></li><li><a href="/column/" aria-current="page"><span class="flip"><span class="en">Column</span></span></a></li></ul></nav>
+  <a href="/contact/" class="head-contact">Contact</a>
+  <button class="menu-btn" id="menuBtn" aria-label="メニュー" aria-expanded="false"><i></i><i></i></button>
+</header>
+<div class="drawer" aria-label="メニュー">
+  <ul><li><a href="/about/"><span class="en">About us</span><span class="ja">当社について</span></a></li><li><a href="/business/"><span class="en">Business</span><span class="ja">事業内容</span></a></li><li><a href="/sustainability/"><span class="en">Sustainability</span><span class="ja">サステナビリティ</span></a></li><li><a href="/news/"><span class="en">News</span><span class="ja">ニュース</span></a></li><li><a href="/recruit/"><span class="en">Recruit</span><span class="ja">リクルート</span></a></li><li><a href="/column/"><span class="en">Column</span><span class="ja">コラム</span></a></li></ul>
+  <a href="/contact/" class="btn btn--white">お問い合わせ<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
+</div>
+
+<main>
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "広告のABテストのやり方｜進め方・判断基準と失敗しないコツ", "description": "広告のABテストのやり方を、検証する順番、正しい比べ方、勝ち負けの判断基準、よくある失敗まで実務の流れで解説。Meta・TikTokのテスト機能の使い方と、結果を次の制作に生かす記録テンプレも紹介します。", "image": {"@type": "ImageObject", "url": "https://lic-inc.co.jp/images/column/creative-ab-test.jpg", "width": 1200, "height": 630}, "datePublished": "2026-11-02T09:00:00+09:00", "dateModified": "2026-11-02T09:00:00+09:00", "author": {"@type": "Organization", "name": "株式会社Lic. 編集部", "url": "https://lic-inc.co.jp/column/policy/"}, "publisher": {"@type": "Organization", "name": "株式会社Lic.", "url": "https://lic-inc.co.jp/", "logo": {"@type": "ImageObject", "url": "https://lic-inc.co.jp/images/favicon.png"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://lic-inc.co.jp/column/creative-ab-test/"}, "articleSection": "Web広告", "keywords": "ABテスト,広告クリエイティブ,SNS広告,Meta広告,TikTok広告", "wordCount": 6223, "inLanguage": "ja", "isPartOf": {"@id": "https://lic-inc.co.jp/#website"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "予算が少なくてもABテストはできますか？", "acceptedAnswer": {"@type": "Answer", "text": "できます。ただし、成果の件数がたまりにくいため、比べるパターンを2つに絞る、判断に使う指標をクリックなど手前の指標にする、期間を長めにとる、といった工夫が必要です。少額のうちは、差が大きく出やすい訴求軸の検証に集中するのがおすすめです。"}}, {"@type": "Question", "name": "何パターン用意すればいいですか？", "acceptedAnswer": {"@type": "Answer", "text": "1回のテストで比べるのは2〜4案が目安です。パターンを増やすほど1案あたりのデータが少なくなり、結論が出るまでに時間がかかります。"}}, {"@type": "Question", "name": "媒体ごとに同じ結果になりますか？", "acceptedAnswer": {"@type": "Answer", "text": "同じになるとは限りません。配信面の見られ方やユーザー層が違うため、Metaで勝った訴求がTikTokでも勝つとは言えません。媒体ごとに検証し、共通して勝つ要素があれば、それを自社の強い訴求として扱います。"}}]}</script>
+<section class="art-head art-head--c">
+  <div class="wrap">
+    <div class="art-head__meta"><a href="/column/category/ads/" class="card__cat">Web広告</a><time datetime="2026-11-02">公開 2026.11.02</time><span>約11分で読めます</span></div>
+    <h1 class="art-head__title">広告のABテストのやり方｜進め方・判断基準と失敗しないコツ</h1>
+    <p class="art-head__by">株式会社Lic. 編集部</p>
+  </div>
+</section>
+<nav class="crumbs wrap" aria-label="パンくずリスト"><ol><li><a href="/">ホーム</a></li><li><a href="/column/">コラム</a></li><li><a href="/column/category/ads/">Web広告</a></li><li><span aria-current="page">広告のABテストのやり方｜進め方・判断基準と失敗しないコツ</span></li></ol></nav><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://lic-inc.co.jp/"}, {"@type": "ListItem", "position": 2, "name": "コラム", "item": "https://lic-inc.co.jp/column/"}, {"@type": "ListItem", "position": 3, "name": "Web広告", "item": "https://lic-inc.co.jp/column/category/ads/"}, {"@type": "ListItem", "position": 4, "name": "広告のABテストのやり方｜進め方・判断基準と失敗しないコツ"}]}</script>
+<div class="wrap"><figure class="art-hero art-hero--c"><img src="/images/column/creative-ab-test.webp" alt="広告のABテストのやり方｜進め方・判断基準と失敗しないコツ" width="1200" height="630" fetchpriority="high"></figure></div>
+<div class="wrap art">
+  <nav class="art-toc" aria-label="目次">
+    <p class="art-toc__label">Contents ／ 目次</p>
+    <ol><li><a href="#s1">広告クリエイティブのABテストとは</a></li><li><a href="#s2">ABテストで検証する順番は影響の大きい要素から</a></li><li><a href="#s3">ABテストの案の作り方：訴求軸の洗い出し</a></li><li><a href="#s4">ABテストを正しく比べるための設計</a></li><li><a href="#s5">ABテストの勝ち負けの判断基準</a></li><li><a href="#s6">ABテストでよくある失敗と対策</a></li><li><a href="#s7">ABテストの結果を残す記録テンプレ</a></li><li><a href="#s8">勝ちパターンを次の検証に横展開する方法</a></li><li><a href="#s9">よくある質問</a></li><li><a href="#s10">まとめ</a></li></ol>
+  </nav>
+  <article class="prose prose--c">
+<p>広告のABテストのやり方は、1つの要素だけを変えた複数の広告を同じ条件で配信し、どちらの成果が良いかを事前に決めた数字で比べる、という流れが基本です。うまくいかない原因は、パターンの数が足りないことではなく、「何を・どの順番で・何の数字で」比べるかが決まっていないことがほとんどです。</p>
+<p>広告クリエイティブを例に、検証の順番、正しい比べ方、勝ち負けの判断基準、結果の記録方法を実務の流れに沿って説明します。影響の大きい「訴求軸」から1要素ずつ検証し、毎回の結果を同じ形式で記録していけば、勝ちパターンが社内に積み上がっていきます。</p>
+<h2 id="s1"><span class="h2__no">01</span><span class="h2__t">広告クリエイティブのABテストとは</span></h2>
+<p>ABテストとは、1つの要素だけを変えた2つ（またはそれ以上）の広告を同じ条件で配信し、どちらの成果が良いかを比べる方法です。</p>
+<p>SNS広告では、ターゲティングや入札の多くを媒体のAIが自動で最適化するようになりました。運用者が直接コントロールできて、成果への影響も大きい変数として、クリエイティブの重要性が増しています。だからこそ、感覚ではなく検証で「当たり」を見つける仕組みが必要です。</p>
+<h3>「たくさん出して良いものを残す」との違い</h3>
+<p>複数の広告を同じ広告セットに入れておくと、媒体は反応の良い広告に自動で配信を寄せます。これは成果を出すには便利ですが、配信量が偏るため、厳密な比較にはなりません。負けた広告が「本当に悪かった」のか「ほとんど配信されなかっただけ」なのかが区別できないからです。</p>
+<ul class="list"><li><strong>自動の最適化に任せる</strong>：とにかく成果を出したいとき。学びは残りにくい</li><li><strong>ABテストで比べる</strong>：次のクリエイティブに生かせる学びを得たいとき</li></ul>
+<p>どちらが正しいというより、目的に応じて使い分けるものです。大事な仮説を確かめたいときは、ABテストの形で比べましょう。</p>
+<h3>ABテストのメリット</h3>
+<ul class="list"><li><strong>感覚ではなく数字で判断できる</strong>：「こちらの方が良さそう」という社内の好みではなく、実際の反応で決められる</li><li><strong>勝った理由が次の制作に生きる</strong>：1要素ずつ比べるため、何が効いたのかを言葉にして残せる</li><li><strong>社内の合意を取りやすい</strong>：結果を根拠に説明できるので、デザインや訴求の方針を決めやすくなる</li><li><strong>大きな失敗を避けられる</strong>：全面的に切り替える前に、予算の一部で新しい案を試せる</li></ul>
+<h3>ABテストを始めるタイミング</h3>
+<p>ABテストは、次のような場面で始めると学びを得やすくなります。</p>
+<ul class="list"><li>新しい商品やキャンペーンの配信を始めるとき</li><li>成果が頭打ちになり、次の打ち手が見えないとき</li><li>同じクリエイティブを長く配信して、反応が落ちてきたとき</li><li>訴求やLPを大きく変える前に、方向性を確かめたいとき</li></ul>
+<h3>検索広告やLPでも考え方は同じ</h3>
+<p>この記事はSNS広告のクリエイティブを中心に扱いますが、検索広告の広告文やLPのテストでも、「変える要素を1つにする」「同じ条件で配信する」「見る指標を先に決める」という原則は変わりません。Google広告にはキャンペーンを分割して比べる「カスタムテスト」があり、LINEヤフーの検索広告でも、既存のキャンペーンから比較用のキャンペーンを作り、配信機会を均等に分けて比べるA/Bテスト機能が提供されています。</p>
+<h2 id="s2"><span class="h2__no">02</span><span class="h2__t">ABテストで検証する順番は影響の大きい要素から</span></h2>
+<p>クリエイティブの要素は無数にあります。訴求軸、フォーマット、冒頭、ビジュアル、コピー、色、CTA……。これらを同時に変えると、成果が上がっても下がっても、何が効いたのかがわかりません。検証は、影響の大きい要素から1つずつ進めます。</p>
+<div class="tbl"><table><thead><tr><th>順番</th><th>検証する要素</th><th>問い</th><th>例</th></tr></thead><tbody><tr><td>1</td><td>訴求軸</td><td>何を言うか</td><td>価格の安さ／時間の節約／仕上がり／安心感</td></tr><tr><td>2</td><td>フォーマット</td><td>どう見せるか</td><td>静止画／カルーセル／縦型動画</td></tr><tr><td>3</td><td>冒頭（フック）</td><td>止まってもらえるか</td><td>最初の1〜3秒、いちばん目に入る要素</td></tr><tr><td>4</td><td>表現</td><td>誰がどう伝えるか</td><td>人物の有無、実際の利用者の声、図解</td></tr><tr><td>5</td><td>細部</td><td>押してもらえるか</td><td>コピーの言い回し、色、ボタン文言</td></tr></tbody></table></div>
+<h3>1. 訴求軸：最も差が出やすい要素</h3>
+<p>同じ商品でも、どの価値を前面に出すかで反応は大きく変わります。まずは訴求軸の異なる案を2〜4本用意し、どの軸に反応があるかを見極めます。ここで勝ち筋が見つかれば、以降の検証の土台になります。</p>
+<h3>2. フォーマット：配信面との相性を見る</h3>
+<p>訴求軸が決まったら、静止画・カルーセル・縦型動画などの見せ方を比べます。同じメッセージでも、フィードとリール・ストーリーズでは見られ方が違うため、配信面との相性もここで確認します。</p>
+<h3>3. 冒頭（フック）：スクロールを止める要素</h3>
+<p>動画なら最初の数秒、静止画ならいちばん目に入る要素です。どんなに良い内容でも、指を止めてもらえなければ見てもらえません。同じ動画の冒頭だけを差し替えて比べると、効果がわかりやすくなります。</p>
+<h3>4〜5. 表現と細部：最後に詰める要素</h3>
+<p>人物の出し方や、コピーの言い回し、色、ボタン文言などは、差が小さく出ることが多い要素です。上の3つが固まってから取り組むほうが、少ない予算で成果につながります。</p>
+<aside class="note"><p class="note__label">Point</p><p>「色を変えたらCTRが上がった」という結果は、訴求軸が固まっていないうちは再現しにくいものです。細部の検証は、勝ちパターンが見えてからにしましょう。</p></aside>
+<h2 id="s3"><span class="h2__no">03</span><span class="h2__t">ABテストの案の作り方：訴求軸の洗い出し</span></h2>
+<p>順番がわかっても、比べる案そのものが似たり寄ったりでは差が出ません。特に最初の訴求軸の検証では、「言い方を変えただけ」ではなく、「お客様が買う理由」そのものが違う案を用意することが大切です。訴求軸の候補は、次のような場所から集めます。</p>
+<ul class="list"><li><strong><a href="/column/social-proof/" class="in-link">お客様の声</a>・クチコミ</strong>：購入の決め手として何度も出てくる言葉は、有力な訴求軸の候補になる</li><li><strong>営業・カスタマーサポートの現場</strong>：よく聞かれる質問や、成約前に不安に思われている点は、裏返すと訴求になる</li><li><strong>買わなかった理由</strong>：価格、手間、効果への疑問など、離脱の理由を解消する案を作る</li><li><strong>競合の広告</strong>：競合が使っていない軸は、差別化の候補になる。ただし表現をそのまま真似しない</li></ul>
+<h3>案を並べて「違い」を確かめる</h3>
+<p>集めた候補は、1行で言い切れる形にして並べます。たとえば家事代行サービスなら、次のように整理できます。</p>
+<div class="tbl"><table><thead><tr><th>訴求軸</th><th>1行で言うと</th><th>想定する相手</th></tr></thead><tbody><tr><td>時間</td><td>週末の家事時間を、家族との時間に</td><td>共働きの子育て世帯</td></tr><tr><td>仕上がり</td><td>プロの掃除で、水回りが新品のように</td><td>自分では落としきれない汚れに悩む人</td></tr><tr><td>手軽さ</td><td>1回から、スマホで予約できる</td><td>初めて家事代行を使う人</td></tr><tr><td>安心</td><td>研修を受けたスタッフが、毎回同じ人で伺います</td><td>家に人を入れることに不安がある人</td></tr></tbody></table></div>
+<p>1行にしたとき、案同士が似ていたら、それは同じ訴求軸の言い換えです。想定する相手まで違うかどうかを、案を作る段階で確認しておきましょう。</p>
+<h2 id="s4"><span class="h2__no">04</span><span class="h2__t">ABテストを正しく比べるための設計</span></h2>
+<h3>変える要素は1つだけにする</h3>
+<p>いちばん基本的で、いちばん崩れやすいルールです。訴求軸を比べるときは、フォーマットや尺、配色はそろえます。「ついでにコピーも直した」が入ると、結果の解釈ができなくなります。</p>
+<h3>媒体のテスト機能を使う</h3>
+<p>主要な媒体には、配信を公平に分けて比べる機能があります。</p>
+<ul class="list"><li><strong><a href="/column/meta-ad-basics/" class="in-link">Meta広告</a></strong>：広告マネージャで「A/Bテスト」を作成できます。テストする変数以外をそろえることが推奨されており、広告マネージャで作るテストは1〜30日の範囲で期間を設定します</li><li><strong><a href="/column/tiktok-ad-basics/" class="in-link">TikTok広告</a></strong>：「スプリットテスト」で、オーディエンスを同数の2グループに分けて配信できます。1回のテストで選べる変数は1つで、期間は最低7日間が推奨、最大30日です。結果は信頼レベル90％で「より効果的な広告セットが判明」または「なし」と表示されます</li></ul>
+<p>テスト機能を使わず、広告を手動でオン・オフして比べる方法は、配信の時期や条件がずれるため、信頼できる結果になりにくいとMetaも案内しています。</p>
+<h3>見る指標を事前に決める</h3>
+<p>検証を始める前に、「何の数字で勝ち負けを決めるか」を決めておきます。</p>
+<ul class="list"><li><strong><a href="/column/ctr-improvement/" class="in-link">CTR</a>（クリック率）</strong>：クリエイティブが興味を引けているか</li><li><strong><a href="/column/ad-metrics-guide/" class="in-link">CPA</a>（獲得単価）</strong>：最終的な成果につながっているか</li><li><strong>動画の視聴維持率</strong>：どこで離脱しているか</li></ul>
+<p>CTRが高くても、LPで成約しなければ意味がありません。最終的な判断は、CPAや成約数など事業の成果に近い指標で行い、CTRや視聴維持率は「なぜ勝ったか」を考える材料として使います。</p>
+<p>CPAが合わないときは、原因がクリエイティブの外にあることもあります。広告で約束した内容とLPがずれていたり、LINE登録や問い合わせのあとの流れが途切れていたりすると、勝ち案に入れ替えても成果は変わりにくいものです。どこまでが広告の問題かを切り分けてから、次の案に進みます。</p>
+<h2 id="s5"><span class="h2__no">05</span><span class="h2__t">ABテストの勝ち負けの判断基準</span></h2>
+<h3>件数がたまるまで判断しない</h3>
+<p>表示回数や成果の件数が少ない段階の差は、偶然の範囲であることが少なくありません。Metaは、最適化の対象となるイベントが1週間に約50件発生する設定を推奨しており、件数が足りないと配信システムの学習（情報収集）が十分に進まないと説明しています。</p>
+<p>成果の件数が十分にたまらない場合は、より手前の指標（クリックやランディングページビュー）で比べる、テスト期間を延ばす、比べるパターン数を減らす、といった調整をします。</p>
+<h3>判断の3パターンを決めておく</h3>
+<p>結果は、次の3つのどれかに分類します。</p>
+<ul class="list"><li><strong>勝ち</strong>：事前に決めた指標で、明確な差がついた。勝った案を次の検証の基準にする</li><li><strong>負け</strong>：差がついたが、新しい案のほうが悪かった。なぜ負けたかを仮説として記録する</li><li><strong>引き分け</strong>：差がはっきりしない。その要素は成果への影響が小さいと考え、次の要素の検証に進む</li></ul>
+<p>見落とされがちなのが「引き分け」です。差がつかないこと自体も、「その要素にはこだわらなくていい」という大事な学びです。</p>
+<h3>途中で設定を変えない</h3>
+<p>テスト中に予算や配信対象、クリエイティブを変えると、比較の前提が崩れます。TikTokのヘルプでも、テスト開始後の変更は結果に影響したり再審査を招いたりするおそれがあるため避けるよう案内されています。</p>
+<h2 id="s6"><span class="h2__no">06</span><span class="h2__t">ABテストでよくある失敗と対策</span></h2>
+<div class="tbl"><table><thead><tr><th>よくある失敗</th><th>何が起きるか</th><th>対策</th></tr></thead><tbody><tr><td>一度に複数の要素を変える</td><td>何が効いたかわからない</td><td>変える要素は1つに限定する</td></tr><tr><td>2〜3日で結論を出す</td><td>偶然の差を「勝ち」と判断する</td><td>期間と件数を事前に決める</td></tr><tr><td>パターンを増やしすぎる</td><td>1案あたりのデータが足りない</td><td>1回のテストは2〜4案に絞る</td></tr><tr><td>CTRだけで勝ちを決める</td><td>成果につながらない広告が残る</td><td>最終判断はCPAや成約数で行う</td></tr><tr><td>結果を記録しない</td><td>同じ検証を繰り返す</td><td>毎回同じ形式で記録する</td></tr></tbody></table></div>
+<h2 id="s7"><span class="h2__no">07</span><span class="h2__t">ABテストの結果を残す記録テンプレ</span></h2>
+<p>検証は、数をこなすことより学びが残ることが大切です。毎回、次の項目を同じ形式で記録しておくと、チーム内の共有や、担当者が変わったときの引き継ぎがスムーズになります。</p>
+<ul class="list"><li><strong>検証テーマ</strong>：例）訴求軸の比較（価格 vs 時間短縮）</li><li><strong>仮説</strong>：例）忙しい層には「時間が減る」訴求のほうが響くはず</li><li><strong>変えた要素／そろえた条件</strong>：例）コピーと冒頭のテキストのみ変更。画像・尺・配信対象は同一</li><li><strong>判断指標と期間</strong>：例）CPA、14日間</li><li><strong>結果</strong>：勝ち／負け／引き分けと、主要な数字</li><li><strong>学び</strong>：例）時間短縮の訴求は、平日夜の配信で特に反応が良かった</li><li><strong>次の一手</strong>：例）時間短縮の訴求で、動画フォーマットを検証する</li></ul>
+<p>仮説を「Aを変えれば、Bという理由でCが良くなる」という形で書いておくと、負けたときにも何が間違っていたのかを振り返れます。</p>
+<h2 id="s8"><span class="h2__no">08</span><span class="h2__t">勝ちパターンを次の検証に横展開する方法</span></h2>
+<p>勝ったクリエイティブは、そのまま回し続けるだけでなく、要素に分解して次の検証に生かします。</p>
+<ul class="list"><li>勝った訴求軸のまま、別のフォーマットで作る</li><li>勝ったフックを使って、別の訴求軸を試す</li><li>同じ人に何度も表示されて反応が落ちる「疲弊」に備え、近いトーンの新作を用意しておく</li></ul>
+<p>勝ちパターンの反応も、いずれは落ちていきます。反応が落ちはじめる前に次の候補を育てておくことが、成果を安定させるコツです。</p>
+<p>こうした検証は、案を用意し、テスト期間を待ち、結果を読み、次の案を作るという工程の繰り返しです。担当者が他業務と兼務している場合、止まりやすいのは配信の設定より、次の素材の準備と結果の記録です。1回のテストに必要な本数と、次の素材を誰がいつまでに作るかを先に書き出してみると、自社の体制で回せるかどうかが見えてきます。</p>
+<h2 id="s9"><span class="h2__no">09</span><span class="h2__t">よくある質問</span></h2>
+<h3>予算が少なくてもABテストはできますか？</h3>
+<p>できます。ただし、成果の件数がたまりにくいため、比べるパターンを2つに絞る、判断に使う指標をクリックなど手前の指標にする、期間を長めにとる、といった工夫が必要です。少額のうちは、差が大きく出やすい訴求軸の検証に集中するのがおすすめです。</p>
+<h3>何パターン用意すればいいですか？</h3>
+<p>1回のテストで比べるのは2〜4案が目安です。パターンを増やすほど1案あたりのデータが少なくなり、結論が出るまでに時間がかかります。</p>
+<h3>媒体ごとに同じ結果になりますか？</h3>
+<p>同じになるとは限りません。配信面の見られ方やユーザー層が違うため、Metaで勝った訴求がTikTokでも勝つとは言えません。媒体ごとに検証し、共通して勝つ要素があれば、それを自社の強い訴求として扱います。</p>
+<h2 id="s10" class="is-sum"><span class="h2__no">10</span><span class="h2__t">まとめ</span></h2>
+<ul class="list"><li>クリエイティブ検証は「訴求軸→フォーマット→冒頭→表現→細部」の順で進める</li><li>一度に変える要素は1つ。媒体のA/Bテスト・スプリットテスト機能で公平に比べる</li><li>判断の指標・期間・件数を事前に決め、最終判断は成果に近い指標で行う</li><li>結果は「勝ち・負け・引き分け」に分け、引き分けも学びとして記録する</li><li>勝ちパターンは分解して横展開し、疲弊する前に次の候補を育てる</li></ul>
+<p>Lic.では、広告クリエイティブの制作と広告運用を分けずに考え、検証の結果を次の制作に反映する流れを大切にしています。</p>
+<p class="ref-head">参考</p>
+<ul class="ref"><li>Metaビジネスヘルプセンター「A/Bテストのベストプラクティス」 <a href="https://ja-jp.facebook.com/business/help/290009911394576" target="_blank" rel="noopener">https://ja-jp.facebook.com/business/help/290009911394576</a></li><li>Metaビジネスヘルプセンター「A/Bテストについて」 <a href="https://www.facebook.com/business/help/1738164643098669" target="_blank" rel="noopener">https://www.facebook.com/business/help/1738164643098669</a></li><li>Metaビジネスヘルプセンター「コンバージョンをまったく獲得できないと予想された場合のアドバイス」 <a href="https://ja-jp.facebook.com/business/help/197634954160445" target="_blank" rel="noopener">https://ja-jp.facebook.com/business/help/197634954160445</a></li><li>TikTok広告マネージャー ヘルプ「スプリットテストについて」 <a href="https://ads.tiktok.com/help/article/split-testing?lang=ja" target="_blank" rel="noopener">https://ads.tiktok.com/help/article/split-testing?lang=ja</a></li><li>TikTok広告マネージャー ヘルプ「スプリットテストのベストプラクティス」 <a href="https://ads.tiktok.com/help/article/split-test-best-practices?lang=ja" target="_blank" rel="noopener">https://ads.tiktok.com/help/article/split-test-best-practices?lang=ja</a></li><li>Google 広告ヘルプ「カスタムテストを設定する」 <a href="https://support.google.com/google-ads/answer/6261395?hl=ja" target="_blank" rel="noopener">https://support.google.com/google-ads/answer/6261395?hl=ja</a></li><li>LINEヤフー for Business「【検索広告】A/Bテスト機能の提供について」 <a href="https://www.lycbiz.com/jp/news/yahoo-ads/20240924-01/" target="_blank" rel="noopener">https://www.lycbiz.com/jp/news/yahoo-ads/20240924-01/</a></li></ul>
+    <p class="art-tags"><span>#ABテスト</span><span>#広告クリエイティブ</span><span>#SNS広告</span><span>#Meta広告</span><span>#TikTok広告</span></p>
+    
+    <aside class="art-author">
+      <p class="art-author__label">この記事を書いた人</p>
+      <p class="art-author__name">株式会社Lic. 編集部</p>
+      <p class="art-author__d">SNS広告・採用広告の運用と、LP・映像などのクリエイティブ制作を手がける株式会社Lic.の編集部です。日々の運用で得た知見をもとに、媒体の公式情報を出典として確認しながら執筆しています。</p>
+      <p class="art-author__links"><a href="/about/">会社概要</a><a href="/column/policy/">編集方針</a></p>
+    </aside>
+    <aside class="art-cv">
+      <p class="art-cv__en">Contact</p>
+      <p class="art-cv__t">広告運用・採用広告のご相談はLic.へ</p>
+      <p class="art-cv__d">採用SNS広告・リードSNS広告の運用から、インハウス化の支援まで。記事の内容を自社に当てはめるとどうなるか、一緒に考えます。</p>
+      <p class="art-cv__btns"><a href="/contact/" class="art-cv__btn">お問い合わせ<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a><a href="/business/#marketing" class="art-cv__btn art-cv__btn--line">マーケティング事業を見る<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a></p>
+    </aside>
+    <nav class="art-pn" aria-label="前後の記事"><a href="/column/heatmap-analysis/" class="art-pn__prev"><small>前の記事</small><span>ヒートマップ分析のやり方｜3種類の見方と進め方5ステップ</span></a><a href="/column/social-proof/" class="art-pn__next"><small>次の記事</small><span>お客様の声・実績の見せ方｜LPで信頼を高める社会的証明の使い方</span></a></nav>
+  </article>
+</div>
+<section class="sec sec--white sec--tight">
+  <div class="wrap">
+    <div class="sec-title sec-title--row rv">
+      <div><span class="eyebrow">Related</span><h2 class="h-ja">あわせて読みたい</h2></div>
+      <a href="/column/category/ads/" class="more"><span class="ja">Web広告の記事をもっと見る</span><span class="more__arrow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span></a>
+    </div>
+    <div class="cards">
+    <a href="/column/tiktok-ad-not-working/" class="card card--j rv">
+      <div class="card__img"><img src="/images/column/tiktok-ad-not-working-s.webp" alt="TikTok広告が効果ない原因4つ｜向かない商材の見分け方も解説" width="640" height="336" loading="lazy"></div>
+      <p class="card__meta"><span class="card__cat">Web広告</span><time datetime="2026-11-02">2026.11.02</time></p>
+      <h3 class="card__title">TikTok広告が効果ない原因4つ｜向かない商材の見分け方も解説</h3>
+    </a>
+    <a href="/column/tiktok-ad-basics/" class="card card--j rv rv-d1">
+      <div class="card__img"><img src="/images/column/tiktok-ad-basics-s.webp" alt="TikTok広告とは？費用・種類・始め方と動画の作り方" width="640" height="336" loading="lazy"></div>
+      <p class="card__meta"><span class="card__cat">Web広告</span><time datetime="2026-11-02">2026.11.02</time></p>
+      <h3 class="card__title">TikTok広告とは？費用・種類・始め方と動画の作り方</h3>
+    </a>
+    <a href="/column/retargeting-ad-basics/" class="card card--j rv rv-d2">
+      <div class="card__img"><img src="/images/column/retargeting-ad-basics-s.webp" alt="リターゲティング広告とは？仕組み・設定のコツと広告文例" width="640" height="336" loading="lazy"></div>
+      <p class="card__meta"><span class="card__cat">Web広告</span><time datetime="2026-11-02">2026.11.02</time></p>
+      <h3 class="card__title">リターゲティング広告とは？仕組み・設定のコツと広告文例</h3>
+    </a></div>
+  </div>
+</section>
+
+<section class="cta on-dark">
+  <a href="/contact/" class="cta__link" aria-label="お問い合わせページへ">
+    <div class="cta__bg"><img src="/images/cinema.jpg" alt="" loading="lazy"></div>
+    <div class="wrap cta__in">
+      <div class="cta__head rv">
+        <p class="cta__en">Contact</p>
+        <span class="cta__arrow" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span>
+      </div>
+      <div class="cta__side rv rv-d1">
+        <p class="cta__ja">お問い合わせ</p>
+        <p class="txt">ご相談やお見積りのご依頼など<br>お気軽にお問い合わせください。</p>
+      </div>
+    </div>
+  </a>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <div class="footer__id">
+          <a href="/" class="footer__logo" aria-label="株式会社Lic."><span class="logo-mark"></span></a>
+          <ul class="sns"><li><a href="https://x.com/licinc_official" target="_blank" rel="noopener" aria-label="X"><span class="sns__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 4h4.2l10.8 16h-4.2zM19.2 4l-6.1 7M10.9 13l-6.1 7"/></svg></span></a></li><li><a href="https://www.youtube.com/@lic.inc-official" target="_blank" rel="noopener" aria-label="YouTube"><span class="sns__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5.5" width="19" height="13" rx="3.5"/><path d="M10 9.2v5.6l4.8-2.8z"/></svg></span></a></li></ul>
+        </div>
+        <p class="footer__addr"><strong>株式会社Lic.</strong>〒154-0004<br>東京都世田谷区太子堂4丁目18番15号<br>TASUKI PRIME SANGENJAYA 3F-3</p>
+      </div>
+      <nav class="footer__col footer__col--menu" aria-label="フッターメニュー">
+        <ul class="footer__nav"><li><a href="/about/"><span class="en">About us</span></a></li><li><a href="/business/"><span class="en">Business</span></a></li><li><a href="/sustainability/"><span class="en">Sustainability</span></a></li><li><a href="/news/"><span class="en">News</span></a></li><li><a href="/recruit/"><span class="en">Recruit</span></a></li><li><a href="/column/"><span class="en">Column</span></a></li></ul>
+      </nav>
+    </div>
+    <div class="footer__bottom">
+      <small>© 2026 Lic. All Rights Reserved.</small>
+      <span class="footer__links"><a href="/privacy-policy/">プライバシーポリシー</a>
+      <a href="#" class="totop" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">Back to top<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a></span>
+    </div>
+  </div>
+</footer>
+<script src="/assets/main.js?v=20261126a"></script>
+</body>
+</html>

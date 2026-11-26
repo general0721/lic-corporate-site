@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>類似オーディエンスとは？仕組みと成果が出るソースの選び方｜株式会社Lic.</title>
+<link rel="canonical" href="https://lic-inc.co.jp/column/lookalike-audience/">
+<meta property="og:site_name" content="株式会社Lic.">
+<meta property="og:locale" content="ja_JP">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://lic-inc.co.jp/#org", "name": "株式会社Lic.", "alternateName": "Lic.", "url": "https://lic-inc.co.jp/", "logo": "https://lic-inc.co.jp/images/favicon.png", "address": {"@type": "PostalAddress", "postalCode": "154-0004", "addressRegion": "東京都", "addressLocality": "世田谷区", "streetAddress": "太子堂4丁目18番15号 TASUKI PRIME SANGENJAYA 3F-3", "addressCountry": "JP"}, "founder": {"@type": "Person", "name": "野田貫太"}, "sameAs": ["https://x.com/licinc_official", "https://www.youtube.com/@lic.inc-official"]}, {"@type": "WebSite", "@id": "https://lic-inc.co.jp/#website", "url": "https://lic-inc.co.jp/", "name": "株式会社Lic.", "inLanguage": "ja", "publisher": {"@id": "https://lic-inc.co.jp/#org"}}]}</script>
+<meta name="description" content="類似オーディエンス（類似拡張）の仕組みと、MetaやGoogle広告での仕様を公式情報をもとに解説。成果を左右するソースの選び方を質の高い順に整理した表、規模の決め方、自動ターゲティングとの関係、よくある失敗がわかります。">
+<meta property="og:title" content="類似オーディエンスとは？仕組みと成果が出るソースの選び方｜株式会社Lic.">
+<meta property="og:description" content="類似オーディエンス（類似拡張）の仕組みと、MetaやGoogle広告での仕様を公式情報をもとに解説。成果を左右するソースの選び方を質の高い順に整理した表、規模の決め方、自動ターゲティングとの関係、よくある失敗がわかります。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://lic-inc.co.jp/column/lookalike-audience/">
+<meta property="og:image" content="https://lic-inc.co.jp/images/column/lookalike-audience.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="/images/favicon.png">
+<link rel="apple-touch-icon" href="/images/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css?v=20261126a">
+<link rel="alternate" type="application/rss+xml" title="株式会社Lic. コラム" href="https://lic-inc.co.jp/column/feed.xml"><meta property="article:published_time" content="2026-11-02T09:00:00+09:00"><meta property="article:modified_time" content="2026-11-02T09:00:00+09:00"><meta property="article:section" content="Web広告"><meta property="article:tag" content="類似オーディエンス"><meta property="article:tag" content="類似拡張"><meta property="article:tag" content="Meta広告"><meta property="article:tag" content="ターゲティング"><meta property="article:tag" content="カスタムオーディエンス"><link rel="preload" as="image" href="/images/column/lookalike-audience.webp" fetchpriority="high">
+</head>
+<body>
+
+<header class="header" id="header">
+  <a href="/" class="header__logo" aria-label="株式会社Lic. トップへ"><span class="logo-mark"></span></a>
+  <nav class="gnav" aria-label="メインメニュー"><ul><li><a href="/about/"><span class="flip"><span class="en">About us</span></span></a></li><li><a href="/business/"><span class="flip"><span class="en">Business</span></span></a></li><li><a href="/sustainability/"><span class="flip"><span class="en">Sustainability</span></span></a></li><li><a href="/news/"><span class="flip"><span class="en">News</span></span></a></li><li><a href="/recruit/"><span class="flip"><span class="en">Recruit</span></span></a></li><li><a href="/column/" aria-current="page"><span class="flip"><span class="en">Column</span></span></a></li></ul></nav>
+  <a href="/contact/" class="head-contact">Contact</a>
+  <button class="menu-btn" id="menuBtn" aria-label="メニュー" aria-expanded="false"><i></i><i></i></button>
+</header>
+<div class="drawer" aria-label="メニュー">
+  <ul><li><a href="/about/"><span class="en">About us</span><span class="ja">当社について</span></a></li><li><a href="/business/"><span class="en">Business</span><span class="ja">事業内容</span></a></li><li><a href="/sustainability/"><span class="en">Sustainability</span><span class="ja">サステナビリティ</span></a></li><li><a href="/news/"><span class="en">News</span><span class="ja">ニュース</span></a></li><li><a href="/recruit/"><span class="en">Recruit</span><span class="ja">リクルート</span></a></li><li><a href="/column/"><span class="en">Column</span><span class="ja">コラム</span></a></li></ul>
+  <a href="/contact/" class="btn btn--white">お問い合わせ<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
+</div>
+
+<main>
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "類似オーディエンスとは？仕組みと成果が出るソースの選び方", "description": "類似オーディエンス（類似拡張）の仕組みと、MetaやGoogle広告での仕様を公式情報をもとに解説。成果を左右するソースの選び方を質の高い順に整理した表、規模の決め方、自動ターゲティングとの関係、よくある失敗がわかります。", "image": {"@type": "ImageObject", "url": "https://lic-inc.co.jp/images/column/lookalike-audience.jpg", "width": 1200, "height": 630}, "datePublished": "2026-11-02T09:00:00+09:00", "dateModified": "2026-11-02T09:00:00+09:00", "author": {"@type": "Organization", "name": "株式会社Lic. 編集部", "url": "https://lic-inc.co.jp/column/policy/"}, "publisher": {"@type": "Organization", "name": "株式会社Lic.", "url": "https://lic-inc.co.jp/", "logo": {"@type": "ImageObject", "url": "https://lic-inc.co.jp/images/favicon.png"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://lic-inc.co.jp/column/lookalike-audience/"}, "articleSection": "Web広告", "keywords": "類似オーディエンス,類似拡張,Meta広告,ターゲティング,カスタムオーディエンス", "wordCount": 4525, "inLanguage": "ja", "isPartOf": {"@id": "https://lic-inc.co.jp/#website"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "類似オーディエンスはどの媒体でも使えますか？", "acceptedAnswer": {"@type": "Answer", "text": "Meta、Google広告のほか、TikTokやXなど多くの広告媒体に、似た考え方の機能があります。呼び方や条件は媒体ごとに違うため、それぞれの公式ヘルプで確認してください。"}}, {"@type": "Question", "name": "ソースの人数が足りないときはどうすればいいですか？", "acceptedAnswer": {"@type": "Answer", "text": "購入者だけで足りない場合は、申し込みフォームまで進んだ人など、少し範囲を広げたソースから始める方法があります。成果の件数がたまったら、より質の高いソースに切り替えましょう。"}}, {"@type": "Question", "name": "類似オーディエンスと興味関心のターゲティング、どちらが良いですか？", "acceptedAnswer": {"@type": "Answer", "text": "一概には言えません。自社のお客様のデータがある程度たまっているなら、類似オーディエンスのほうが自社に合う人に届きやすいことがあります。両方を同じクリエイティブで試して比べるのが確実です。"}}]}</script>
+<section class="art-head art-head--c">
+  <div class="wrap">
+    <div class="art-head__meta"><a href="/column/category/ads/" class="card__cat">Web広告</a><time datetime="2026-11-02">公開 2026.11.02</time><span>約8分で読めます</span></div>
+    <h1 class="art-head__title">類似オーディエンスとは？仕組みと成果が出るソースの選び方</h1>
+    <p class="art-head__by">株式会社Lic. 編集部</p>
+  </div>
+</section>
+<nav class="crumbs wrap" aria-label="パンくずリスト"><ol><li><a href="/">ホーム</a></li><li><a href="/column/">コラム</a></li><li><a href="/column/category/ads/">Web広告</a></li><li><span aria-current="page">類似オーディエンスとは？仕組みと成果が出るソースの選び方</span></li></ol></nav><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://lic-inc.co.jp/"}, {"@type": "ListItem", "position": 2, "name": "コラム", "item": "https://lic-inc.co.jp/column/"}, {"@type": "ListItem", "position": 3, "name": "Web広告", "item": "https://lic-inc.co.jp/column/category/ads/"}, {"@type": "ListItem", "position": 4, "name": "類似オーディエンスとは？仕組みと成果が出るソースの選び方"}]}</script>
+<div class="wrap"><figure class="art-hero art-hero--c"><img src="/images/column/lookalike-audience.webp" alt="類似オーディエンスとは？仕組みと成果が出るソースの選び方" width="1200" height="630" fetchpriority="high"></figure></div>
+<div class="wrap art">
+  <nav class="art-toc" aria-label="目次">
+    <p class="art-toc__label">Contents ／ 目次</p>
+    <ol><li><a href="#s1">類似オーディエンスとは？既存のお客様に似た人を探す機能</a></li><li><a href="#s2">MetaとGoogle広告の類似オーディエンスの仕様</a></li><li><a href="#s3">類似オーディエンスの成果を左右する「ソースの質」</a></li><li><a href="#s4">類似オーディエンスの規模（割合）の決め方</a></li><li><a href="#s5">類似オーディエンスと自動ターゲティングの関係</a></li><li><a href="#s6">類似オーディエンスのよくある失敗と対策</a></li><li><a href="#s7">類似オーディエンスを使うときのチェックリスト</a></li><li><a href="#s8">よくある質問</a></li><li><a href="#s9">まとめ</a></li></ol>
+  </nav>
+  <article class="prose prose--c">
+<p>類似オーディエンスは、すでに自社と接点のある人に「似た人」を媒体が探してくれる機能で、新規獲得に役立ちます。成果は設定の細かさより「何に似せるか（ソースの質）」でほとんど決まるため、作ってみたものの良くなったのかわからないときは、まずソースを見直すのが近道です。以下では仕組み、MetaとGoogle広告での仕様、ソースの選び方、規模の決め方、最近の自動ターゲティングとの関係、よくある失敗を順に説明します。</p>
+<h2 id="s1"><span class="h2__no">01</span><span class="h2__t">類似オーディエンスとは？既存のお客様に似た人を探す機能</span></h2>
+<p>類似オーディエンスは、自社が持っている顧客リストやサイト訪問者などのデータ（ソース）をもとに、媒体がそれに似た特徴を持つ人を探し、配信の対象にする機能です。媒体によって「類似オーディエンス」「類似セグメント」「類似拡張」など呼び方が異なりますが、考え方は同じです。</p>
+<h3>カスタムオーディエンスとの違い</h3>
+<div class="tbl"><table><thead><tr><th>種類</th><th>届く相手</th><th>主な使い道</th></tr></thead><tbody><tr><td>カスタムオーディエンス</td><td>ソースに含まれる本人（サイト訪問者、顧客リストの人など）</td><td>リターゲティング、既存顧客への案内、除外</td></tr><tr><td>類似オーディエンス</td><td>ソースの人に似た、まだ接点のない人</td><td>新規獲得</td></tr></tbody></table></div>
+<p>カスタムオーディエンスは「すでに知っている人」に、類似オーディエンスは「まだ知らないけれど、お客様になりそうな人」に届ける機能です。類似オーディエンスを作るには、もとになるカスタムオーディエンスが必要です。</p>
+<h2 id="s2"><span class="h2__no">02</span><span class="h2__t">MetaとGoogle広告の類似オーディエンスの仕様</span></h2>
+<p>ここでは、MetaとGoogle広告の公式の開発者向けドキュメントで確認できる内容を整理します。仕様は変わることがあるため、設定の前に管理画面や公式ヘルプで最新の内容を確認してください。</p>
+<h3>Meta（Facebook・Instagram）</h3>
+<ul class="list"><li><strong>ソースの人数</strong>：もとになるオーディエンスには、少なくとも100人が必要とされています。コンバージョンをもとにする場合は、100件以上のユニークなコンバージョンが必要で、200件以上が推奨されています</li><li><strong>規模の指定</strong>：配信したい国の人口に対する割合で指定します。1%がもっともソースに近く、割合を大きくするほど届く人数は増え、似ている度合いは下がります</li><li><strong>作成にかかる時間</strong>：作成から反映までに、1〜6時間ほどかかることがあるとされています</li><li><strong>更新</strong>：広告セットで使われている類似オーディエンスは、3日ごとに更新されるとされています</li></ul>
+<h3>Google広告</h3>
+<ul class="list"><li><strong>使えるキャンペーン</strong>：類似セグメントは、デマンド ジェネレーション キャンペーンで使う機能とされています</li><li><strong>ソースの人数</strong>：もとになるリストの合計に、一致するアクティブなユーザーが100人以上含まれている必要があります</li><li><strong>規模の指定</strong>：「狭い」「バランス」「広い」の3段階から選びます</li><li><strong>更新</strong>：1〜2日ごとに更新され、キャンペーン開始の2〜3日前に作成しておくことが推奨されています</li></ul>
+<aside class="note"><p class="note__label">Point</p><p>最低人数を満たしていれば作成はできますが、人数が少ないと媒体が特徴をつかみにくくなります。最低条件は「作れるライン」であって、「成果が出るライン」ではないと考えておきましょう。</p></aside>
+<h2 id="s3"><span class="h2__no">03</span><span class="h2__t">類似オーディエンスの成果を左右する「ソースの質」</span></h2>
+<p>類似オーディエンスは、ソースの人に似た人を探します。つまり、ソースに含まれる人の質が、そのまま届く人の質になります。</p>
+<h3>ソースの候補を質の高い順に整理</h3>
+<div class="tbl"><table><thead><tr><th>順位の目安</th><th>ソース</th><th>特徴</th></tr></thead><tbody><tr><td>高い</td><td>高額購入者・リピーター・長く続いている顧客</td><td>「理想のお客様」に近い。人数は少なくなりがち</td></tr><tr><td>↑</td><td>購入者・成約者全体</td><td>成果に至った人。件数がたまれば使いやすい</td></tr><tr><td>↑</td><td>申し込み・問い合わせをした人</td><td>成約しなかった人も含む</td></tr><tr><td>↓</td><td>申し込みフォームまで進んだ人、価格ページを見た人</td><td>関心は高いが、成果には至っていない</td></tr><tr><td>↓</td><td>サイト訪問者全体</td><td>人数は多いが、目的のない訪問も含む</td></tr><tr><td>低い</td><td>動画を少しだけ見た人、SNSで反応した人全体</td><td>集めやすいが、成果とのつながりは弱い</td></tr></tbody></table></div>
+<p>上に行くほど質は高く、人数は少なくなります。ソースは「質」と「人数」のバランスで選びます。</p>
+<h3>ソース選びのポイント</h3>
+<ul class="list"><li><strong>成果の近くにいる人を選ぶ</strong>：サイト訪問者全体より、購入者や成約者のほうが、似た人も成果に近くなりやすい</li><li><strong>最近のデータを使う</strong>：何年も前の顧客リストより、直近の顧客のほうが今の商品やサービスに合った人に似せられる</li><li><strong>ノイズを除く</strong>：社内の関係者、テストで申し込んだ人、キャンセルした人は、ソースから外す</li><li><strong>目的ごとに分ける</strong>：商品が複数ある場合は、商品ごとの購入者でソースを分けると、それぞれに合った人を探せる</li></ul>
+<p>ソースを成約者に寄せるには、申し込みのあとに誰が成約したかを記録しておく必要があります。フォーム、LINE、営業の記録が別々に管理されていると、成約者だけのリストを作る作業が手作業になり、更新が止まりやすくなります。リストを誰がいつ更新するかを決めておくことが、設定そのものと同じくらい大切です。</p>
+<h3>顧客リストを使うときの注意</h3>
+<p>顧客リストをソースに使う場合は、メールアドレスや電話番号などの個人情報を扱います。プライバシーポリシーでの利用目的の明示など、社内のルールと法令に沿っているかを事前に確認してください。媒体へのアップロード時にはデータがハッシュ化されて照合されますが、元のリストの管理には注意が必要です。</p>
+<h2 id="s4"><span class="h2__no">04</span><span class="h2__t">類似オーディエンスの規模（割合）の決め方</span></h2>
+<p>Metaでは、類似オーディエンスの規模を国の人口に対する割合で指定します。</p>
+<div class="tbl"><table><thead><tr><th>規模</th><th>特徴</th><th>向いている場面</th></tr></thead><tbody><tr><td>小さい（1%前後）</td><td>ソースにもっとも近い人。人数は少ない</td><td>まず試すとき、予算が少ないとき</td></tr><tr><td>中くらい</td><td>似ている度合いと人数のバランス</td><td>1%で成果が出て、配信量を増やしたいとき</td></tr><tr><td>大きい</td><td>人数は多いが、似ている度合いは下がる</td><td>予算が大きい、認知も兼ねたいとき</td></tr></tbody></table></div>
+<p>最初は小さい規模から試し、成果が確認できたら段階的に広げるのが一般的な進め方です。1%で配信量が足りなくなったら、規模を広げた類似オーディエンスを別の広告セットで試し、成果を比べます。</p>
+<h2 id="s5"><span class="h2__no">05</span><span class="h2__t">類似オーディエンスと自動ターゲティングの関係</span></h2>
+<p>最近の媒体は、機械学習で配信先を自動的に広げる仕組みが中心になっています。Metaでは、類似オーディエンスやカスタムオーディエンスを「配信先を探すための手がかり」として扱い、成果が見込める場合はその外にも広げて配信する設定が用意されています。</p>
+<p>この場合、類似オーディエンスは「この範囲にだけ配信する」という厳密な条件ではなく、「こういう人を探してほしい」というヒントとして働きます。</p>
+<ul class="list"><li><strong>自動で広げる設定を使う場合</strong>：類似オーディエンスは、媒体に良いお客様の特徴を教える手がかりになる</li><li><strong>範囲を厳密に指定したい場合</strong>：設定によって、自動で広げない形にできることがある</li></ul>
+<p>どちらが良いかは、商材や予算によって変わります。両方を試して、<a href="/column/ad-metrics-guide/" class="in-link">CPA</a>や成果の質で比べるのが確実です。設定の名称や動きは変わることがあるため、管理画面の表示を確認しながら進めてください。</p>
+<h2 id="s6"><span class="h2__no">06</span><span class="h2__t">類似オーディエンスのよくある失敗と対策</span></h2>
+<div class="tbl"><table><thead><tr><th>よくある失敗</th><th>起きること</th><th>対策</th></tr></thead><tbody><tr><td>サイト訪問者全体をソースにする</td><td>目的のない訪問者に似た人まで集まり、成果が出にくい</td><td>購入者・成約者など、成果に近い人をソースにする</td></tr><tr><td>最低人数ぎりぎりで作る</td><td>特徴がつかみにくく、精度が上がらない</td><td>人数がたまるまで、ほかのターゲティングと並行して待つ</td></tr><tr><td>既存顧客を除外していない</td><td>すでにお客様の人に新規向けの広告が届く</td><td>購入者・既存顧客のカスタムオーディエンスを除外する</td></tr><tr><td>ソースを作ったまま放置する</td><td>古い顧客の特徴に似せ続ける</td><td>顧客リストは定期的に更新する</td></tr><tr><td>規模の違う類似を同時に重ねる</td><td>同じ人が複数の広告セットに入り、配信が競合する</td><td>規模ごとに分けて比べるか、まとめて1つにする</td></tr><tr><td>類似オーディエンスだけで判断する</td><td>クリエイティブが合っていないのに、ターゲティングのせいにする</td><td>同じクリエイティブで比べて評価する</td></tr></tbody></table></div>
+<p>ソースや規模を変えても成果が動かないときは、届く相手以外も確かめます。類似オーディエンスで届くのは、まだ自社を知らない人です。広告やLPの説明が既存顧客向けのままだと、似た人に届いていても申し込みにはつながりません。また、購入データがまだ少ない段階なら、類似を作り込むより、広めの設定で配信しながらデータをためるほうが、自社で無理なく進められます。</p>
+<h2 id="s7"><span class="h2__no">07</span><span class="h2__t">類似オーディエンスを使うときのチェックリスト</span></h2>
+<ul class="list"><li>ソースは、成果に近い人（購入者・成約者など）になっているか</li><li>社内関係者・テスト・キャンセルの人をソースから除いたか</li><li>ソースの人数は十分か</li><li>既存顧客・成果に至った人を配信から除外したか</li><li>規模は小さいところから試しているか</li><li>自動で広げる設定を使うか、範囲を指定するかを決めたか</li><li>顧客リストの扱いが、社内ルールと法令に沿っているか</li></ul>
+<h2 id="s8"><span class="h2__no">08</span><span class="h2__t">よくある質問</span></h2>
+<h3>類似オーディエンスはどの媒体でも使えますか？</h3>
+<p>Meta、Google広告のほか、TikTokやXなど多くの広告媒体に、似た考え方の機能があります。呼び方や条件は媒体ごとに違うため、それぞれの公式ヘルプで確認してください。</p>
+<h3>ソースの人数が足りないときはどうすればいいですか？</h3>
+<p>購入者だけで足りない場合は、申し込みフォームまで進んだ人など、少し範囲を広げたソースから始める方法があります。成果の件数がたまったら、より質の高いソースに切り替えましょう。</p>
+<h3>類似オーディエンスと興味関心のターゲティング、どちらが良いですか？</h3>
+<p>一概には言えません。自社のお客様のデータがある程度たまっているなら、類似オーディエンスのほうが自社に合う人に届きやすいことがあります。両方を同じクリエイティブで試して比べるのが確実です。</p>
+<h2 id="s9" class="is-sum"><span class="h2__no">09</span><span class="h2__t">まとめ</span></h2>
+<ul class="list"><li>類似オーディエンスは、既存のお客様に似た人を媒体が探す、新規獲得のための機能</li><li>MetaもGoogle広告も、ソースには最低100人程度が必要。仕様は公式情報で確認する</li><li>成果は「ソースの質」で決まる。購入者・成約者など成果に近い人をソースにする</li><li>規模は小さく始めて、成果を見ながら広げる</li><li>自動ターゲティングの中では「探す手がかり」として働く。既存顧客の除外を忘れない</li></ul>
+<p>類似オーディエンスは、自社のお客様のデータが育つほど力を発揮します。Lic.では、広告の配信設定だけでなく、成果のデータが正しくたまる計測と、その先の導線まで含めて運用を設計することを大切にしています。</p>
+<p class="ref-head">参考</p>
+<ul class="ref"><li>Meta for Developers「Lookalike Audiences」 <a href="https://developers.facebook.com/docs/marketing-api/audiences/guides/lookalike-audiences" target="_blank" rel="noopener">https://developers.facebook.com/docs/marketing-api/audiences/guides/lookalike-audiences</a></li><li>Google Ads API「類似オーディエンス セグメント」 <a href="https://developers.google.com/google-ads/api/docs/remarketing/audience-segments/lookalike-audiences?hl=ja" target="_blank" rel="noopener">https://developers.google.com/google-ads/api/docs/remarketing/audience-segments/lookalike-audiences?hl=ja</a></li><li>Metaビジネスヘルプセンター「類似オーディエンスについて」 <a href="https://www.facebook.com/business/help/164749007013531" target="_blank" rel="noopener">https://www.facebook.com/business/help/164749007013531</a></li></ul>
+    <p class="art-tags"><span>#類似オーディエンス</span><span>#類似拡張</span><span>#Meta広告</span><span>#ターゲティング</span><span>#カスタムオーディエンス</span></p>
+    
+    <aside class="art-author">
+      <p class="art-author__label">この記事を書いた人</p>
+      <p class="art-author__name">株式会社Lic. 編集部</p>
+      <p class="art-author__d">SNS広告・採用広告の運用と、LP・映像などのクリエイティブ制作を手がける株式会社Lic.の編集部です。日々の運用で得た知見をもとに、媒体の公式情報を出典として確認しながら執筆しています。</p>
+      <p class="art-author__links"><a href="/about/">会社概要</a><a href="/column/policy/">編集方針</a></p>
+    </aside>
+    <aside class="art-cv">
+      <p class="art-cv__en">Contact</p>
+      <p class="art-cv__t">広告運用・採用広告のご相談はLic.へ</p>
+      <p class="art-cv__d">採用SNS広告・リードSNS広告の運用から、インハウス化の支援まで。記事の内容を自社に当てはめるとどうなるか、一緒に考えます。</p>
+      <p class="art-cv__btns"><a href="/contact/" class="art-cv__btn">お問い合わせ<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a><a href="/business/#marketing" class="art-cv__btn art-cv__btn--line">マーケティング事業を見る<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a></p>
+    </aside>
+    <nav class="art-pn" aria-label="前後の記事"><a href="/column/ad-frequency/" class="art-pn__prev"><small>前の記事</small><span>フリークエンシーとは？見方と広告疲れを防ぐ対策</span></a><a href="/column/cookie-regulation-ads/" class="art-pn__next"><small>次の記事</small><span>サードパーティCookie規制とは？広告への影響と3つの対策</span></a></nav>
+  </article>
+</div>
+<section class="sec sec--white sec--tight">
+  <div class="wrap">
+    <div class="sec-title sec-title--row rv">
+      <div><span class="eyebrow">Related</span><h2 class="h-ja">あわせて読みたい</h2></div>
+      <a href="/column/category/ads/" class="more"><span class="ja">Web広告の記事をもっと見る</span><span class="more__arrow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span></a>
+    </div>
+    <div class="cards">
+    <a href="/column/x-ad-targeting/" class="card card--j rv">
+      <div class="card__img"><img src="/images/column/x-ad-targeting-s.webp" alt="X広告のターゲティング設定｜3つの分類と失敗しない組み合わせ方" width="640" height="336" loading="lazy"></div>
+      <p class="card__meta"><span class="card__cat">Web広告</span><time datetime="2026-11-02">2026.11.02</time></p>
+      <h3 class="card__title">X広告のターゲティング設定｜3つの分類と失敗しない組み合わせ方</h3>
+    </a>
+    <a href="/column/instagram-ad-not-working/" class="card card--j rv rv-d1">
+      <div class="card__img"><img src="/images/column/instagram-ad-not-working-s.webp" alt="Instagram広告が効果ない4つの原因｜見直す順番" width="640" height="336" loading="lazy"></div>
+      <p class="card__meta"><span class="card__cat">Web広告</span><time datetime="2026-11-02">2026.11.02</time></p>
+      <h3 class="card__title">Instagram広告が効果ない4つの原因｜見直す順番</h3>
+    </a>
+    <a href="/column/instagram-job-ads/" class="card card--j rv rv-d2">
+      <div class="card__img"><img src="/images/column/instagram-job-ads-s.webp" alt="Instagram求人広告の出し方｜必須の6情報と広告文テンプレ" width="640" height="336" loading="lazy"></div>
+      <p class="card__meta"><span class="card__cat">Web広告</span><time datetime="2026-11-02">2026.11.02</time></p>
+      <h3 class="card__title">Instagram求人広告の出し方｜必須の6情報と広告文テンプレ</h3>
+    </a></div>
+  </div>
+</section>
+
+<section class="cta on-dark">
+  <a href="/contact/" class="cta__link" aria-label="お問い合わせページへ">
+    <div class="cta__bg"><img src="/images/cinema.jpg" alt="" loading="lazy"></div>
+    <div class="wrap cta__in">
+      <div class="cta__head rv">
+        <p class="cta__en">Contact</p>
+        <span class="cta__arrow" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span>
+      </div>
+      <div class="cta__side rv rv-d1">
+        <p class="cta__ja">お問い合わせ</p>
+        <p class="txt">ご相談やお見積りのご依頼など<br>お気軽にお問い合わせください。</p>
+      </div>
+    </div>
+  </a>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <div class="footer__id">
+          <a href="/" class="footer__logo" aria-label="株式会社Lic."><span class="logo-mark"></span></a>
+          <ul class="sns"><li><a href="https://x.com/licinc_official" target="_blank" rel="noopener" aria-label="X"><span class="sns__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 4h4.2l10.8 16h-4.2zM19.2 4l-6.1 7M10.9 13l-6.1 7"/></svg></span></a></li><li><a href="https://www.youtube.com/@lic.inc-official" target="_blank" rel="noopener" aria-label="YouTube"><span class="sns__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5.5" width="19" height="13" rx="3.5"/><path d="M10 9.2v5.6l4.8-2.8z"/></svg></span></a></li></ul>
+        </div>
+        <p class="footer__addr"><strong>株式会社Lic.</strong>〒154-0004<br>東京都世田谷区太子堂4丁目18番15号<br>TASUKI PRIME SANGENJAYA 3F-3</p>
+      </div>
+      <nav class="footer__col footer__col--menu" aria-label="フッターメニュー">
+        <ul class="footer__nav"><li><a href="/about/"><span class="en">About us</span></a></li><li><a href="/business/"><span class="en">Business</span></a></li><li><a href="/sustainability/"><span class="en">Sustainability</span></a></li><li><a href="/news/"><span class="en">News</span></a></li><li><a href="/recruit/"><span class="en">Recruit</span></a></li><li><a href="/column/"><span class="en">Column</span></a></li></ul>
+      </nav>
+    </div>
+    <div class="footer__bottom">
+      <small>© 2026 Lic. All Rights Reserved.</small>
+      <span class="footer__links"><a href="/privacy-policy/">プライバシーポリシー</a>
+      <a href="#" class="totop" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">Back to top<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a></span>
+    </div>
+  </div>
+</footer>
+<script src="/assets/main.js?v=20261126a"></script>
+</body>
+</html>

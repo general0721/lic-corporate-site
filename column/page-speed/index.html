@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LPの表示速度を改善する方法｜3つの指標と点検チェックリスト｜株式会社Lic.</title>
+<link rel="canonical" href="https://lic-inc.co.jp/column/page-speed/">
+<meta property="og:site_name" content="株式会社Lic.">
+<meta property="og:locale" content="ja_JP">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://lic-inc.co.jp/#org", "name": "株式会社Lic.", "alternateName": "Lic.", "url": "https://lic-inc.co.jp/", "logo": "https://lic-inc.co.jp/images/favicon.png", "address": {"@type": "PostalAddress", "postalCode": "154-0004", "addressRegion": "東京都", "addressLocality": "世田谷区", "streetAddress": "太子堂4丁目18番15号 TASUKI PRIME SANGENJAYA 3F-3", "addressCountry": "JP"}, "founder": {"@type": "Person", "name": "野田貫太"}, "sameAs": ["https://x.com/licinc_official", "https://www.youtube.com/@lic.inc-official"]}, {"@type": "WebSite", "@id": "https://lic-inc.co.jp/#website", "url": "https://lic-inc.co.jp/", "name": "株式会社Lic.", "inLanguage": "ja", "publisher": {"@id": "https://lic-inc.co.jp/#org"}}]}</script>
+<meta name="description" content="LPの表示速度を改善する方法を、Googleの指標と基準値をもとに解説。遅さが広告の成果に響く理由、PageSpeed Insightsでの測り方、原因別の対策、制作会社に頼むことの切り分け、公開前の点検表がわかります。">
+<meta property="og:title" content="LPの表示速度を改善する方法｜3つの指標と点検チェックリスト｜株式会社Lic.">
+<meta property="og:description" content="LPの表示速度を改善する方法を、Googleの指標と基準値をもとに解説。遅さが広告の成果に響く理由、PageSpeed Insightsでの測り方、原因別の対策、制作会社に頼むことの切り分け、公開前の点検表がわかります。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://lic-inc.co.jp/column/page-speed/">
+<meta property="og:image" content="https://lic-inc.co.jp/images/column/page-speed.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="/images/favicon.png">
+<link rel="apple-touch-icon" href="/images/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css?v=20261126a">
+<link rel="alternate" type="application/rss+xml" title="株式会社Lic. コラム" href="https://lic-inc.co.jp/column/feed.xml"><meta property="article:published_time" content="2026-11-02T09:00:00+09:00"><meta property="article:modified_time" content="2026-11-02T09:00:00+09:00"><meta property="article:section" content="デザイン"><meta property="article:tag" content="表示速度"><meta property="article:tag" content="LP改善"><meta property="article:tag" content="Core Web Vitals"><meta property="article:tag" content="PageSpeed Insights"><meta property="article:tag" content="CVR改善"><link rel="preload" as="image" href="/images/column/page-speed.webp" fetchpriority="high">
+</head>
+<body>
+
+<header class="header" id="header">
+  <a href="/" class="header__logo" aria-label="株式会社Lic. トップへ"><span class="logo-mark"></span></a>
+  <nav class="gnav" aria-label="メインメニュー"><ul><li><a href="/about/"><span class="flip"><span class="en">About us</span></span></a></li><li><a href="/business/"><span class="flip"><span class="en">Business</span></span></a></li><li><a href="/sustainability/"><span class="flip"><span class="en">Sustainability</span></span></a></li><li><a href="/news/"><span class="flip"><span class="en">News</span></span></a></li><li><a href="/recruit/"><span class="flip"><span class="en">Recruit</span></span></a></li><li><a href="/column/" aria-current="page"><span class="flip"><span class="en">Column</span></span></a></li></ul></nav>
+  <a href="/contact/" class="head-contact">Contact</a>
+  <button class="menu-btn" id="menuBtn" aria-label="メニュー" aria-expanded="false"><i></i><i></i></button>
+</header>
+<div class="drawer" aria-label="メニュー">
+  <ul><li><a href="/about/"><span class="en">About us</span><span class="ja">当社について</span></a></li><li><a href="/business/"><span class="en">Business</span><span class="ja">事業内容</span></a></li><li><a href="/sustainability/"><span class="en">Sustainability</span><span class="ja">サステナビリティ</span></a></li><li><a href="/news/"><span class="en">News</span><span class="ja">ニュース</span></a></li><li><a href="/recruit/"><span class="en">Recruit</span><span class="ja">リクルート</span></a></li><li><a href="/column/"><span class="en">Column</span><span class="ja">コラム</span></a></li></ul>
+  <a href="/contact/" class="btn btn--white">お問い合わせ<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
+</div>
+
+<main>
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "LPの表示速度を改善する方法｜3つの指標と点検チェックリスト", "description": "LPの表示速度を改善する方法を、Googleの指標と基準値をもとに解説。遅さが広告の成果に響く理由、PageSpeed Insightsでの測り方、原因別の対策、制作会社に頼むことの切り分け、公開前の点検表がわかります。", "image": {"@type": "ImageObject", "url": "https://lic-inc.co.jp/images/column/page-speed.jpg", "width": 1200, "height": 630}, "datePublished": "2026-11-02T09:00:00+09:00", "dateModified": "2026-11-02T09:00:00+09:00", "author": {"@type": "Organization", "name": "株式会社Lic. 編集部", "url": "https://lic-inc.co.jp/column/policy/"}, "publisher": {"@type": "Organization", "name": "株式会社Lic.", "url": "https://lic-inc.co.jp/", "logo": {"@type": "ImageObject", "url": "https://lic-inc.co.jp/images/favicon.png"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://lic-inc.co.jp/column/page-speed/"}, "articleSection": "デザイン", "keywords": "表示速度,LP改善,Core Web Vitals,PageSpeed Insights,CVR改善", "wordCount": 5494, "inLanguage": "ja", "isPartOf": {"@id": "https://lic-inc.co.jp/#website"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Q. PageSpeed Insightsのスコアは何点を目指せばよいですか", "acceptedAnswer": {"@type": "Answer", "text": "スコアそのものより、LCP・INP・CLSの3つの指標が「良好」の目安に入っているかを優先して見るのがおすすめです。スコアは測るたびに多少ぶれるうえ、ページの役割によって必要な速さも違います。数字を追いかけすぎて、伝えるべき写真や情報まで削ってしまっては本末転倒です。"}}, {"@type": "Question", "name": "Q. ノーコードツールで作ったLPでも改善できますか", "acceptedAnswer": {"@type": "Answer", "text": "ツールによって設定できる範囲は違いますが、画像の圧縮、ファーストビューの作り方の見直し、不要な埋め込みやタグの整理は、多くのツールで取り組めます。サーバーまわりの設定はツール側に任せる形になるので、まずは画像とタグから見直しましょう。"}}, {"@type": "Question", "name": "Q. 動画を使いたい場合はどうすればよいですか", "acceptedAnswer": {"@type": "Answer", "text": "動画は伝える力が大きい一方、ページを重くしやすい素材です。ファーストビューでは静止画のサムネイルを表示し、タップしたら再生する形にする、ファーストビューより下に置くなど、最初の表示を妨げない工夫をすると、伝える力と速さを両立しやすくなります。"}}]}</script>
+<section class="art-head art-head--c">
+  <div class="wrap">
+    <div class="art-head__meta"><a href="/column/category/design/" class="card__cat">デザイン</a><time datetime="2026-11-02">公開 2026.11.02</time><span>約10分で読めます</span></div>
+    <h1 class="art-head__title">LPの表示速度を改善する方法｜3つの指標と点検チェックリスト</h1>
+    <p class="art-head__by">株式会社Lic. 編集部</p>
+  </div>
+</section>
+<nav class="crumbs wrap" aria-label="パンくずリスト"><ol><li><a href="/">ホーム</a></li><li><a href="/column/">コラム</a></li><li><a href="/column/category/design/">デザイン</a></li><li><span aria-current="page">LPの表示速度を改善する方法｜3つの指標と点検チェックリスト</span></li></ol></nav><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://lic-inc.co.jp/"}, {"@type": "ListItem", "position": 2, "name": "コラム", "item": "https://lic-inc.co.jp/column/"}, {"@type": "ListItem", "position": 3, "name": "デザイン", "item": "https://lic-inc.co.jp/column/category/design/"}, {"@type": "ListItem", "position": 4, "name": "LPの表示速度を改善する方法｜3つの指標と点検チェックリスト"}]}</script>
+<div class="wrap"><figure class="art-hero art-hero--c"><img src="/images/column/page-speed.webp" alt="LPの表示速度を改善する方法｜3つの指標と点検チェックリスト" width="1200" height="630" fetchpriority="high"></figure></div>
+<div class="wrap art">
+  <nav class="art-toc" aria-label="目次">
+    <p class="art-toc__label">Contents ／ 目次</p>
+    <ol><li><a href="#s1">表示速度が広告の成果に響く理由</a></li><li><a href="#s2">表示速度を測る3つの指標（Core Web Vitals）</a></li><li><a href="#s3">表示速度の測り方と原因の調べ方</a></li><li><a href="#s4">LPの表示が遅い原因別の改善策</a></li><li><a href="#s5">自社でできること、制作会社に頼むこと</a></li><li><a href="#s6">公開前の表示速度の点検表</a></li><li><a href="#s7">表示速度の改善効果を広告とLPの数字で確かめる</a></li><li><a href="#s8">よくある質問</a></li><li><a href="#s9">まとめ</a></li></ol>
+  </nav>
+  <article class="prose prose--c">
+<p>LPの表示速度を改善するなら、「画像」「広告や計測のタグ」「最初の1画面の作り方」の3つから手をつけると、効果の大きい対策から順に進められます。広告から来た人にとって、LPが表示されるまでの数秒は何も起きていない時間で、その間に戻られてしまえば、広告費はクリックの時点で支払い済みです。クリックは取れているのに申し込みが伸びないとき、原因がデザインやコピーではなく表示の遅さにあることは珍しくありません。成果に響く理由、Googleの指標による測り方、原因別の改善策、自社でできることと制作会社に頼むことの切り分けを順に整理します。</p>
+<h2 id="s1"><span class="h2__no">01</span><span class="h2__t">表示速度が広告の成果に響く理由</span></h2>
+<h3>読み込みが遅いほど直帰されやすくなる</h3>
+<p>Googleが公開しているマーケティング向けの情報サイト「Think with Google」では、ページの読み込み時間が1秒から3秒に延びると、直帰の確率が32%上がると紹介されています。わずか2秒の差でも、読み手の行動は変わるということです。</p>
+<h3>広告の場合、離脱はそのまま費用のむだになる</h3>
+<p>自然検索やSNSの投稿から来た人が戻るのと違い、広告から来た人が表示を待たずに戻ると、そのクリックに支払った費用は回収できません。同じ広告費でも、LPが速ければ読まれる人が増え、遅ければ減ります。表示速度は、技術的な話であると同時に、広告費の効率の話でもあります。</p>
+<h3>SNS広告の読み手は、とくに待たない</h3>
+<p>SNS広告から来る人は、流し見の途中でたまたまタップした人です。もともと強い目的を持って探していたわけではないため、待たされると、あっさりアプリに戻ります。通勤中の電車など、通信が不安定な環境で開かれることも多い点も意識しておきましょう。</p>
+<aside class="note"><p class="note__label">Point</p><p>LPの改善というとコピーやデザインに目が向きがちですが、表示されなければどちらも読まれません。改善の順番として、まず速度を確かめる価値があります。</p></aside>
+<h2 id="s2"><span class="h2__no">02</span><span class="h2__t">表示速度を測る3つの指標（Core Web Vitals）</span></h2>
+<p>Googleは、ページの体験を測る指標として「Core Web Vitals（コアウェブバイタル）」を示しています。LPの速度を考えるときも、この3つが共通言語になります。</p>
+<div class="tbl"><table><thead><tr><th>指標</th><th>何を測るか</th><th>「良好」の目安</th></tr></thead><tbody><tr><td>LCP（Largest Contentful Paint）</td><td>画面の中で最も大きな要素（メイン画像や見出しなど）が表示されるまでの時間</td><td>2.5秒以内</td></tr><tr><td>INP（Interaction to Next Paint）</td><td>タップなどの操作に対して、画面が反応するまでの時間</td><td>200ミリ秒以下</td></tr><tr><td>CLS（Cumulative Layout Shift）</td><td>読み込み中に、レイアウトがどれだけずれるか</td><td>0.1以下</td></tr></tbody></table></div>
+<p>web.devの解説では、これらの目標値は、モバイルとデスクトップを分けたうえで、訪問の75パーセンタイル（遅いほうから4分の1にあたる位置）で達成することがすすめられています。平均値ではなく、「多くの人にとって十分に速いか」で判断するということです。</p>
+<p>LPで特に重要なのはLCPです。<a href="/column/first-view-design/" class="in-link">ファーストビュー</a>のメイン画像が表示されるまでの時間は、読み手が「このページは見る価値があるか」を判断するまでの時間とほぼ重なります。CLSも見落とせません。読み込み中にボタンの位置がずれると、押したつもりの場所と違うところをタップしてしまうことがあります。</p>
+<h2 id="s3"><span class="h2__no">03</span><span class="h2__t">表示速度の測り方と原因の調べ方</span></h2>
+<h3>PageSpeed Insightsで測る</h3>
+<p>GoogleのPageSpeed Insightsに、LPのURLを入れるだけで、表示速度の診断ができます。無料で使え、ツールのインストールも必要ありません。</p>
+<p>結果の画面には、大きく分けて2種類の数字が出ます。</p>
+<div class="tbl"><table><thead><tr><th>数字の種類</th><th>中身</th><th>使い方</th></tr></thead><tbody><tr><td>実際のユーザーのデータ</td><td>実際の訪問者の環境で計測された数字。訪問の少ないページでは表示されないこともある</td><td>今の状態の評価として見る</td></tr><tr><td>ラボデータ（診断）</td><td>決まった条件でページを読み込んだときの数字と、改善の提案</td><td>原因を探し、改善の前後を比べる</td></tr></tbody></table></div>
+<p>公開したばかりのLPや、訪問の少ないLPでは、実際のユーザーのデータが表示されないことがあります。その場合は、ラボデータの診断結果と、改善の提案を中心に見ていきます。</p>
+<h3>測るときの注意点</h3>
+<ul class="list"><li><strong>必ずモバイルの結果を見る</strong>：PageSpeed Insightsではモバイルとデスクトップの結果が分かれています。SNS広告のLPなら、まずモバイルの結果を確認します</li><li><strong>広告から来た状態のURLで測る</strong>：広告用のパラメータがついたURLや、広告用に出し分けているページがあるなら、そのURLで測ります</li><li><strong>数回測って傾向を見る</strong>：ラボデータは測るたびに多少ぶれるため、1回の結果で一喜一憂しないようにします</li><li><strong>実機でも体感を確かめる</strong>：通信の遅い場所で、実際のスマートフォンで開いてみると、数字だけではわからない待たされ感がわかります</li></ul>
+<h2 id="s4"><span class="h2__no">04</span><span class="h2__t">LPの表示が遅い原因別の改善策</span></h2>
+<p>遅さの原因はページによって違います。よくある原因と対策を、効果の出やすい順に並べました。</p>
+<div class="tbl"><table><thead><tr><th>原因</th><th>よくある症状</th><th>対策</th></tr></thead><tbody><tr><td>画像が重い</td><td>ファーストビューの写真がなかなか出ない</td><td>表示サイズに合わせて縮小・圧縮する。WebPなど軽い形式を使う</td></tr><tr><td>ファーストビューの作り方</td><td>動画やスライドショーの読み込みを待つ</td><td>最初の1画面は静止画を基本にし、動きは後から読み込む</td></tr><tr><td>タグが多すぎる</td><td>表示が始まるまでに時間がかかる</td><td>使っていない広告タグや計測タグを外す</td></tr><tr><td>画面より下の画像も一度に読む</td><td>ページ全体の読み込みが終わらない</td><td>画面より下の画像は、近づいてから読み込む（遅延読み込み）</td></tr><tr><td>フォントが重い</td><td>文字が遅れて表示される、途中で書体が切り替わる</td><td>使う書体と太さを絞る</td></tr><tr><td>大きさを指定していない要素</td><td>読み込み中にレイアウトがずれる</td><td>画像や埋め込みに表示サイズを指定する</td></tr><tr><td>外部の埋め込みが多い</td><td>動画やSNSの埋め込みで重くなる</td><td>本当に必要なものに絞る。サムネイルを置き、押したら読み込む</td></tr><tr><td>サーバーの応答が遅い</td><td>どの端末でも最初の表示が遅い</td><td>サーバーの見直し、配信の仕組み（CDN）の利用を検討する</td></tr></tbody></table></div>
+<h3>画像の縮小・圧縮から確かめる</h3>
+<p>LPは画像が多いページです。特に、デザイナーから受け取った画像をそのまま載せていると、スマートフォンの画面には大きすぎるサイズで読み込まれていることがよくあります。表示する大きさに合わせて縮小し、圧縮するだけで、ページの重さが大きく変わることがあります。</p>
+<p>文字を画像に埋め込んでいるLPは、画像の枚数も大きさも増えがちです。見出しや本文はできるだけテキストで組むと、軽さと読みやすさの両方に効きます。</p>
+<h3>使っていない広告タグ・計測タグを棚卸しする</h3>
+<p>広告を長く運用していると、過去に使っていた媒体の計測タグや、試しに入れたツールのタグが、LPに残ったままになっていることがあります。タグはそれぞれが外部のプログラムを読み込むため、数が増えるほどページは重くなります。</p>
+<p>次の表のように、LPに入っているタグを一覧にして、今も使っているかを確認しましょう。</p>
+<div class="tbl"><table><thead><tr><th>タグ</th><th>用途</th><th>今も使っているか</th><th>担当</th></tr></thead><tbody><tr><td>例：Meta ピクセル</td><td>Meta広告の成果計測</td><td>使っている</td><td>広告運用担当</td></tr><tr><td>例：過去に試したヒートマップツール</td><td>行動分析</td><td>使っていない</td><td>—</td></tr><tr><td>例：チャットツール</td><td>問い合わせ対応</td><td>要確認</td><td>営業</td></tr></tbody></table></div>
+<p>使っていないタグを外すときは、広告の成果計測に関わるタグを誤って消さないよう、広告運用の担当者と一緒に確認してください。計測が止まると、広告の配信の最適化にも影響が出ます。</p>
+<h2 id="s5"><span class="h2__no">05</span><span class="h2__t">自社でできること、制作会社に頼むこと</span></h2>
+<p>表示速度の改善には、専門知識が要るものと、そうでないものがあります。切り分けておくと、依頼もしやすくなります。</p>
+<div class="tbl"><table><thead><tr><th>自社でできること</th><th>制作会社・エンジニアに頼むこと</th></tr></thead><tbody><tr><td>PageSpeed Insightsで測り、結果を共有する</td><td>画像の形式の変更、遅延読み込みの設定</td></tr><tr><td>実機で表示の遅さを体感して記録する</td><td>読み込みの順番の調整（重い処理を後回しにする）</td></tr><tr><td>使っていないタグを洗い出す</td><td>フォントの読み込み方の見直し</td></tr><tr><td>載せる画像を事前に縮小・圧縮する</td><td>サーバーや配信の仕組みの見直し</td></tr><tr><td>ファーストビューの動画やスライドショーをやめる判断</td><td>レイアウトのずれの原因の特定と修正</td></tr></tbody></table></div>
+<p>依頼するときは、PageSpeed Insightsの結果のURLや画面のキャプチャを添え、「モバイルのLCPを改善したい」のように、どの指標をどこまで改善したいかを伝えると、話が早く進みます。</p>
+<p>画像の圧縮や不要なタグの整理で目安に届くなら、社内の対応で足ります。手間がかかりやすいのはタグの扱いです。外してよいかの判断には広告運用の担当者の確認が、実際に外す作業にはLPの編集権限が要るため、運用と制作の窓口が別々だと確認の往復で止まりがちです。担当者が他業務と兼務しているなら、誰が一覧を持ち、誰が最終判断をするかを先に決めておきましょう。</p>
+<h2 id="s6"><span class="h2__no">06</span><span class="h2__t">公開前の表示速度の点検表</span></h2>
+<p>LPを公開する前、または大きく修正した後に確認したい項目です。</p>
+<ul class="list"><li>PageSpeed Insightsのモバイルの結果を確認したか</li><li>ファーストビューのメイン画像は、表示サイズに合わせて圧縮されているか</li><li>ファーストビューに、読み込みの重い動画やスライドショーを置いていないか</li><li>画面より下の画像は、遅延読み込みになっているか</li><li>文字を画像に埋め込みすぎていないか</li><li>使っていない広告タグ・計測タグが残っていないか</li><li>書体の種類と太さを絞っているか</li><li>画像や埋め込みに表示サイズが指定され、読み込み中にずれないか</li><li>外部の埋め込み（動画、SNS、地図など）は必要なものだけか</li><li>通信の遅い環境で、実際のスマートフォンから開いて確かめたか</li></ul>
+<h2 id="s7"><span class="h2__no">07</span><span class="h2__t">表示速度の改善効果を広告とLPの数字で確かめる</span></h2>
+<p>速度を改善したら、表示速度の数字だけでなく、広告とLPの成果がどう変わったかも確認します。</p>
+<ul class="list"><li>LPに着いてすぐに戻る人の割合（直帰率や、ページの最初でのスクロールの減り方）</li><li>ファーストビューの次のブロックまで読まれた割合</li><li>広告のクリック数に対する、LPの表示回数の割合</li><li>申し込み率</li></ul>
+<p>広告の管理画面で記録されるクリック数と、アクセス解析で記録されるLPの訪問数には、もともと差が出ます。その差が速度の改善後に縮まれば、表示を待たずに戻っていた人が減ったと考えられます。改善の前後で、広告の配信条件を大きく変えていない期間を選んで比べると、速度の効果を見分けやすくなります。</p>
+<p>すぐに戻る人が減っても申し込み率が変わらないなら、原因は速度の外にあります。広告で約束した内容とファーストビューがそろっているか、フォームで止まっていないか、LINE登録に誘導しているならその後の配信で反応が落ちていないか、と順に切り分けます。広告・LP・LINEの数字は別々の画面にあることが多いので、同じ期間で1枚の表に並べると、どこで減っているかを追いやすくなります。</p>
+<h2 id="s8"><span class="h2__no">08</span><span class="h2__t">よくある質問</span></h2>
+<h3>Q. PageSpeed Insightsのスコアは何点を目指せばよいですか</h3>
+<p>スコアそのものより、LCP・INP・CLSの3つの指標が「良好」の目安に入っているかを優先して見るのがおすすめです。スコアは測るたびに多少ぶれるうえ、ページの役割によって必要な速さも違います。数字を追いかけすぎて、伝えるべき写真や情報まで削ってしまっては本末転倒です。</p>
+<h3>Q. ノーコードツールで作ったLPでも改善できますか</h3>
+<p>ツールによって設定できる範囲は違いますが、画像の圧縮、ファーストビューの作り方の見直し、不要な埋め込みやタグの整理は、多くのツールで取り組めます。サーバーまわりの設定はツール側に任せる形になるので、まずは画像とタグから見直しましょう。</p>
+<h3>Q. 動画を使いたい場合はどうすればよいですか</h3>
+<p>動画は伝える力が大きい一方、ページを重くしやすい素材です。ファーストビューでは静止画のサムネイルを表示し、タップしたら再生する形にする、ファーストビューより下に置くなど、最初の表示を妨げない工夫をすると、伝える力と速さを両立しやすくなります。</p>
+<h2 id="s9" class="is-sum"><span class="h2__no">09</span><span class="h2__t">まとめ</span></h2>
+<ul class="list"><li>読み込みが1秒から3秒に延びると、直帰の確率は32%上がるとされる。広告のLPでは、その離脱がそのまま費用のむだになる</li><li>指標はLCP（2.5秒以内）・INP（200ミリ秒以下）・CLS（0.1以下）を目安に、モバイルの結果を優先して見る</li><li>改善は「画像」「タグ」「最初の1画面の作り方」から手をつける</li><li>自社でできる測定とタグの棚卸しを先に進め、技術的な対策は根拠を添えて依頼する</li><li>改善後は、表示速度だけでなく広告とLPの成果の変化まで確かめる</li></ul>
+<p>クリックは取れているのに成果が伸びないとき、表示速度は最初に確かめたい場所の一つです。Lic.では、広告の数字とLPの数字を続けて見ることを大切にしています。</p>
+<p class="ref-head">参考</p>
+<ul class="ref"><li>Think with Google「Page load time statistics」 <a href="https://thinkwithgoogle.com/data/page-load-time-statistics" target="_blank" rel="noopener">https://thinkwithgoogle.com/data/page-load-time-statistics</a></li><li>Google検索セントラル「Core Web Vitals と Google 検索の検索結果について」 <a href="https://developers.google.com/search/docs/appearance/core-web-vitals?hl=ja" target="_blank" rel="noopener">https://developers.google.com/search/docs/appearance/core-web-vitals?hl=ja</a></li><li>web.dev「ウェブに関する主な指標」 <a href="https://web.dev/articles/vitals?hl=ja" target="_blank" rel="noopener">https://web.dev/articles/vitals?hl=ja</a></li><li>PageSpeed Insights <a href="https://pagespeed.web.dev/" target="_blank" rel="noopener">https://pagespeed.web.dev/</a></li></ul>
+    <p class="art-tags"><span>#表示速度</span><span>#LP改善</span><span>#Core Web Vitals</span><span>#PageSpeed Insights</span><span>#CVR改善</span></p>
+    
+    <aside class="art-author">
+      <p class="art-author__label">この記事を書いた人</p>
+      <p class="art-author__name">株式会社Lic. 編集部</p>
+      <p class="art-author__d">SNS広告・採用広告の運用と、LP・映像などのクリエイティブ制作を手がける株式会社Lic.の編集部です。日々の運用で得た知見をもとに、媒体の公式情報を出典として確認しながら執筆しています。</p>
+      <p class="art-author__links"><a href="/about/">会社概要</a><a href="/column/policy/">編集方針</a></p>
+    </aside>
+    <aside class="art-cv">
+      <p class="art-cv__en">Contact</p>
+      <p class="art-cv__t">ホームページ・LP・映像のご相談はLic.へ</p>
+      <p class="art-cv__d">ホームページ・LPのデザインから映像制作まで。成果につながるクリエイティブを、企画から一緒につくります。</p>
+      <p class="art-cv__btns"><a href="/contact/" class="art-cv__btn">お問い合わせ<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a><a href="/business/#creative" class="art-cv__btn art-cv__btn--line">クリエイティブ事業を見る<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a></p>
+    </aside>
+    <nav class="art-pn" aria-label="前後の記事"><a href="/column/mobile-first-lp/" class="art-pn__prev"><small>前の記事</small><span>スマホLPのデザインのコツ｜5つの問題と実機チェック20項目</span></a><a href="/column/heatmap-analysis/" class="art-pn__next"><small>次の記事</small><span>ヒートマップ分析のやり方｜3種類の見方と進め方5ステップ</span></a></nav>
+  </article>
+</div>
+<section class="sec sec--white sec--tight">
+  <div class="wrap">
+    <div class="sec-title sec-title--row rv">
+      <div><span class="eyebrow">Related</span><h2 class="h-ja">あわせて読みたい</h2></div>
+      <a href="/column/category/design/" class="more"><span class="ja">デザインの記事をもっと見る</span><span class="more__arrow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span></a>
+    </div>
+    <div class="cards">
+    <a href="/column/lp-renewal-decision/" class="card card--j rv">
+      <div class="card__img"><img src="/images/column/lp-renewal-decision-s.webp" alt="LPリニューアルの判断基準｜改修か作り直しかを決める5項目" width="640" height="336" loading="lazy"></div>
+      <p class="card__meta"><span class="card__cat">デザイン</span><time datetime="2026-11-02">2026.11.02</time></p>
+      <h3 class="card__title">LPリニューアルの判断基準｜改修か作り直しかを決める5項目</h3>
+    </a>
+    <a href="/column/heatmap-analysis/" class="card card--j rv rv-d1">
+      <div class="card__img"><img src="/images/column/heatmap-analysis-s.webp" alt="ヒートマップ分析のやり方｜3種類の見方と進め方5ステップ" width="640" height="336" loading="lazy"></div>
+      <p class="card__meta"><span class="card__cat">デザイン</span><time datetime="2026-11-02">2026.11.02</time></p>
+      <h3 class="card__title">ヒートマップ分析のやり方｜3種類の見方と進め方5ステップ</h3>
+    </a>
+    <a href="/column/lpo-basics/" class="card card--j rv rv-d2">
+      <div class="card__img"><img src="/images/column/lpo-basics-s.webp" alt="LPOとは？LP最適化の5ステップと優先順位の決め方" width="640" height="336" loading="lazy"></div>
+      <p class="card__meta"><span class="card__cat">デザイン</span><time datetime="2026-11-02">2026.11.02</time></p>
+      <h3 class="card__title">LPOとは？LP最適化の5ステップと優先順位の決め方</h3>
+    </a></div>
+  </div>
+</section>
+
+<section class="cta on-dark">
+  <a href="/contact/" class="cta__link" aria-label="お問い合わせページへ">
+    <div class="cta__bg"><img src="/images/cinema.jpg" alt="" loading="lazy"></div>
+    <div class="wrap cta__in">
+      <div class="cta__head rv">
+        <p class="cta__en">Contact</p>
+        <span class="cta__arrow" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span>
+      </div>
+      <div class="cta__side rv rv-d1">
+        <p class="cta__ja">お問い合わせ</p>
+        <p class="txt">ご相談やお見積りのご依頼など<br>お気軽にお問い合わせください。</p>
+      </div>
+    </div>
+  </a>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <div class="footer__id">
+          <a href="/" class="footer__logo" aria-label="株式会社Lic."><span class="logo-mark"></span></a>
+          <ul class="sns"><li><a href="https://x.com/licinc_official" target="_blank" rel="noopener" aria-label="X"><span class="sns__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 4h4.2l10.8 16h-4.2zM19.2 4l-6.1 7M10.9 13l-6.1 7"/></svg></span></a></li><li><a href="https://www.youtube.com/@lic.inc-official" target="_blank" rel="noopener" aria-label="YouTube"><span class="sns__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5.5" width="19" height="13" rx="3.5"/><path d="M10 9.2v5.6l4.8-2.8z"/></svg></span></a></li></ul>
+        </div>
+        <p class="footer__addr"><strong>株式会社Lic.</strong>〒154-0004<br>東京都世田谷区太子堂4丁目18番15号<br>TASUKI PRIME SANGENJAYA 3F-3</p>
+      </div>
+      <nav class="footer__col footer__col--menu" aria-label="フッターメニュー">
+        <ul class="footer__nav"><li><a href="/about/"><span class="en">About us</span></a></li><li><a href="/business/"><span class="en">Business</span></a></li><li><a href="/sustainability/"><span class="en">Sustainability</span></a></li><li><a href="/news/"><span class="en">News</span></a></li><li><a href="/recruit/"><span class="en">Recruit</span></a></li><li><a href="/column/"><span class="en">Column</span></a></li></ul>
+      </nav>
+    </div>
+    <div class="footer__bottom">
+      <small>© 2026 Lic. All Rights Reserved.</small>
+      <span class="footer__links"><a href="/privacy-policy/">プライバシーポリシー</a>
+      <a href="#" class="totop" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">Back to top<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a></span>
+    </div>
+  </div>
+</footer>
+<script src="/assets/main.js?v=20261126a"></script>
+</body>
+</html>

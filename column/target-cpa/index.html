@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>目標CPA・限界CPAの決め方｜計算式と赤字を防ぐテンプレ｜株式会社Lic.</title>
+<link rel="canonical" href="https://lic-inc.co.jp/column/target-cpa/">
+<meta property="og:site_name" content="株式会社Lic.">
+<meta property="og:locale" content="ja_JP">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://lic-inc.co.jp/#org", "name": "株式会社Lic.", "alternateName": "Lic.", "url": "https://lic-inc.co.jp/", "logo": "https://lic-inc.co.jp/images/favicon.png", "address": {"@type": "PostalAddress", "postalCode": "154-0004", "addressRegion": "東京都", "addressLocality": "世田谷区", "streetAddress": "太子堂4丁目18番15号 TASUKI PRIME SANGENJAYA 3F-3", "addressCountry": "JP"}, "founder": {"@type": "Person", "name": "野田貫太"}, "sameAs": ["https://x.com/licinc_official", "https://www.youtube.com/@lic.inc-official"]}, {"@type": "WebSite", "@id": "https://lic-inc.co.jp/#website", "url": "https://lic-inc.co.jp/", "name": "株式会社Lic.", "inLanguage": "ja", "publisher": {"@id": "https://lic-inc.co.jp/#org"}}]}</script>
+<meta name="description" content="目標CPAと限界CPAの違いと決め方を、計算テンプレつきで解説。購入型・リード型・継続課金型の計算例、LTVの使い方、見落としやすいコスト、自動入札に目標CPAを入れるときの注意点、見直しの判断表がわかります。">
+<meta property="og:title" content="目標CPA・限界CPAの決め方｜計算式と赤字を防ぐテンプレ｜株式会社Lic.">
+<meta property="og:description" content="目標CPAと限界CPAの違いと決め方を、計算テンプレつきで解説。購入型・リード型・継続課金型の計算例、LTVの使い方、見落としやすいコスト、自動入札に目標CPAを入れるときの注意点、見直しの判断表がわかります。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://lic-inc.co.jp/column/target-cpa/">
+<meta property="og:image" content="https://lic-inc.co.jp/images/column/target-cpa.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="/images/favicon.png">
+<link rel="apple-touch-icon" href="/images/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css?v=20261126a">
+<link rel="alternate" type="application/rss+xml" title="株式会社Lic. コラム" href="https://lic-inc.co.jp/column/feed.xml"><meta property="article:published_time" content="2026-11-02T09:00:00+09:00"><meta property="article:modified_time" content="2026-11-02T09:00:00+09:00"><meta property="article:section" content="Web広告"><meta property="article:tag" content="目標CPA"><meta property="article:tag" content="限界CPA"><meta property="article:tag" content="CPA"><meta property="article:tag" content="LTV"><meta property="article:tag" content="広告運用"><link rel="preload" as="image" href="/images/column/target-cpa.webp" fetchpriority="high">
+</head>
+<body>
+
+<header class="header" id="header">
+  <a href="/" class="header__logo" aria-label="株式会社Lic. トップへ"><span class="logo-mark"></span></a>
+  <nav class="gnav" aria-label="メインメニュー"><ul><li><a href="/about/"><span class="flip"><span class="en">About us</span></span></a></li><li><a href="/business/"><span class="flip"><span class="en">Business</span></span></a></li><li><a href="/sustainability/"><span class="flip"><span class="en">Sustainability</span></span></a></li><li><a href="/news/"><span class="flip"><span class="en">News</span></span></a></li><li><a href="/recruit/"><span class="flip"><span class="en">Recruit</span></span></a></li><li><a href="/column/" aria-current="page"><span class="flip"><span class="en">Column</span></span></a></li></ul></nav>
+  <a href="/contact/" class="head-contact">Contact</a>
+  <button class="menu-btn" id="menuBtn" aria-label="メニュー" aria-expanded="false"><i></i><i></i></button>
+</header>
+<div class="drawer" aria-label="メニュー">
+  <ul><li><a href="/about/"><span class="en">About us</span><span class="ja">当社について</span></a></li><li><a href="/business/"><span class="en">Business</span><span class="ja">事業内容</span></a></li><li><a href="/sustainability/"><span class="en">Sustainability</span><span class="ja">サステナビリティ</span></a></li><li><a href="/news/"><span class="en">News</span><span class="ja">ニュース</span></a></li><li><a href="/recruit/"><span class="en">Recruit</span><span class="ja">リクルート</span></a></li><li><a href="/column/"><span class="en">Column</span><span class="ja">コラム</span></a></li></ul>
+  <a href="/contact/" class="btn btn--white">お問い合わせ<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
+</div>
+
+<main>
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "目標CPA・限界CPAの決め方｜計算式と赤字を防ぐテンプレ", "description": "目標CPAと限界CPAの違いと決め方を、計算テンプレつきで解説。購入型・リード型・継続課金型の計算例、LTVの使い方、見落としやすいコスト、自動入札に目標CPAを入れるときの注意点、見直しの判断表がわかります。", "image": {"@type": "ImageObject", "url": "https://lic-inc.co.jp/images/column/target-cpa.jpg", "width": 1200, "height": 630}, "datePublished": "2026-11-02T09:00:00+09:00", "dateModified": "2026-11-02T09:00:00+09:00", "author": {"@type": "Organization", "name": "株式会社Lic. 編集部", "url": "https://lic-inc.co.jp/column/policy/"}, "publisher": {"@type": "Organization", "name": "株式会社Lic.", "url": "https://lic-inc.co.jp/", "logo": {"@type": "ImageObject", "url": "https://lic-inc.co.jp/images/favicon.png"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://lic-inc.co.jp/column/target-cpa/"}, "articleSection": "Web広告", "keywords": "目標CPA,限界CPA,CPA,LTV,広告運用", "wordCount": 4748, "inLanguage": "ja", "isPartOf": {"@id": "https://lic-inc.co.jp/#website"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "業界の平均CPAを目標にしてはいけませんか？", "acceptedAnswer": {"@type": "Answer", "text": "平均は、商材の価格や利益率、成約までの流れが違う会社の数字が混ざったものです。参考にはなりますが、自社の目標にはなりません。自社の利益から計算した限界CPAと照らし合わせて使いましょう。"}}, {"@type": "Question", "name": "目標CPAを達成していれば、問題ないですか？", "acceptedAnswer": {"@type": "Answer", "text": "CPAだけでは、成果の質がわかりません。リード型の商材では、安く取れた問い合わせが成約しないことがよくあります。成約率や、成約1件あたりの広告費（CPO）もあわせて確認しましょう。"}}, {"@type": "Question", "name": "限界CPAを超えても続けるべきときはありますか？", "acceptedAnswer": {"@type": "Answer", "text": "新しい媒体のテスト期間や、まだ学習が進んでいない時期は、一時的に限界CPAを超えることがあります。その場合も、期間と予算の上限を決めておき、決めた時期に判断することが大切です。"}}, {"@type": "Question", "name": "CPAとROASはどちらを使えばいいですか？", "acceptedAnswer": {"@type": "Answer", "text": "商品ごとの単価が大きく違うECなどでは、売上に対する広告費の割合を見るROASのほうが実態に合うことがあります。単価がほぼ一定の商材やリード型の商材では、CPAのほうが扱いやすいでしょう。"}}]}</script>
+<section class="art-head art-head--c">
+  <div class="wrap">
+    <div class="art-head__meta"><a href="/column/category/ads/" class="card__cat">Web広告</a><time datetime="2026-11-02">公開 2026.11.02</time><span>約8分で読めます</span></div>
+    <h1 class="art-head__title">目標CPA・限界CPAの決め方｜計算式と赤字を防ぐテンプレ</h1>
+    <p class="art-head__by">株式会社Lic. 編集部</p>
+  </div>
+</section>
+<nav class="crumbs wrap" aria-label="パンくずリスト"><ol><li><a href="/">ホーム</a></li><li><a href="/column/">コラム</a></li><li><a href="/column/category/ads/">Web広告</a></li><li><span aria-current="page">目標CPA・限界CPAの決め方｜計算式と赤字を防ぐテンプレ</span></li></ol></nav><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://lic-inc.co.jp/"}, {"@type": "ListItem", "position": 2, "name": "コラム", "item": "https://lic-inc.co.jp/column/"}, {"@type": "ListItem", "position": 3, "name": "Web広告", "item": "https://lic-inc.co.jp/column/category/ads/"}, {"@type": "ListItem", "position": 4, "name": "目標CPA・限界CPAの決め方｜計算式と赤字を防ぐテンプレ"}]}</script>
+<div class="wrap"><figure class="art-hero art-hero--c"><img src="/images/column/target-cpa.webp" alt="目標CPA・限界CPAの決め方｜計算式と赤字を防ぐテンプレ" width="1200" height="630" fetchpriority="high"></figure></div>
+<div class="wrap art">
+  <nav class="art-toc" aria-label="目次">
+    <p class="art-toc__label">Contents ／ 目次</p>
+    <ol><li><a href="#s1">目標CPAと限界CPAの違い</a></li><li><a href="#s2">限界CPA・目標CPAの計算式</a></li><li><a href="#s3">商材タイプ別の目標CPA計算テンプレ</a></li><li><a href="#s4">LTVを使うときの3つの注意点</a></li><li><a href="#s5">限界CPAの計算で見落としやすいコスト</a></li><li><a href="#s6">自動入札に目標CPAを入れるときの注意点</a></li><li><a href="#s7">目標CPAを決める記入式の計算テンプレ</a></li><li><a href="#s8">目標CPAを見直す判断表</a></li><li><a href="#s9">よくある質問</a></li><li><a href="#s10">まとめ</a></li></ol>
+  </nav>
+  <article class="prose prose--c">
+<p>目標<a href="/column/ad-metrics-guide/" class="in-link">CPA</a>は、限界CPA（1件の成果が生む利益）から、1件あたり残したい利益を引いて決めます。CPA（1件の成果を得るのにかかった広告費）の目標を「なんとなく」や「業界の平均」で決めてしまうと、広告がうまくいくほど赤字が増える、という状態が起こりえるため、自社の利益の構造から計算することが大切です。</p>
+<p>目標CPAと限界CPAの違い、商材のタイプ別の計算テンプレ、<a href="/column/ltv-basics/" class="in-link">LTV</a>の使い方、見落としやすいコスト、自動入札に目標CPAを入れるときの注意点、見直しの判断表を紹介します。CPAは目標どおりなのに利益が残らないときの見直しにも使えます。</p>
+<h2 id="s1"><span class="h2__no">01</span><span class="h2__t">目標CPAと限界CPAの違い</span></h2>
+<p>CPAは「広告費÷成果の件数」で求めます。広告費30万円で20件の申し込みがあれば、CPAは1万5,000円です。この実績のCPAに対して、基準として置くのが「限界CPA」と「目標CPA」です。</p>
+<div class="tbl"><table><thead><tr><th>用語</th><th>意味</th><th>超えるとどうなるか</th></tr></thead><tbody><tr><td>限界CPA</td><td>1件の成果にかけてよい広告費の上限。ここまでなら赤字にならない</td><td>成果が増えるほど赤字が増える</td></tr><tr><td>目標CPA</td><td>利益を残すために目指すCPA。限界CPAより低く置く</td><td>赤字ではないが、狙った利益が残らない</td></tr><tr><td>実績CPA</td><td>実際にかかったCPA</td><td>—</td></tr></tbody></table></div>
+<p>限界CPAは「ここを超えたら止める」線、目標CPAは「ここを目指して改善する」線です。2つの線の間にいるときは、赤字ではないものの、改善が必要な状態と考えます。</p>
+<aside class="note"><p class="note__label">Point</p><p>CPAの計算式や、CPM・CTR・CVRに分解して原因を探す方法は、別記事「CPA・CPC・CTRとは？」で解説しています。この記事では、目標の決め方に絞ります。</p></aside>
+<h2 id="s2"><span class="h2__no">02</span><span class="h2__t">限界CPA・目標CPAの計算式</span></h2>
+<h3>限界CPA</h3>
+<p><strong>限界CPA ＝ 1件の成果から得られる利益</strong></p>
+<p>購入がそのまま成果になる場合は、次のように計算します。</p>
+<p><strong>限界CPA ＝ 客単価 − 原価 − 広告費以外の変動費（送料、決済手数料など）</strong></p>
+<h3>目標CPA</h3>
+<p><strong>目標CPA ＝ 限界CPA − 1件あたり確保したい利益</strong></p>
+<p>または、利益のうち広告に回してよい割合を決めて、次のように計算する方法もあります。</p>
+<p><strong>目標CPA ＝ 限界CPA × 広告に回してよい割合</strong></p>
+<p>どちらの式を使っても構いません。大切なのは、「1件あたりいくらの利益を残したいか」を経営として決めておくことです。</p>
+<h2 id="s3"><span class="h2__no">03</span><span class="h2__t">商材タイプ別の目標CPA計算テンプレ</span></h2>
+<p>成果の形によって、計算の手順が変わります。自社に近いものを選んで、数字を置き換えてみてください。数字はすべて計算の流れを示すための例です。</p>
+<h3>パターン1：購入がそのまま成果になる（EC・単品通販など）</h3>
+<div class="tbl"><table><thead><tr><th>項目</th><th>例</th></tr></thead><tbody><tr><td>客単価</td><td>8,000円</td></tr><tr><td>原価</td><td>2,400円</td></tr><tr><td>送料・決済手数料・梱包費</td><td>1,100円</td></tr><tr><td>限界CPA</td><td>8,000−2,400−1,100＝4,500円</td></tr><tr><td>確保したい利益</td><td>1,500円</td></tr><tr><td>目標CPA</td><td>3,000円</td></tr></tbody></table></div>
+<h3>パターン2：問い合わせ・資料請求が成果になる（BtoB・高額サービスなど）</h3>
+<p>問い合わせの段階ではまだ売上が発生していないため、成約までの割合を掛けて「問い合わせ1件の価値」に直します。</p>
+<div class="tbl"><table><thead><tr><th>項目</th><th>例</th></tr></thead><tbody><tr><td>成約1件あたりの粗利</td><td>40万円</td></tr><tr><td>問い合わせ→商談の割合</td><td>50%</td></tr><tr><td>商談→成約の割合</td><td>30%</td></tr><tr><td>問い合わせ→成約の割合</td><td>50%×30%＝15%</td></tr><tr><td>問い合わせ1件の限界CPA</td><td>40万円×15%＝6万円</td></tr><tr><td>確保したい利益</td><td>3万円</td></tr><tr><td>問い合わせ1件の目標CPA</td><td>3万円</td></tr></tbody></table></div>
+<p>段階が複数ある場合は、割合を掛け合わせます。「問い合わせ→成約」の割合をまとめて1つにしてしまうと、商談化率が下がったときに気づけないため、段階ごとに記録しておくのがおすすめです。</p>
+<h3>パターン3：継続課金・リピートが前提（サブスク・スクール・美容など）</h3>
+<p>初回の売上だけで計算すると、限界CPAが低くなりすぎ、本来取れるはずのお客様を取り逃がします。継続を前提とする商材では、LTV（顧客生涯価値）をもとに考えます。</p>
+<div class="tbl"><table><thead><tr><th>項目</th><th>例</th></tr></thead><tbody><tr><td>月額</td><td>6,000円</td></tr><tr><td>粗利率</td><td>70%</td></tr><tr><td>平均の継続月数</td><td>8か月</td></tr><tr><td>1人あたりの粗利（LTVベース）</td><td>6,000円×70%×8か月＝33,600円</td></tr><tr><td>限界CPA</td><td>33,600円</td></tr><tr><td>確保したい利益</td><td>13,600円</td></tr><tr><td>目標CPA</td><td>20,000円</td></tr></tbody></table></div>
+<h2 id="s4"><span class="h2__no">04</span><span class="h2__t">LTVを使うときの3つの注意点</span></h2>
+<p>LTVを使うと限界CPAを高く置けるため、広告で攻めやすくなります。そのぶん、計算を誤ったときの影響も大きくなります。</p>
+<ul class="list"><li><strong>売上ではなく粗利で計算する</strong>：売上のLTVをそのまま限界CPAにすると、原価の分だけ赤字になる</li><li><strong>回収までの期間を見る</strong>：限界CPAがLTVで計算されていても、広告費は先に出ていく。何か月で回収できるかを確認し、資金繰りに無理がないかを見る</li><li><strong>広告から来たお客様の継続率を使う</strong>：紹介や既存のお客様より、広告経由のお客様は継続率が低いことがある。可能なら流入元ごとに継続月数を分けて計算する</li></ul>
+<aside class="note"><p class="note__label">Point</p><p>迷ったときは、LTVの数字を控えめに見積もり、実績がたまってから引き上げるほうが安全です。</p></aside>
+<h2 id="s5"><span class="h2__no">05</span><span class="h2__t">限界CPAの計算で見落としやすいコスト</span></h2>
+<p>限界CPAを計算するとき、次のコストを入れ忘れると「CPAは目標どおりなのに利益が残らない」状態になります。</p>
+<div class="tbl"><table><thead><tr><th>コスト</th><th>内容</th><th>扱い方</th></tr></thead><tbody><tr><td>広告の運用手数料</td><td>代理店や運用担当への支払い</td><td>広告費に上乗せして実質のCPAで比べる</td></tr><tr><td>クリエイティブの制作費</td><td>バナー、動画、LPの制作</td><td>月あたりに割り振って考える</td></tr><tr><td>決済手数料・送料</td><td>購入1件ごとにかかる</td><td>限界CPAから差し引く</td></tr><tr><td>返品・キャンセル</td><td>成果として数えたが売上にならない分</td><td>成約率や客単価に反映する</td></tr><tr><td>初回の割引・特典</td><td>初回だけ安くしている分</td><td>初回の利益から差し引く</td></tr><tr><td>営業や対応の人件費</td><td>問い合わせ対応、商談の手間</td><td>1件あたりの目安を置いて差し引く</td></tr></tbody></table></div>
+<p>すべてを細かく入れる必要はありませんが、金額の大きいものから順に、計算に含めておきましょう。</p>
+<h2 id="s6"><span class="h2__no">06</span><span class="h2__t">自動入札に目標CPAを入れるときの注意点</span></h2>
+<p>Google広告や<a href="/column/meta-ad-basics/" class="in-link">Meta広告</a>では、目標CPAを設定すると、その金額に近づくように入札が自動で調整されます。ここで、計算した目標CPAをそのまま入れるのは注意が必要です。</p>
+<h3>実績より大きく低い目標は入れない</h3>
+<p>Google広告のヘルプでは、目標コンバージョン単価をキャンペーンのこれまでの平均と比べること、平均より大幅に低く設定すると、十分な配信量を保ちながら目標を達成するのが難しくなることが案内されています。</p>
+<p>たとえば、実績のCPAが1万円のときに、目標CPAとして5,000円をいきなり入れると、配信量が大きく落ちることがあります。まずは実績に近い金額から入れ、少しずつ目標に近づけていくのが安全です。</p>
+<h3>1件ごとのCPAは上下する</h3>
+<p>目標CPAを設定しても、すべての成果がその金額で取れるわけではありません。平均として目標に近づける仕組みなので、日ごとや1件ごとの単価がぶれるのは自然なことです。判断は週や月の単位で行いましょう。</p>
+<h3>「管理画面の目標」と「事業の目標」を分ける</h3>
+<p>管理画面に入れる目標CPAは、配信を安定させるための調整値です。事業として守るべき限界CPAや目標CPAとは別に管理し、混同しないようにしましょう。</p>
+<h2 id="s7"><span class="h2__no">07</span><span class="h2__t">目標CPAを決める記入式の計算テンプレ</span></h2>
+<p>社内で目標CPAを決めるときは、次の表を埋めていくと計算の根拠が残ります。</p>
+<div class="tbl"><table><thead><tr><th>項目</th><th>記入欄</th><th>計算・メモ</th></tr></thead><tbody><tr><td>成果の定義</td><td></td><td>購入、問い合わせ、資料請求など</td></tr><tr><td>1件の売上（またはLTV）</td><td></td><td>継続課金なら月額×継続月数</td></tr><tr><td>粗利率</td><td></td><td>原価を除いて残る割合</td></tr><tr><td>1件あたりの変動費</td><td></td><td>送料、決済手数料、特典など</td></tr><tr><td>成果→成約の割合</td><td></td><td>リード型の場合。段階ごとに掛け合わせる</td></tr><tr><td>限界CPA</td><td></td><td>（売上×粗利率−変動費）×成約の割合</td></tr><tr><td>1件あたり確保したい利益</td><td></td><td>経営として決める</td></tr><tr><td>目標CPA</td><td></td><td>限界CPA−確保したい利益</td></tr><tr><td>管理画面に入れる目標</td><td></td><td>実績CPAに近い値から始める</td></tr><tr><td>見直す時期</td><td></td><td>例：四半期ごと、価格改定のとき</td></tr></tbody></table></div>
+<p>この計算自体は、社内の数字がそろえば自社で進められます。手間がかかるのは、その後の更新です。商談化率や成約率、広告経由の継続率は広告の管理画面には出ないため、営業の記録や顧客台帳、LINEの記録から拾う必要があります。兼務の体制では、この集計が先に止まりやすいので、誰がいつ更新するかまで決めておきましょう。</p>
+<h2 id="s8"><span class="h2__no">08</span><span class="h2__t">目標CPAを見直す判断表</span></h2>
+<p>目標CPAは一度決めたら終わりではありません。次のような変化があったら、計算をやり直します。</p>
+<div class="tbl"><table><thead><tr><th>変化</th><th>目標CPAへの影響</th><th>対応</th></tr></thead><tbody><tr><td>商品の値上げ・客単価の上昇</td><td>上げられる</td><td>限界CPAを計算し直し、件数を増やす余地を探る</td></tr><tr><td>原価や送料の上昇</td><td>下げる必要がある</td><td>限界CPAを計算し直し、配信の見直しを検討する</td></tr><tr><td>成約率の上昇（営業やLPの改善）</td><td>上げられる</td><td>問い合わせ1件の価値を計算し直す</td></tr><tr><td>継続率の低下</td><td>下げる必要がある</td><td>LTVを計算し直す。広告経由の継続率も確認する</td></tr><tr><td>新商品・新しい媒体</td><td>まだわからない</td><td>仮の目標でテストし、実績をもとに決め直す</td></tr><tr><td>事業の段階の変化（認知拡大期など）</td><td>一時的に上げることもある</td><td>期間と上限を決めたうえで、限界CPAを超えない範囲で調整する</td></tr></tbody></table></div>
+<p>表のとおり、目標CPAは広告だけで決まるものではありません。LPや営業、LINEでのフォローが改善すると、同じ広告費でも1件の価値が上がり、かけられる金額が増えます。逆に、広告だけでCPAを下げても、受け皿とずれて成約率が落ちれば、利益は増えません。</p>
+<h2 id="s9"><span class="h2__no">09</span><span class="h2__t">よくある質問</span></h2>
+<h3>業界の平均CPAを目標にしてはいけませんか？</h3>
+<p>平均は、商材の価格や利益率、成約までの流れが違う会社の数字が混ざったものです。参考にはなりますが、自社の目標にはなりません。自社の利益から計算した限界CPAと照らし合わせて使いましょう。</p>
+<h3>目標CPAを達成していれば、問題ないですか？</h3>
+<p>CPAだけでは、成果の質がわかりません。リード型の商材では、安く取れた問い合わせが成約しないことがよくあります。成約率や、成約1件あたりの広告費（CPO）もあわせて確認しましょう。</p>
+<h3>限界CPAを超えても続けるべきときはありますか？</h3>
+<p>新しい媒体のテスト期間や、まだ学習が進んでいない時期は、一時的に限界CPAを超えることがあります。その場合も、期間と予算の上限を決めておき、決めた時期に判断することが大切です。</p>
+<h3>CPAとROASはどちらを使えばいいですか？</h3>
+<p>商品ごとの単価が大きく違うECなどでは、売上に対する広告費の割合を見る<a href="/column/roas-basics/" class="in-link">ROAS</a>のほうが実態に合うことがあります。単価がほぼ一定の商材やリード型の商材では、CPAのほうが扱いやすいでしょう。</p>
+<h2 id="s10" class="is-sum"><span class="h2__no">10</span><span class="h2__t">まとめ</span></h2>
+<ul class="list"><li>限界CPAは「1件の成果が生む利益」、目標CPAは「そこから残したい利益を引いた額」</li><li>問い合わせが成果の場合は、成約までの割合を掛けて1件の価値に直す</li><li>継続課金の商材はLTVで考えるが、粗利ベース・回収期間・広告経由の継続率に注意する</li><li>運用手数料や制作費、返品などのコストを入れ忘れない</li><li>自動入札には実績に近い目標から入れ、事業の目標とは分けて管理する</li></ul>
+<p>目標CPAがはっきりすると、広告を増やすか止めるかの判断に迷いがなくなります。Lic.では、商材の利益と成約までの流れから逆算した数字をもとに、配信やクリエイティブ、LPを分けずに設計しています。</p>
+<p class="ref-head">参考</p>
+<ul class="ref"><li>Google 広告 ヘルプ「目標コンバージョン単価制とは」 <a href="https://support.google.com/google-ads/answer/2390684?hl=ja" target="_blank" rel="noopener">https://support.google.com/google-ads/answer/2390684?hl=ja</a></li><li>Google 広告 ヘルプ「目標コンバージョン単価制のトラフィック量やコンバージョン率の低下に対処する」 <a href="https://support.google.com/google-ads/answer/6385155?hl=ja" target="_blank" rel="noopener">https://support.google.com/google-ads/answer/6385155?hl=ja</a></li><li>Metaビジネスヘルプセンター「結果の単価目標について」 <a href="https://ja-jp.facebook.com/business/help/272336376749096" target="_blank" rel="noopener">https://ja-jp.facebook.com/business/help/272336376749096</a></li></ul>
+    <p class="art-tags"><span>#目標CPA</span><span>#限界CPA</span><span>#CPA</span><span>#LTV</span><span>#広告運用</span></p>
+    
+    <aside class="art-author">
+      <p class="art-author__label">この記事を書いた人</p>
+      <p class="art-author__name">株式会社Lic. 編集部</p>
+      <p class="art-author__d">SNS広告・採用広告の運用と、LP・映像などのクリエイティブ制作を手がける株式会社Lic.の編集部です。日々の運用で得た知見をもとに、媒体の公式情報を出典として確認しながら執筆しています。</p>
+      <p class="art-author__links"><a href="/about/">会社概要</a><a href="/column/policy/">編集方針</a></p>
+    </aside>
+    <aside class="art-cv">
+      <p class="art-cv__en">Contact</p>
+      <p class="art-cv__t">広告運用・採用広告のご相談はLic.へ</p>
+      <p class="art-cv__d">採用SNS広告・リードSNS広告の運用から、インハウス化の支援まで。記事の内容を自社に当てはめるとどうなるか、一緒に考えます。</p>
+      <p class="art-cv__btns"><a href="/contact/" class="art-cv__btn">お問い合わせ<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a><a href="/business/#marketing" class="art-cv__btn art-cv__btn--line">マーケティング事業を見る<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a></p>
+    </aside>
+    <nav class="art-pn" aria-label="前後の記事"><a href="/column/ad-budget-planning/" class="art-pn__prev"><small>前の記事</small><span>広告予算の決め方｜適正額がわかる3つの計算式</span></a><a href="/column/roas-basics/" class="art-pn__next"><small>次の記事</small><span>ROASとは？計算式・ROIとの違いと改善する4つの方法</span></a></nav>
+  </article>
+</div>
+<section class="sec sec--white sec--tight">
+  <div class="wrap">
+    <div class="sec-title sec-title--row rv">
+      <div><span class="eyebrow">Related</span><h2 class="h-ja">あわせて読みたい</h2></div>
+      <a href="/column/category/ads/" class="more"><span class="ja">Web広告の記事をもっと見る</span><span class="more__arrow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span></a>
+    </div>
+    <div class="cards">
+    <a href="/column/sns-ad-cpa-reduce/" class="card card--j rv">
+      <div class="card__img"><img src="/images/column/sns-ad-cpa-reduce-s.webp" alt="SNS広告のCPAを下げる順番｜3指標の切り分けと逆効果の打ち手" width="640" height="336" loading="lazy"></div>
+      <p class="card__meta"><span class="card__cat">Web広告</span><time datetime="2026-11-02">2026.11.02</time></p>
+      <h3 class="card__title">SNS広告のCPAを下げる順番｜3指標の切り分けと逆効果の打ち手</h3>
+    </a>
+    <a href="/column/numbers-we-watch/" class="card card--j rv rv-d1">
+      <div class="card__img"><img src="/images/column/numbers-we-watch-s.webp" alt="広告レポートの見方｜成果を正しく判断する10のチェックポイント" width="640" height="336" loading="lazy"></div>
+      <p class="card__meta"><span class="card__cat">Web広告</span><time datetime="2026-11-02">2026.11.02</time></p>
+      <h3 class="card__title">広告レポートの見方｜成果を正しく判断する10のチェックポイント</h3>
+    </a>
+    <a href="/column/ad-metrics-guide/" class="card card--j rv rv-d2">
+      <div class="card__img"><img src="/images/column/ad-metrics-guide-s.webp" alt="CPA・CPC・CTRとは？意味と計算式、数字が悪いときの診断表" width="640" height="336" loading="lazy"></div>
+      <p class="card__meta"><span class="card__cat">Web広告</span><time datetime="2026-11-02">2026.11.02</time></p>
+      <h3 class="card__title">CPA・CPC・CTRとは？意味と計算式、数字が悪いときの診断表</h3>
+    </a></div>
+  </div>
+</section>
+
+<section class="cta on-dark">
+  <a href="/contact/" class="cta__link" aria-label="お問い合わせページへ">
+    <div class="cta__bg"><img src="/images/cinema.jpg" alt="" loading="lazy"></div>
+    <div class="wrap cta__in">
+      <div class="cta__head rv">
+        <p class="cta__en">Contact</p>
+        <span class="cta__arrow" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span>
+      </div>
+      <div class="cta__side rv rv-d1">
+        <p class="cta__ja">お問い合わせ</p>
+        <p class="txt">ご相談やお見積りのご依頼など<br>お気軽にお問い合わせください。</p>
+      </div>
+    </div>
+  </a>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <div class="footer__id">
+          <a href="/" class="footer__logo" aria-label="株式会社Lic."><span class="logo-mark"></span></a>
+          <ul class="sns"><li><a href="https://x.com/licinc_official" target="_blank" rel="noopener" aria-label="X"><span class="sns__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 4h4.2l10.8 16h-4.2zM19.2 4l-6.1 7M10.9 13l-6.1 7"/></svg></span></a></li><li><a href="https://www.youtube.com/@lic.inc-official" target="_blank" rel="noopener" aria-label="YouTube"><span class="sns__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5.5" width="19" height="13" rx="3.5"/><path d="M10 9.2v5.6l4.8-2.8z"/></svg></span></a></li></ul>
+        </div>
+        <p class="footer__addr"><strong>株式会社Lic.</strong>〒154-0004<br>東京都世田谷区太子堂4丁目18番15号<br>TASUKI PRIME SANGENJAYA 3F-3</p>
+      </div>
+      <nav class="footer__col footer__col--menu" aria-label="フッターメニュー">
+        <ul class="footer__nav"><li><a href="/about/"><span class="en">About us</span></a></li><li><a href="/business/"><span class="en">Business</span></a></li><li><a href="/sustainability/"><span class="en">Sustainability</span></a></li><li><a href="/news/"><span class="en">News</span></a></li><li><a href="/recruit/"><span class="en">Recruit</span></a></li><li><a href="/column/"><span class="en">Column</span></a></li></ul>
+      </nav>
+    </div>
+    <div class="footer__bottom">
+      <small>© 2026 Lic. All Rights Reserved.</small>
+      <span class="footer__links"><a href="/privacy-policy/">プライバシーポリシー</a>
+      <a href="#" class="totop" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">Back to top<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a></span>
+    </div>
+  </div>
+</footer>
+<script src="/assets/main.js?v=20261126a"></script>
+</body>
+</html>

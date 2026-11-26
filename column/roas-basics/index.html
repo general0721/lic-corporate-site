@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ROASとは？計算式・ROIとの違いと改善する4つの方法｜株式会社Lic.</title>
+<link rel="canonical" href="https://lic-inc.co.jp/column/roas-basics/">
+<meta property="og:site_name" content="株式会社Lic.">
+<meta property="og:locale" content="ja_JP">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://lic-inc.co.jp/#org", "name": "株式会社Lic.", "alternateName": "Lic.", "url": "https://lic-inc.co.jp/", "logo": "https://lic-inc.co.jp/images/favicon.png", "address": {"@type": "PostalAddress", "postalCode": "154-0004", "addressRegion": "東京都", "addressLocality": "世田谷区", "streetAddress": "太子堂4丁目18番15号 TASUKI PRIME SANGENJAYA 3F-3", "addressCountry": "JP"}, "founder": {"@type": "Person", "name": "野田貫太"}, "sameAs": ["https://x.com/licinc_official", "https://www.youtube.com/@lic.inc-official"]}, {"@type": "WebSite", "@id": "https://lic-inc.co.jp/#website", "url": "https://lic-inc.co.jp/", "name": "株式会社Lic.", "inLanguage": "ja", "publisher": {"@id": "https://lic-inc.co.jp/#org"}}]}</script>
+<meta name="description" content="ROASの意味と計算式、ROIやCPAとの違いを整理。ROASが高いのに利益が残らない理由と、粗利率から損益分岐ROASを出す早見表、指標の使い分け判断表、目標ROASの決め方とよくある失敗まで実務目線で解説します。">
+<meta property="og:title" content="ROASとは？計算式・ROIとの違いと改善する4つの方法｜株式会社Lic.">
+<meta property="og:description" content="ROASの意味と計算式、ROIやCPAとの違いを整理。ROASが高いのに利益が残らない理由と、粗利率から損益分岐ROASを出す早見表、指標の使い分け判断表、目標ROASの決め方とよくある失敗まで実務目線で解説します。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://lic-inc.co.jp/column/roas-basics/">
+<meta property="og:image" content="https://lic-inc.co.jp/images/column/roas-basics.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="/images/favicon.png">
+<link rel="apple-touch-icon" href="/images/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css?v=20261126a">
+<link rel="alternate" type="application/rss+xml" title="株式会社Lic. コラム" href="https://lic-inc.co.jp/column/feed.xml"><meta property="article:published_time" content="2026-11-02T09:00:00+09:00"><meta property="article:modified_time" content="2026-11-02T09:00:00+09:00"><meta property="article:section" content="Web広告"><meta property="article:tag" content="ROAS"><meta property="article:tag" content="ROI"><meta property="article:tag" content="広告費用対効果"><meta property="article:tag" content="目標ROAS"><meta property="article:tag" content="広告指標"><link rel="preload" as="image" href="/images/column/roas-basics.webp" fetchpriority="high">
+</head>
+<body>
+
+<header class="header" id="header">
+  <a href="/" class="header__logo" aria-label="株式会社Lic. トップへ"><span class="logo-mark"></span></a>
+  <nav class="gnav" aria-label="メインメニュー"><ul><li><a href="/about/"><span class="flip"><span class="en">About us</span></span></a></li><li><a href="/business/"><span class="flip"><span class="en">Business</span></span></a></li><li><a href="/sustainability/"><span class="flip"><span class="en">Sustainability</span></span></a></li><li><a href="/news/"><span class="flip"><span class="en">News</span></span></a></li><li><a href="/recruit/"><span class="flip"><span class="en">Recruit</span></span></a></li><li><a href="/column/" aria-current="page"><span class="flip"><span class="en">Column</span></span></a></li></ul></nav>
+  <a href="/contact/" class="head-contact">Contact</a>
+  <button class="menu-btn" id="menuBtn" aria-label="メニュー" aria-expanded="false"><i></i><i></i></button>
+</header>
+<div class="drawer" aria-label="メニュー">
+  <ul><li><a href="/about/"><span class="en">About us</span><span class="ja">当社について</span></a></li><li><a href="/business/"><span class="en">Business</span><span class="ja">事業内容</span></a></li><li><a href="/sustainability/"><span class="en">Sustainability</span><span class="ja">サステナビリティ</span></a></li><li><a href="/news/"><span class="en">News</span><span class="ja">ニュース</span></a></li><li><a href="/recruit/"><span class="en">Recruit</span><span class="ja">リクルート</span></a></li><li><a href="/column/"><span class="en">Column</span><span class="ja">コラム</span></a></li></ul>
+  <a href="/contact/" class="btn btn--white">お問い合わせ<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
+</div>
+
+<main>
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "ROASとは？計算式・ROIとの違いと改善する4つの方法", "description": "ROASの意味と計算式、ROIやCPAとの違いを整理。ROASが高いのに利益が残らない理由と、粗利率から損益分岐ROASを出す早見表、指標の使い分け判断表、目標ROASの決め方とよくある失敗まで実務目線で解説します。", "image": {"@type": "ImageObject", "url": "https://lic-inc.co.jp/images/column/roas-basics.jpg", "width": 1200, "height": 630}, "datePublished": "2026-11-02T09:00:00+09:00", "dateModified": "2026-11-02T09:00:00+09:00", "author": {"@type": "Organization", "name": "株式会社Lic. 編集部", "url": "https://lic-inc.co.jp/column/policy/"}, "publisher": {"@type": "Organization", "name": "株式会社Lic.", "url": "https://lic-inc.co.jp/", "logo": {"@type": "ImageObject", "url": "https://lic-inc.co.jp/images/favicon.png"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://lic-inc.co.jp/column/roas-basics/"}, "articleSection": "Web広告", "keywords": "ROAS,ROI,広告費用対効果,目標ROAS,広告指標", "wordCount": 5083, "inLanguage": "ja", "isPartOf": {"@id": "https://lic-inc.co.jp/#website"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "ROASは何%あれば合格ですか？", "acceptedAnswer": {"@type": "Answer", "text": "一律の基準はありません。粗利率によって損益分岐ROASが変わるため、まず自社の損益分岐ROASを計算し、それを上回っているかで判断します。"}}, {"@type": "Question", "name": "ROASとROIは、どちらを重視すべきですか？", "acceptedAnswer": {"@type": "Answer", "text": "日々の運用判断はROAS、施策を続けるかどうかの判断はROI、と使い分けるのがおすすめです。ROASが高くてもROIがマイナスなら、利益は出ていません。"}}, {"@type": "Question", "name": "問い合わせ型のサービスでもROASは使えますか？", "acceptedAnswer": {"@type": "Answer", "text": "問い合わせから成約までの率と平均単価がわかれば、「1件の問い合わせの想定売上」を置いてROASを計算できます。ただ、成約までに時間がかかる場合は、CPAと成約率で管理するほうが実務的です。"}}]}</script>
+<section class="art-head art-head--c">
+  <div class="wrap">
+    <div class="art-head__meta"><a href="/column/category/ads/" class="card__cat">Web広告</a><time datetime="2026-11-02">公開 2026.11.02</time><span>約9分で読めます</span></div>
+    <h1 class="art-head__title">ROASとは？計算式・ROIとの違いと改善する4つの方法</h1>
+    <p class="art-head__by">株式会社Lic. 編集部</p>
+  </div>
+</section>
+<nav class="crumbs wrap" aria-label="パンくずリスト"><ol><li><a href="/">ホーム</a></li><li><a href="/column/">コラム</a></li><li><a href="/column/category/ads/">Web広告</a></li><li><span aria-current="page">ROASとは？計算式・ROIとの違いと改善する4つの方法</span></li></ol></nav><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://lic-inc.co.jp/"}, {"@type": "ListItem", "position": 2, "name": "コラム", "item": "https://lic-inc.co.jp/column/"}, {"@type": "ListItem", "position": 3, "name": "Web広告", "item": "https://lic-inc.co.jp/column/category/ads/"}, {"@type": "ListItem", "position": 4, "name": "ROASとは？計算式・ROIとの違いと改善する4つの方法"}]}</script>
+<div class="wrap"><figure class="art-hero art-hero--c"><img src="/images/column/roas-basics.webp" alt="ROASとは？計算式・ROIとの違いと改善する4つの方法" width="1200" height="630" fetchpriority="high"></figure></div>
+<div class="wrap art">
+  <nav class="art-toc" aria-label="目次">
+    <p class="art-toc__label">Contents ／ 目次</p>
+    <ol><li><a href="#s1">ROASとは：広告費1円あたりの売上を示す指標</a></li><li><a href="#s2">ROASとROI・CPAの違い</a></li><li><a href="#s3">「ROAS300%なのに赤字」が起きる理由</a></li><li><a href="#s4">目標ROASの決め方</a></li><li><a href="#s5">ROAS・ROI・CPAの使い分け判断表</a></li><li><a href="#s6">ROASを見るときによくある失敗</a></li><li><a href="#s7">ROASを改善する4つの方法</a></li><li><a href="#s8">よくある質問</a></li><li><a href="#s9">まとめ</a></li></ol>
+  </nav>
+  <article class="prose prose--c">
+<p>ROASとは、広告費に対してその広告経由でどれだけの売上が生まれたかを示す、広告の効率を測る代表的な指標です。分子が売上であるため、そのまま「儲かっているか」の判断には使えず、ROASが300%出ているのに月末にお金が残っていないことも起こります。</p>
+<p>ROASは「粗利率から逆算した損益分岐ROAS」と並べて見たときに初めて意味を持ち、事業として儲かっているかはROIで別に確かめる必要があります。計算式、ROIや<a href="/column/ad-metrics-guide/" class="in-link">CPA</a>との違い、損益分岐点になるROASの出し方、目標ROASの決め方を順に解説します。</p>
+<h2 id="s1"><span class="h2__no">01</span><span class="h2__t">ROASとは：広告費1円あたりの売上を示す指標</span></h2>
+<p>ROAS（Return On Advertising Spend）は、広告費に対して、その広告経由でどれだけの売上が生まれたかを示す指標です。読み方は「ロアス」が一般的です。</p>
+<p>計算式は次のとおりです。</p>
+<ul class="list"><li><strong>ROAS（%）＝ 広告経由の売上 ÷ 広告費 × 100</strong></li></ul>
+<p>たとえば、広告費10万円で広告経由の売上が30万円なら、ROASは300%です。「広告費1円あたり3円の売上が返ってきた」と読みます。媒体や会社によっては「3.0」のように倍率で表すこともありますが、意味は同じです。</p>
+<p>Google広告のヘルプでも、売上500円÷広告費100円×100%＝500%という形で、目標広告費用対効果（目標ROAS）の考え方が説明されています。</p>
+<h3>ROASが使われる場面</h3>
+<p>ROASは、売上の金額がはっきりわかる商材で特に使われます。</p>
+<ul class="list"><li>ECサイトの物販（購入金額が計測できる）</li><li>予約やチケットなど、1件ごとの金額がわかる申し込み</li><li>金額の異なる商品を同じキャンペーンで扱う場合</li></ul>
+<p>逆に、問い合わせや資料請求のように「その場では売上が立たない」成果は、ROASではなくCPA（1件あたりの獲得単価）で管理するのが一般的です。</p>
+<h2 id="s2"><span class="h2__no">02</span><span class="h2__t">ROASとROI・CPAの違い</span></h2>
+<p>ROASと混同されやすいのが、ROIとCPAです。3つの違いは「分子と分母に何を置くか」で整理できます。</p>
+<div class="tbl"><table><thead><tr><th>指標</th><th>計算式</th><th>わかること</th><th>主に使う単位</th></tr></thead><tbody><tr><td>ROAS</td><td>広告経由の売上 ÷ 広告費 × 100</td><td>広告がどれだけ売上を生んだか</td><td>キャンペーン・広告セット</td></tr><tr><td>ROI</td><td>利益 ÷ 投資額 × 100</td><td>投資が利益として返ってきたか</td><td>事業・施策全体</td></tr><tr><td>CPA</td><td>広告費 ÷ 成果の件数</td><td>1件の成果にいくらかかったか</td><td>問い合わせ・会員登録など</td></tr></tbody></table></div>
+<h3>ROIは「利益」で見る</h3>
+<p>ROI（Return On Investment）は、投資額に対して利益がどれだけ出たかを示します。広告の文脈では、次のように計算することが多いです。</p>
+<ul class="list"><li><strong>ROI（%）＝（広告経由の売上 − 原価 − 広告費）÷ 広告費 × 100</strong></li></ul>
+<p>ここでの「投資額」に、LP制作費やクリエイティブ制作費、運用の人件費まで含めるかどうかは会社によって異なります。社内で定義をそろえておかないと、同じ「ROI」という言葉で別の数字を話してしまうので注意が必要です。</p>
+<h3>ROASとROIは、見ている範囲が違う</h3>
+<p>ROASは広告の「効率」を、ROIは事業としての「採算」を見ています。ROASは日々の運用判断に向き、ROIは月次や四半期で「この施策を続けるべきか」を判断するのに向いています。どちらが優れているというより、役割の違う2つのものさしです。</p>
+<h2 id="s3"><span class="h2__no">03</span><span class="h2__t">「ROAS300%なのに赤字」が起きる理由</span></h2>
+<p>ROASが高くても赤字になる原因は、ROASが売上ベースであることです。具体例で見てみましょう。</p>
+<ul class="list"><li>広告費：10万円</li><li>広告経由の売上：30万円（ROAS 300%）</li><li>原価（仕入れ・送料・決済手数料など）：売上の75％＝22.5万円</li></ul>
+<p>このとき、売上30万円から原価22.5万円を引いた粗利は7.5万円です。ここから広告費10万円を引くと、2.5万円の赤字になります。ROASは300%と悪くない数字に見えますが、粗利率が25％の商材では、ROAS 400%を超えないと広告費を回収できないのです。</p>
+<h3>損益分岐ROASは「1 ÷ 粗利率」</h3>
+<p>広告費をちょうど回収できるROASを、損益分岐ROASと呼びます。計算はシンプルです。</p>
+<ul class="list"><li><strong>損益分岐ROAS（%）＝ 1 ÷ 粗利率 × 100</strong></li></ul>
+<p>ここでの粗利率は、売上から「売れるたびにかかる費用」（仕入れ、送料、決済手数料、梱包費など）を引いた割合です。</p>
+<h3>粗利率別・損益分岐ROASの早見表</h3>
+<div class="tbl"><table><thead><tr><th>粗利率</th><th>損益分岐ROAS</th><th>意味</th></tr></thead><tbody><tr><td>20％</td><td>500%</td><td>広告費の5倍売れて、やっと広告費が回収できる</td></tr><tr><td>25％</td><td>400%</td><td>広告費の4倍の売上が必要</td></tr><tr><td>30％</td><td>約333%</td><td>3倍強の売上が必要</td></tr><tr><td>40％</td><td>250%</td><td>2.5倍の売上で回収できる</td></tr><tr><td>50％</td><td>200%</td><td>2倍の売上で回収できる</td></tr><tr><td>60％</td><td>約167%</td><td>1.7倍弱の売上で回収できる</td></tr><tr><td>70％</td><td>約143%</td><td>1.4倍強の売上で回収できる</td></tr></tbody></table></div>
+<p>同じROAS 300%でも、粗利率50％の商材なら黒字、25％の商材なら赤字です。「ROASは何%あればいいですか」という質問に一律の答えがないのは、このためです。</p>
+<aside class="note"><p class="note__label">Point</p><p>ROASの良し悪しは、数字の大きさではなく「損益分岐ROASを何ポイント上回っているか」で判断します。レポートにはROASと損益分岐ROASを並べて書いておくと、判断を誤りにくくなります。</p></aside>
+<h2 id="s4"><span class="h2__no">04</span><span class="h2__t">目標ROASの決め方</span></h2>
+<p>損益分岐ROASは「赤字にならない最低ライン」です。実際の目標は、ここに確保したい利益を上乗せして決めます。</p>
+<h3>ステップ1：粗利率を出す</h3>
+<p>売上に対して、売れるたびにかかる費用の割合を出します。商品ごとに粗利率が大きく違う場合は、売れ筋の構成で平均を取るか、粗利率の近い商品ごとにキャンペーンを分けます。</p>
+<h3>ステップ2：広告で残したい利益率を決める</h3>
+<p>たとえば「売上の10％は利益として残したい」と決めたら、広告費に使えるのは「粗利率 − 10％」です。</p>
+<ul class="list"><li><strong>目標ROAS（%）＝ 1 ÷（粗利率 − 残したい利益率）× 100</strong></li></ul>
+<p>粗利率50％で、売上の10％を利益として残したいなら、1 ÷ 0.4 × 100 ＝ 250% が目標ROASになります。</p>
+<h3>ステップ3：リピートがある商材はLTVで調整する</h3>
+<p>初回購入だけで見ると赤字でも、2回目以降の購入で回収できる商材があります。定期購入やリピート率の高い商品では、初回のROASだけで判断すると、本来伸ばすべき広告を止めてしまうことがあります。この場合は、一定期間の顧客あたり売上（<a href="/column/ltv-basics/" class="in-link">LTV</a>）を使って目標を考えます。考え方はLTVの記事で詳しく扱っています。</p>
+<h3>目標を高くしすぎない</h3>
+<p>Google広告のヘルプでは、目標ROASを高く設定しすぎると広告が獲得できるトラフィックが制限され、合計のコンバージョン値が減ることがあると説明されています。ROASを上げることは「効率よく売る」ことですが、売上や利益の総額が増えるとは限りません。目標は、損益分岐ROASに少し上乗せした現実的な水準から始め、データを見ながら調整するのが安全です。</p>
+<p>粗利率や残したい利益率は、社内にしかない情報です。計算そのものは表計算ソフトで十分なので、運用を外部に任せる場合でも、損益分岐ROASと目標は自社で持っておくと、報告の数字を自社の基準で判断できます。</p>
+<h2 id="s5"><span class="h2__no">05</span><span class="h2__t">ROAS・ROI・CPAの使い分け判断表</span></h2>
+<p>どの指標を主役にするかは、商材と判断のタイミングで変わります。</p>
+<div class="tbl"><table><thead><tr><th>状況</th><th>主に見る指標</th><th>理由</th></tr></thead><tbody><tr><td>EC物販で、商品ごとに金額が違う</td><td>ROAS</td><td>件数より売上金額のほうが重要</td></tr><tr><td>単価がほぼ一定の商品</td><td>CPA（ROASも併記）</td><td>件数で管理したほうがわかりやすい</td></tr><tr><td>問い合わせ・資料請求など、その場で売上が立たない</td><td>CPA、商談化率・成約率</td><td>売上は後から発生するため</td></tr><tr><td>定期購入・サブスク</td><td>初回CPAとLTV</td><td>初回の売上だけでは評価できない</td></tr><tr><td>施策を続けるか、やめるかの判断</td><td>ROI</td><td>制作費や人件費まで含めた採算を見る</td></tr><tr><td>日々の入札や予算配分の調整</td><td>ROAS・CPA</td><td>短い期間で動きを見られる</td></tr></tbody></table></div>
+<h2 id="s6"><span class="h2__no">06</span><span class="h2__t">ROASを見るときによくある失敗</span></h2>
+<h3>1. 媒体の管理画面のROASを、そのまま足し合わせる</h3>
+<p>複数の媒体を使っていると、同じ1件の購入を、MetaとGoogleの両方が「自分の広告の成果」として数えていることがあります。各媒体のROASを合計すると、実際の売上より大きくなることがあるため、全体の判断はECの売上データやGA4などの数字と突き合わせて行います。</p>
+<h3>2. 売上に「税込・送料込み」を含めている</h3>
+<p>計測タグで送っている金額が、税込なのか税抜なのか、送料を含むのかで、ROASは変わります。損益分岐ROASを計算するときの売上と、計測している売上の定義をそろえておきましょう。</p>
+<h3>3. キャンセル・返品を引いていない</h3>
+<p>購入時点の金額で計測していると、後からのキャンセルや返品が反映されません。返品の多い商材では、管理画面のROASが実態より高く出ます。月次で実売上と照らし合わせる習慣をつけておくと安心です。</p>
+<h3>4. 認知目的の広告をROASで評価する</h3>
+<p>まだ商品を知らない人に向けた認知目的の広告は、直接の購入につながりにくく、ROASが低く出がちです。ROASだけで判断して止めると、半年後にリターゲティングの母数が減って、全体の売上が落ちることもあります。目的ごとに評価する指標を分けておきましょう。</p>
+<h3>5. 短い期間で判断する</h3>
+<p>配信直後は購入件数が少なく、1件の大口購入でROASが大きく動きます。判断に必要な件数や期間を事前に決めてから評価するのが基本です。</p>
+<h2 id="s7"><span class="h2__no">07</span><span class="h2__t">ROASを改善する4つの方法</span></h2>
+<p>ROASは「売上 ÷ 広告費」なので、上げる方法は、売上を増やすか、同じ売上を少ない広告費で得るかの2つです。分解すると、次のどこかに手を入れることになります。</p>
+<ul class="list"><li><strong>客単価を上げる</strong>：セット販売、まとめ買い特典、関連商品の提案</li><li><strong><a href="/column/cvr-improvement/" class="in-link">CVR</a>を上げる</strong>：LPの訴求、フォーム、決済手段の見直し</li><li><strong>CPC・<a href="/column/cpm-basics/" class="in-link">CPM</a>を下げる</strong>：クリエイティブの反応を上げ、無駄な配信面を除外する</li><li><strong>配信先を見直す</strong>：購入につながりやすい層に予算を寄せる</li></ul>
+<p>広告の設定だけでなく、LPや商品の売り方でもROASは変わります。広告とLPをまとめて見ることが、改善の近道です。</p>
+<p>ROASが下がったとき、広告の数字だけを見ると原因を取り違えることがあります。クリック率が保てているのに購入が減っているなら、LPの訴求やフォーム、決済の段階で離脱している可能性があります。LINEで購入を促しているなら、登録後の配信で反応が落ちていないかも確認します。媒体の管理画面、アクセス解析、LINEの管理画面、売上データを同じ期間で突き合わせる作業は手間がかかるので、月次でよいので担当者を決めておくと続きます。</p>
+<h2 id="s8"><span class="h2__no">08</span><span class="h2__t">よくある質問</span></h2>
+<h3>ROASは何%あれば合格ですか？</h3>
+<p>一律の基準はありません。粗利率によって損益分岐ROASが変わるため、まず自社の損益分岐ROASを計算し、それを上回っているかで判断します。</p>
+<h3>ROASとROIは、どちらを重視すべきですか？</h3>
+<p>日々の運用判断はROAS、施策を続けるかどうかの判断はROI、と使い分けるのがおすすめです。ROASが高くてもROIがマイナスなら、利益は出ていません。</p>
+<h3>問い合わせ型のサービスでもROASは使えますか？</h3>
+<p>問い合わせから成約までの率と平均単価がわかれば、「1件の問い合わせの想定売上」を置いてROASを計算できます。ただ、成約までに時間がかかる場合は、CPAと成約率で管理するほうが実務的です。</p>
+<h2 id="s9" class="is-sum"><span class="h2__no">09</span><span class="h2__t">まとめ</span></h2>
+<ul class="list"><li>ROASは「広告経由の売上 ÷ 広告費 × 100」。広告の効率を見る指標</li><li>ROIは利益ベースで、事業としての採算を見る。CPAは1件あたりの獲得単価</li><li>ROASが高くても、粗利率が低いと赤字になる。損益分岐ROASは「1 ÷ 粗利率」</li><li>目標ROASは、粗利率から残したい利益率を引いて逆算する。リピート商材はLTVも使う</li><li>媒体ごとのROASの重複、税込・返品の扱いなど、計測の定義をそろえて判断する</li></ul>
+<p>ROASは便利な指標ですが、それだけを追いかけると「効率は良いのに儲からない」状態に陥りがちです。Lic.では、広告の数字と、LPや商品の売り方を一続きで見ながら、利益が残る運用を設計することを大切にしています。</p>
+<p class="ref-head">参考</p>
+<ul class="ref"><li>Google 広告 ヘルプ「目標広告費用対効果について」 <a href="https://support.google.com/google-ads/answer/6268637?hl=ja" target="_blank" rel="noopener">https://support.google.com/google-ads/answer/6268637?hl=ja</a></li><li>Salesforce「ROIとROASの違いとは」 <a href="https://www.salesforce.com/jp/resources/articles/business/roi-roas/" target="_blank" rel="noopener">https://www.salesforce.com/jp/resources/articles/business/roi-roas/</a></li></ul>
+    <p class="art-tags"><span>#ROAS</span><span>#ROI</span><span>#広告費用対効果</span><span>#目標ROAS</span><span>#広告指標</span></p>
+    
+    <aside class="art-author">
+      <p class="art-author__label">この記事を書いた人</p>
+      <p class="art-author__name">株式会社Lic. 編集部</p>
+      <p class="art-author__d">SNS広告・採用広告の運用と、LP・映像などのクリエイティブ制作を手がける株式会社Lic.の編集部です。日々の運用で得た知見をもとに、媒体の公式情報を出典として確認しながら執筆しています。</p>
+      <p class="art-author__links"><a href="/about/">会社概要</a><a href="/column/policy/">編集方針</a></p>
+    </aside>
+    <aside class="art-cv">
+      <p class="art-cv__en">Contact</p>
+      <p class="art-cv__t">広告運用・採用広告のご相談はLic.へ</p>
+      <p class="art-cv__d">採用SNS広告・リードSNS広告の運用から、インハウス化の支援まで。記事の内容を自社に当てはめるとどうなるか、一緒に考えます。</p>
+      <p class="art-cv__btns"><a href="/contact/" class="art-cv__btn">お問い合わせ<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a><a href="/business/#marketing" class="art-cv__btn art-cv__btn--line">マーケティング事業を見る<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a></p>
+    </aside>
+    <nav class="art-pn" aria-label="前後の記事"><a href="/column/target-cpa/" class="art-pn__prev"><small>前の記事</small><span>目標CPA・限界CPAの決め方｜計算式と赤字を防ぐテンプレ</span></a><a href="/column/ltv-basics/" class="art-pn__next"><small>次の記事</small><span>LTVとは？計算式と広告にかけられる上限の決め方を解説</span></a></nav>
+  </article>
+</div>
+<section class="sec sec--white sec--tight">
+  <div class="wrap">
+    <div class="sec-title sec-title--row rv">
+      <div><span class="eyebrow">Related</span><h2 class="h-ja">あわせて読みたい</h2></div>
+      <a href="/column/category/ads/" class="more"><span class="ja">Web広告の記事をもっと見る</span><span class="more__arrow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span></a>
+    </div>
+    <div class="cards">
+    <a href="/column/cpm-basics/" class="card card--j rv">
+      <div class="card__img"><img src="/images/column/cpm-basics-s.webp" alt="CPMとは？意味・計算式と相場の見方をわかりやすく解説" width="640" height="336" loading="lazy"></div>
+      <p class="card__meta"><span class="card__cat">Web広告</span><time datetime="2026-11-02">2026.11.02</time></p>
+      <h3 class="card__title">CPMとは？意味・計算式と相場の見方をわかりやすく解説</h3>
+    </a>
+    <a href="/column/ad-metrics-guide/" class="card card--j rv rv-d1">
+      <div class="card__img"><img src="/images/column/ad-metrics-guide-s.webp" alt="CPA・CPC・CTRとは？意味と計算式、数字が悪いときの診断表" width="640" height="336" loading="lazy"></div>
+      <p class="card__meta"><span class="card__cat">Web広告</span><time datetime="2026-11-02">2026.11.02</time></p>
+      <h3 class="card__title">CPA・CPC・CTRとは？意味と計算式、数字が悪いときの診断表</h3>
+    </a>
+    <a href="/column/agency-switch/" class="card card--j rv rv-d2">
+      <div class="card__img"><img src="/images/column/agency-switch-s.webp" alt="広告代理店の乗り換え手順｜引き継ぎ確認10項目と切替時の注意点" width="640" height="336" loading="lazy"></div>
+      <p class="card__meta"><span class="card__cat">Web広告</span><time datetime="2026-11-02">2026.11.02</time></p>
+      <h3 class="card__title">広告代理店の乗り換え手順｜引き継ぎ確認10項目と切替時の注意点</h3>
+    </a></div>
+  </div>
+</section>
+
+<section class="cta on-dark">
+  <a href="/contact/" class="cta__link" aria-label="お問い合わせページへ">
+    <div class="cta__bg"><img src="/images/cinema.jpg" alt="" loading="lazy"></div>
+    <div class="wrap cta__in">
+      <div class="cta__head rv">
+        <p class="cta__en">Contact</p>
+        <span class="cta__arrow" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span>
+      </div>
+      <div class="cta__side rv rv-d1">
+        <p class="cta__ja">お問い合わせ</p>
+        <p class="txt">ご相談やお見積りのご依頼など<br>お気軽にお問い合わせください。</p>
+      </div>
+    </div>
+  </a>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <div class="footer__id">
+          <a href="/" class="footer__logo" aria-label="株式会社Lic."><span class="logo-mark"></span></a>
+          <ul class="sns"><li><a href="https://x.com/licinc_official" target="_blank" rel="noopener" aria-label="X"><span class="sns__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 4h4.2l10.8 16h-4.2zM19.2 4l-6.1 7M10.9 13l-6.1 7"/></svg></span></a></li><li><a href="https://www.youtube.com/@lic.inc-official" target="_blank" rel="noopener" aria-label="YouTube"><span class="sns__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5.5" width="19" height="13" rx="3.5"/><path d="M10 9.2v5.6l4.8-2.8z"/></svg></span></a></li></ul>
+        </div>
+        <p class="footer__addr"><strong>株式会社Lic.</strong>〒154-0004<br>東京都世田谷区太子堂4丁目18番15号<br>TASUKI PRIME SANGENJAYA 3F-3</p>
+      </div>
+      <nav class="footer__col footer__col--menu" aria-label="フッターメニュー">
+        <ul class="footer__nav"><li><a href="/about/"><span class="en">About us</span></a></li><li><a href="/business/"><span class="en">Business</span></a></li><li><a href="/sustainability/"><span class="en">Sustainability</span></a></li><li><a href="/news/"><span class="en">News</span></a></li><li><a href="/recruit/"><span class="en">Recruit</span></a></li><li><a href="/column/"><span class="en">Column</span></a></li></ul>
+      </nav>
+    </div>
+    <div class="footer__bottom">
+      <small>© 2026 Lic. All Rights Reserved.</small>
+      <span class="footer__links"><a href="/privacy-policy/">プライバシーポリシー</a>
+      <a href="#" class="totop" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">Back to top<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a></span>
+    </div>
+  </div>
+</footer>
+<script src="/assets/main.js?v=20261126a"></script>
+</body>
+</html>

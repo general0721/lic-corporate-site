@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LPOとは？LP最適化の5ステップと優先順位の決め方｜株式会社Lic.</title>
+<link rel="canonical" href="https://lic-inc.co.jp/column/lpo-basics/">
+<meta property="og:site_name" content="株式会社Lic.">
+<meta property="og:locale" content="ja_JP">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://lic-inc.co.jp/#org", "name": "株式会社Lic.", "alternateName": "Lic.", "url": "https://lic-inc.co.jp/", "logo": "https://lic-inc.co.jp/images/favicon.png", "address": {"@type": "PostalAddress", "postalCode": "154-0004", "addressRegion": "東京都", "addressLocality": "世田谷区", "streetAddress": "太子堂4丁目18番15号 TASUKI PRIME SANGENJAYA 3F-3", "addressCountry": "JP"}, "founder": {"@type": "Person", "name": "野田貫太"}, "sameAs": ["https://x.com/licinc_official", "https://www.youtube.com/@lic.inc-official"]}, {"@type": "WebSite", "@id": "https://lic-inc.co.jp/#website", "url": "https://lic-inc.co.jp/", "name": "株式会社Lic.", "inLanguage": "ja", "publisher": {"@id": "https://lic-inc.co.jp/#org"}}]}</script>
+<meta name="description" content="LPOとは何かを、EFOやCROとの違いとあわせて解説。始める前の確認事項、離脱箇所の見つけ方、改善の5ステップ、どこから直すかを決める優先順位表、仮説シートのテンプレ、よくある失敗と対策がわかります。">
+<meta property="og:title" content="LPOとは？LP最適化の5ステップと優先順位の決め方｜株式会社Lic.">
+<meta property="og:description" content="LPOとは何かを、EFOやCROとの違いとあわせて解説。始める前の確認事項、離脱箇所の見つけ方、改善の5ステップ、どこから直すかを決める優先順位表、仮説シートのテンプレ、よくある失敗と対策がわかります。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://lic-inc.co.jp/column/lpo-basics/">
+<meta property="og:image" content="https://lic-inc.co.jp/images/column/lpo-basics.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="/images/favicon.png">
+<link rel="apple-touch-icon" href="/images/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css?v=20261126a">
+<link rel="alternate" type="application/rss+xml" title="株式会社Lic. コラム" href="https://lic-inc.co.jp/column/feed.xml"><meta property="article:published_time" content="2026-11-02T09:00:00+09:00"><meta property="article:modified_time" content="2026-11-02T09:00:00+09:00"><meta property="article:section" content="デザイン"><meta property="article:tag" content="LPO"><meta property="article:tag" content="LP改善"><meta property="article:tag" content="CVR改善"><meta property="article:tag" content="A/Bテスト"><meta property="article:tag" content="ヒートマップ"><link rel="preload" as="image" href="/images/column/lpo-basics.webp" fetchpriority="high">
+</head>
+<body>
+
+<header class="header" id="header">
+  <a href="/" class="header__logo" aria-label="株式会社Lic. トップへ"><span class="logo-mark"></span></a>
+  <nav class="gnav" aria-label="メインメニュー"><ul><li><a href="/about/"><span class="flip"><span class="en">About us</span></span></a></li><li><a href="/business/"><span class="flip"><span class="en">Business</span></span></a></li><li><a href="/sustainability/"><span class="flip"><span class="en">Sustainability</span></span></a></li><li><a href="/news/"><span class="flip"><span class="en">News</span></span></a></li><li><a href="/recruit/"><span class="flip"><span class="en">Recruit</span></span></a></li><li><a href="/column/" aria-current="page"><span class="flip"><span class="en">Column</span></span></a></li></ul></nav>
+  <a href="/contact/" class="head-contact">Contact</a>
+  <button class="menu-btn" id="menuBtn" aria-label="メニュー" aria-expanded="false"><i></i><i></i></button>
+</header>
+<div class="drawer" aria-label="メニュー">
+  <ul><li><a href="/about/"><span class="en">About us</span><span class="ja">当社について</span></a></li><li><a href="/business/"><span class="en">Business</span><span class="ja">事業内容</span></a></li><li><a href="/sustainability/"><span class="en">Sustainability</span><span class="ja">サステナビリティ</span></a></li><li><a href="/news/"><span class="en">News</span><span class="ja">ニュース</span></a></li><li><a href="/recruit/"><span class="en">Recruit</span><span class="ja">リクルート</span></a></li><li><a href="/column/"><span class="en">Column</span><span class="ja">コラム</span></a></li></ul>
+  <a href="/contact/" class="btn btn--white">お問い合わせ<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
+</div>
+
+<main>
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "LPOとは？LP最適化の5ステップと優先順位の決め方", "description": "LPOとは何かを、EFOやCROとの違いとあわせて解説。始める前の確認事項、離脱箇所の見つけ方、改善の5ステップ、どこから直すかを決める優先順位表、仮説シートのテンプレ、よくある失敗と対策がわかります。", "image": {"@type": "ImageObject", "url": "https://lic-inc.co.jp/images/column/lpo-basics.jpg", "width": 1200, "height": 630}, "datePublished": "2026-11-02T09:00:00+09:00", "dateModified": "2026-11-02T09:00:00+09:00", "author": {"@type": "Organization", "name": "株式会社Lic. 編集部", "url": "https://lic-inc.co.jp/column/policy/"}, "publisher": {"@type": "Organization", "name": "株式会社Lic.", "url": "https://lic-inc.co.jp/", "logo": {"@type": "ImageObject", "url": "https://lic-inc.co.jp/images/favicon.png"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://lic-inc.co.jp/column/lpo-basics/"}, "articleSection": "デザイン", "keywords": "LPO,LP改善,CVR改善,A/Bテスト,ヒートマップ", "wordCount": 4948, "inLanguage": "ja", "isPartOf": {"@id": "https://lic-inc.co.jp/#website"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "LPOとLPの作り直しは、どちらを選ぶべきですか？", "acceptedAnswer": {"@type": "Answer", "text": "まずはLPOで改善できないかを試すのがおすすめです。ただし、商品の訴求の方向そのものを変える場合や、ページの構造が古く部分的な変更が難しい場合は、作り直したほうが早いこともあります。LPOの記録が残っていれば、作り直すときにも何を残し、何を変えるべきかが判断しやすくなります。"}}, {"@type": "Question", "name": "LPOにツールは必須ですか？", "acceptedAnswer": {"@type": "Answer", "text": "必須ではありません。アクセス解析ツールでの到達率の確認や、期間を区切った前後比較でも、LPOは始められます。訪問者が増え、細かな検証をしたくなってから、専用のツールを検討すれば十分です。"}}, {"@type": "Question", "name": "LPOの効果が出るまで、どのくらいかかりますか？", "acceptedAnswer": {"@type": "Answer", "text": "訪問者の数や変更の内容によって大きく変わります。訪問者が多いLPほど早く判断でき、少ないLPほど時間がかかります。期間で区切るか、一定の件数がたまるまで待つかを、テストを始める前に決めておきましょう。"}}]}</script>
+<section class="art-head art-head--c">
+  <div class="wrap">
+    <div class="art-head__meta"><a href="/column/category/design/" class="card__cat">デザイン</a><time datetime="2026-11-02">公開 2026.11.02</time><span>約9分で読めます</span></div>
+    <h1 class="art-head__title">LPOとは？LP最適化の5ステップと優先順位の決め方</h1>
+    <p class="art-head__by">株式会社Lic. 編集部</p>
+  </div>
+</section>
+<nav class="crumbs wrap" aria-label="パンくずリスト"><ol><li><a href="/">ホーム</a></li><li><a href="/column/">コラム</a></li><li><a href="/column/category/design/">デザイン</a></li><li><span aria-current="page">LPOとは？LP最適化の5ステップと優先順位の決め方</span></li></ol></nav><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://lic-inc.co.jp/"}, {"@type": "ListItem", "position": 2, "name": "コラム", "item": "https://lic-inc.co.jp/column/"}, {"@type": "ListItem", "position": 3, "name": "デザイン", "item": "https://lic-inc.co.jp/column/category/design/"}, {"@type": "ListItem", "position": 4, "name": "LPOとは？LP最適化の5ステップと優先順位の決め方"}]}</script>
+<div class="wrap"><figure class="art-hero art-hero--c"><img src="/images/column/lpo-basics.webp" alt="LPOとは？LP最適化の5ステップと優先順位の決め方" width="1200" height="630" fetchpriority="high"></figure></div>
+<div class="wrap art">
+  <nav class="art-toc" aria-label="目次">
+    <p class="art-toc__label">Contents ／ 目次</p>
+    <ol><li><a href="#s1">LPOとは</a></li><li><a href="#s2">LPOを始める前に確認すること</a></li><li><a href="#s3">LPの離脱箇所を見つける方法</a></li><li><a href="#s4">LPOの手順（改善の5ステップ）</a></li><li><a href="#s5">LPOの優先順位の決め方：どこから直すかを決める表</a></li><li><a href="#s6">LPOでそのまま使える仮説シート</a></li><li><a href="#s7">LPOでよくある失敗と対策</a></li><li><a href="#s8">LPの場所別・改善アイデア集</a></li><li><a href="#s9">よくある質問</a></li><li><a href="#s10">まとめ</a></li></ol>
+  </nav>
+  <article class="prose prose--c">
+<p>LPO（ランディングページ最適化）とは、今あるLPを少しずつ改善していく取り組みで、「数字で問題の場所を特定する」「仮説を1つに絞って変える」「結果を記録して次につなげる」の繰り返しが基本です。LPを一から作り直すと、時間も費用もかかるうえ、新しいLPが前より良くなる保証はありません。</p>
+<p>EFOなど似た言葉との違い、始める前に確認すべきこと、離脱箇所の見つけ方、改善の5ステップ、どこから直すかを決める優先順位表を紹介します。作り直しは、この繰り返しで限界が見えてからでも遅くありません。</p>
+<h2 id="s1"><span class="h2__no">01</span><span class="h2__t">LPOとは</span></h2>
+<p>LPOは「Landing Page Optimization」の略で、日本語では「ランディングページ最適化」と訳されます。広告などから訪れた人が、LPで申し込みや購入などの行動を起こしてくれる割合（コンバージョン率、<a href="/column/cvr-improvement/" class="in-link">CVR</a>）を高めるために、LPの内容や見せ方を改善していく取り組みです。</p>
+<p>LPOの特徴は、広告費を増やして訪問者を増やすのではなく、<strong>すでに来ている人がより多く行動してくれるようにする</strong>点にあります。同じ広告費でも、CVRが上がれば獲得できる件数が増え、1件あたりの獲得単価（<a href="/column/ad-metrics-guide/" class="in-link">CPA</a>）は下がります。</p>
+<h3>似た言葉との違い</h3>
+<div class="tbl"><table><thead><tr><th>用語</th><th>対象</th><th>主な取り組み</th></tr></thead><tbody><tr><td>LPO</td><td>LP全体</td><td>訴求、構成、デザイン、CTAの改善</td></tr><tr><td>EFO</td><td>入力フォーム</td><td>項目数、入力のしやすさ、エラー表示の改善</td></tr><tr><td>CRO</td><td>サイト全体の成果</td><td>LPOやEFOを含む、成果を高める取り組み全般</td></tr><tr><td>SEO</td><td>検索結果での表示</td><td>検索で見つけてもらうための改善</td></tr></tbody></table></div>
+<p>EFOはLPOの一部と考えることもできますが、フォームは離脱が起きやすい場所なので、独立した取り組みとして扱われることが多くあります。</p>
+<h2 id="s2"><span class="h2__no">02</span><span class="h2__t">LPOを始める前に確認すること</span></h2>
+<p>LPOは万能ではありません。始める前に、次の点を確認しておきましょう。</p>
+<h3>1. 計測ができているか</h3>
+<p>どのくらいの人がLPを訪れ、どこまで読み、何人が行動したかがわからなければ、改善の効果を測れません。アクセス解析ツールや広告の計測タグで、訪問から成果までの数字を追える状態にしておきます。</p>
+<h3>2. 訪問者の数は足りているか</h3>
+<p>訪問者が少なすぎると、改善の前後で数字が変わっても、それが改善の効果なのか偶然なのかを判断できません。訪問者がまだ少ない段階では、LPOより先に集客を増やすことを優先したほうがよい場合もあります。</p>
+<h3>3. 問題はLPにあるか</h3>
+<p>成果が出ない原因が、LPではなく広告側にあることもあります。たとえば広告のクリック率は高いのにLPで離脱が多いならLPの問題、そもそも広告のクリック率が低いなら広告の訴求の問題の可能性が高いといえます。</p>
+<div class="tbl"><table><thead><tr><th>状況</th><th>疑うべき場所</th></tr></thead><tbody><tr><td>広告のクリック率が低い</td><td>広告の訴求やターゲット</td></tr><tr><td>クリックはされるが、LPの序盤で離脱が多い</td><td>広告とLPの内容のずれ、ファーストビュー</td></tr><tr><td>LPの終盤まで読まれるが、申し込みが少ない</td><td>料金、不安の解消、CTA、フォーム</td></tr><tr><td>フォームまで来るが、送信されない</td><td>フォーム（EFOの領域）</td></tr></tbody></table></div>
+<p>この切り分けが難しいのは、数字を見る場所が分かれているからです。広告の数字は媒体の管理画面、LPの到達率は解析ツール、LINEに誘導しているなら登録後の反応はLINEの管理画面にあります。担当者も別々だと、それぞれが自分の範囲だけを直して原因が残ることがあるため、訪問から成果までの数字を同じ表に並べて見られるようにしておくと、どこを直すかを決めやすくなります。</p>
+<h2 id="s3"><span class="h2__no">03</span><span class="h2__t">LPの離脱箇所を見つける方法</span></h2>
+<p>LPOでいちばん大切なのは、問題の場所を推測ではなく数字で見つけることです。</p>
+<h3>スクロールの到達率</h3>
+<p>ページのどこまで読まれているかを示す数字です。ある位置で急に到達率が落ちている場合、その手前のブロックで読み手の疑問が解消されていないか、興味を失わせる要素がある可能性があります。</p>
+<h3>ヒートマップ</h3>
+<p>ページのどこがよく見られ、どこがクリックされているかを色で表示するツールです。たとえばMicrosoftのClarityは、<a href="/column/heatmap-analysis/" class="in-link">ヒートマップ</a>や行動の録画機能を無料で提供しています。リンクではない画像がよくクリックされていれば、読み手がそこに詳しい情報を求めているサインかもしれません。</p>
+<h3>ボタンのクリック率</h3>
+<p><a href="/column/cta-button-design/" class="in-link">CTAボタン</a>が表示された回数に対して、どのくらい押されたかを見ます。ボタンの位置によってクリック率が大きく違う場合、気持ちが高まっている場所とボタンの位置が合っていない可能性があります。</p>
+<h3>実際の利用者の声</h3>
+<p>数字だけではわからないこともあります。問い合わせや商談の場で「LPのどこがわかりにくかったか」「申し込む前に何が不安だったか」を聞くと、改善のヒントが見つかります。</p>
+<h2 id="s4"><span class="h2__no">04</span><span class="h2__t">LPOの手順（改善の5ステップ）</span></h2>
+<h3>ステップ1. 現状の数字を記録する</h3>
+<p>改善前のCVR、スクロールの到達率、ボタンのクリック率などを記録しておきます。比べる基準がないと、改善の効果がわかりません。</p>
+<h3>ステップ2. 問題の場所を1つ決める</h3>
+<p>数字をもとに、もっとも影響が大きそうな問題の場所を1つ選びます。複数の場所を同時に直すと、どの変更が効いたのかがわからなくなります。</p>
+<h3>ステップ3. 仮説を立てる</h3>
+<p>「なぜそこで離脱しているのか」「どう変えれば改善するか」を言葉にします。仮説は「〇〇なので、△△を□□に変えれば、××が改善する」という形で書くと、検証しやすくなります。</p>
+<h3>ステップ4. 変更して比べる</h3>
+<p>仮説に沿ってLPを変更し、改善前と比べます。可能であれば、元のLPと変更したLPに訪問者を振り分けて比べるA/Bテストを行うと、時期による変動の影響を受けにくくなります。</p>
+<p>なお、かつて無料のA/Bテストツールとして広く使われていたGoogleオプティマイズは、2023年9月30日に提供を終了しています。現在は、他社のテストツールや、広告側で着地先を出し分ける方法などで比べるのが一般的です。</p>
+<h3>ステップ5. 結果を記録して次へ</h3>
+<p>改善した場合も、しなかった場合も、結果を記録します。「効果がなかった」という結果も、次の仮説を立てるための大切な材料です。</p>
+<h2 id="s5"><span class="h2__no">05</span><span class="h2__t">LPOの優先順位の決め方：どこから直すかを決める表</span></h2>
+<p>改善したい場所がいくつもあるときは、次の3つの観点で点数をつけ、合計が高いものから取り組みます。</p>
+<div class="tbl"><table><thead><tr><th>観点</th><th>考え方</th><th>点数の目安</th></tr></thead><tbody><tr><td>影響の大きさ</td><td>改善できたときに、成果にどれだけ効くか</td><td>大きい3点・中くらい2点・小さい1点</td></tr><tr><td>確からしさ</td><td>数字や利用者の声などの根拠があるか</td><td>根拠が強い3点・ある程度2点・推測1点</td></tr><tr><td>手軽さ</td><td>変更にかかる時間や費用が少ないか</td><td>すぐできる3点・数日2点・大がかり1点</td></tr></tbody></table></div>
+<h3>改善場所ごとの一般的な傾向</h3>
+<div class="tbl"><table><thead><tr><th>改善の場所</th><th>影響の大きさ</th><th>手軽さ</th><th>備考</th></tr></thead><tbody><tr><td>ファーストビューのコピー</td><td>大きくなりやすい</td><td>すぐできる</td><td>最初に試す候補になりやすい</td></tr><tr><td>CTAボタンの文言・位置</td><td>中くらい</td><td>すぐできる</td><td>手軽に試せる</td></tr><tr><td>ブロックの順番の入れ替え</td><td>大きくなりやすい</td><td>数日</td><td>構成の見直しにあたる</td></tr><tr><td>お客様の声・根拠の追加</td><td>中くらい</td><td>素材集め次第</td><td>掲載の許諾が必要</td></tr><tr><td>フォームの項目削減</td><td>大きくなりやすい</td><td>数日</td><td>社内調整が必要なことも</td></tr><tr><td>全体のデザインの刷新</td><td>読めない</td><td>大がかり</td><td>最後の手段に</td></tr></tbody></table></div>
+<p>あくまで一般的な傾向なので、自社のLPの数字と照らし合わせて判断してください。</p>
+<h2 id="s6"><span class="h2__no">06</span><span class="h2__t">LPOでそのまま使える仮説シート</span></h2>
+<p>改善のたびに、次のシートを1行ずつ埋めていくと、LPOの記録がそのまま社内の資産になります。</p>
+<div class="tbl"><table><thead><tr><th>列</th><th>書く内容</th><th>記入例</th></tr></thead><tbody><tr><td>問題の場所</td><td>どこで何が起きているか</td><td>料金ブロックの直後で到達率が大きく落ちる</td></tr><tr><td>根拠</td><td>数字や声</td><td>スクロール到達率、商談で「総額がわからなかった」という声</td></tr><tr><td>仮説</td><td>なぜ起きているか</td><td>月額だけで初期費用が書かれておらず、不安になっている</td></tr><tr><td>変更内容</td><td>何をどう変えるか</td><td>初期費用と月額をまとめた表に変える</td></tr><tr><td>見る指標</td><td>何で判断するか</td><td>料金ブロック以降の到達率、CVR</td></tr><tr><td>期間</td><td>いつまで比べるか</td><td>2週間、または一定の件数がたまるまで</td></tr><tr><td>結果</td><td>どうなったか</td><td>結果と、次に試すこと</td></tr></tbody></table></div>
+<h2 id="s7"><span class="h2__no">07</span><span class="h2__t">LPOでよくある失敗と対策</span></h2>
+<div class="tbl"><table><thead><tr><th>失敗</th><th>起きること</th><th>対策</th></tr></thead><tbody><tr><td>一度に複数の場所を変える</td><td>何が効いたのかわからない</td><td>変更は1回に1か所に絞る</td></tr><tr><td>数日で結論を出す</td><td>偶然の変動に振り回される</td><td>期間か件数の基準を先に決める</td></tr><tr><td>色やボタンの形ばかり試す</td><td>小さな改善しか得られない</td><td>訴求や構成など影響の大きい場所から</td></tr><tr><td>結果を記録しない</td><td>同じテストを繰り返してしまう</td><td>仮説シートに必ず残す</td></tr><tr><td>広告の変更と同時に行う</td><td>LPの効果なのか広告の効果なのかわからない</td><td>広告とLPの変更時期をずらす</td></tr></tbody></table></div>
+<p>他業務と兼務している場合、止まりやすいのは数字の確認より、仮説を言葉にする作業、変更の依頼と確認、結果の記録です。文言を自社で直せるLPで、試す回数を絞って進めるなら、自社で十分に回せます。修正のたびに外部への依頼が必要な場合は、1回の変更にかかる日数と費用を先に確かめておくと、続けられる体制かどうかを判断できます。</p>
+<h2 id="s8"><span class="h2__no">08</span><span class="h2__t">LPの場所別・改善アイデア集</span></h2>
+<p>問題の場所が見つかったら、次のアイデアを仮説の出発点にしてください。どれも一般的な改善の方向であり、自社のLPの数字と照らし合わせて選びます。</p>
+<h3>ファーストビュー</h3>
+<ul class="list"><li>広告で使った言葉を、メインのコピーにそのまま入れる</li><li>「誰向けのページか」を一言で明示する</li><li>商品の写真を、使っている場面の写真に変える</li><li>CTAボタンを<a href="/column/first-view-design/" class="in-link">ファーストビュー</a>の中に入れる</li></ul>
+<h3>中盤（解決策・根拠）</h3>
+<ul class="list"><li>特徴の説明を、読み手にとっての変化の説明に書き換える</li><li><a href="/column/social-proof/" class="in-link">お客様の声</a>を、利用前の状況と変化がわかる形にする</li><li>文章で説明している部分を、図や比較表にする</li><li>読まれていないブロックを削る、または後ろに移す</li></ul>
+<h3>終盤（料金・FAQ・CTA）</h3>
+<ul class="list"><li>料金を総額の目安がわかる形にする</li><li>申し込みから利用開始までの流れを追加する</li><li>よく聞かれる質問をFAQに足す</li><li>CTAボタンの文言を「押すと何が起きるか」がわかる形にする</li></ul>
+<h3>フォーム</h3>
+<ul class="list"><li>必須でない項目を削る、または任意にする</li><li>入力の例を項目の中に表示する</li><li>エラーの表示を、入力した直後にわかる形にする</li></ul>
+<p>アイデアは一度にすべて試すのではなく、優先順位表で点数の高いものから1つずつ試していきます。</p>
+<h2 id="s9"><span class="h2__no">09</span><span class="h2__t">よくある質問</span></h2>
+<h3>LPOとLPの作り直しは、どちらを選ぶべきですか？</h3>
+<p>まずはLPOで改善できないかを試すのがおすすめです。ただし、商品の訴求の方向そのものを変える場合や、ページの構造が古く部分的な変更が難しい場合は、作り直したほうが早いこともあります。LPOの記録が残っていれば、作り直すときにも何を残し、何を変えるべきかが判断しやすくなります。</p>
+<h3>LPOにツールは必須ですか？</h3>
+<p>必須ではありません。アクセス解析ツールでの到達率の確認や、期間を区切った前後比較でも、LPOは始められます。訪問者が増え、細かな検証をしたくなってから、専用のツールを検討すれば十分です。</p>
+<h3>LPOの効果が出るまで、どのくらいかかりますか？</h3>
+<p>訪問者の数や変更の内容によって大きく変わります。訪問者が多いLPほど早く判断でき、少ないLPほど時間がかかります。期間で区切るか、一定の件数がたまるまで待つかを、テストを始める前に決めておきましょう。</p>
+<h2 id="s10" class="is-sum"><span class="h2__no">10</span><span class="h2__t">まとめ</span></h2>
+<ul class="list"><li>LPOは、今あるLPを改善してCVRを高める取り組み。広告費を増やさずに成果を伸ばせる</li><li>始める前に、計測、訪問者の数、問題がLPにあるかを確認する</li><li>スクロール到達率、ヒートマップ、ボタンのクリック率、利用者の声で問題の場所を探す</li><li>1回に1か所、仮説を立てて変更し、結果を記録する</li><li>優先順位表で「影響・確からしさ・手軽さ」から取り組む順番を決める</li></ul>
+<p>LPOは、数字と仮説の記録を積み重ねてLPを少しずつ改善していく、地道な取り組みです。Lic.では、広告の配信データとLPの数字をあわせて見ることで、問題が広告側にあるのかLP側にあるのかを切り分け、改善の打ち手を決めることを大切にしています。</p>
+<p class="ref-head">参考</p>
+<ul class="ref"><li>Google オプティマイズ ヘルプ「Google オプティマイズのサービス終了について」 <a href="https://support.google.com/optimize/answer/12979939?hl=ja" target="_blank" rel="noopener">https://support.google.com/optimize/answer/12979939?hl=ja</a></li><li>Microsoft Learn「Clarity Frequently asked questions」 <a href="https://learn.microsoft.com/en-us/clarity/faq" target="_blank" rel="noopener">https://learn.microsoft.com/en-us/clarity/faq</a></li></ul>
+    <p class="art-tags"><span>#LPO</span><span>#LP改善</span><span>#CVR改善</span><span>#A/Bテスト</span><span>#ヒートマップ</span></p>
+    
+    <aside class="art-author">
+      <p class="art-author__label">この記事を書いた人</p>
+      <p class="art-author__name">株式会社Lic. 編集部</p>
+      <p class="art-author__d">SNS広告・採用広告の運用と、LP・映像などのクリエイティブ制作を手がける株式会社Lic.の編集部です。日々の運用で得た知見をもとに、媒体の公式情報を出典として確認しながら執筆しています。</p>
+      <p class="art-author__links"><a href="/about/">会社概要</a><a href="/column/policy/">編集方針</a></p>
+    </aside>
+    <aside class="art-cv">
+      <p class="art-cv__en">Contact</p>
+      <p class="art-cv__t">ホームページ・LP・映像のご相談はLic.へ</p>
+      <p class="art-cv__d">ホームページ・LPのデザインから映像制作まで。成果につながるクリエイティブを、企画から一緒につくります。</p>
+      <p class="art-cv__btns"><a href="/contact/" class="art-cv__btn">お問い合わせ<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a><a href="/business/#creative" class="art-cv__btn art-cv__btn--line">クリエイティブ事業を見る<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a></p>
+    </aside>
+    <nav class="art-pn" aria-label="前後の記事"><a href="/column/lp-design-tips/" class="art-pn__prev"><small>前の記事</small><span>LPデザインのコツ12選｜おしゃれより成果につながる見せ方</span></a><a href="/column/cta-button-design/" class="art-pn__next"><small>次の記事</small><span>CTAボタンのデザインと文言｜押される3つの要素と改善例</span></a></nav>
+  </article>
+</div>
+<section class="sec sec--white sec--tight">
+  <div class="wrap">
+    <div class="sec-title sec-title--row rv">
+      <div><span class="eyebrow">Related</span><h2 class="h-ja">あわせて読みたい</h2></div>
+      <a href="/column/category/design/" class="more"><span class="ja">デザインの記事をもっと見る</span><span class="more__arrow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span></a>
+    </div>
+    <div class="cards">
+    <a href="/column/lp-renewal-decision/" class="card card--j rv">
+      <div class="card__img"><img src="/images/column/lp-renewal-decision-s.webp" alt="LPリニューアルの判断基準｜改修か作り直しかを決める5項目" width="640" height="336" loading="lazy"></div>
+      <p class="card__meta"><span class="card__cat">デザイン</span><time datetime="2026-11-02">2026.11.02</time></p>
+      <h3 class="card__title">LPリニューアルの判断基準｜改修か作り直しかを決める5項目</h3>
+    </a>
+    <a href="/column/heatmap-analysis/" class="card card--j rv rv-d1">
+      <div class="card__img"><img src="/images/column/heatmap-analysis-s.webp" alt="ヒートマップ分析のやり方｜3種類の見方と進め方5ステップ" width="640" height="336" loading="lazy"></div>
+      <p class="card__meta"><span class="card__cat">デザイン</span><time datetime="2026-11-02">2026.11.02</time></p>
+      <h3 class="card__title">ヒートマップ分析のやり方｜3種類の見方と進め方5ステップ</h3>
+    </a>
+    <a href="/column/page-speed/" class="card card--j rv rv-d2">
+      <div class="card__img"><img src="/images/column/page-speed-s.webp" alt="LPの表示速度を改善する方法｜3つの指標と点検チェックリスト" width="640" height="336" loading="lazy"></div>
+      <p class="card__meta"><span class="card__cat">デザイン</span><time datetime="2026-11-02">2026.11.02</time></p>
+      <h3 class="card__title">LPの表示速度を改善する方法｜3つの指標と点検チェックリスト</h3>
+    </a></div>
+  </div>
+</section>
+
+<section class="cta on-dark">
+  <a href="/contact/" class="cta__link" aria-label="お問い合わせページへ">
+    <div class="cta__bg"><img src="/images/cinema.jpg" alt="" loading="lazy"></div>
+    <div class="wrap cta__in">
+      <div class="cta__head rv">
+        <p class="cta__en">Contact</p>
+        <span class="cta__arrow" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span>
+      </div>
+      <div class="cta__side rv rv-d1">
+        <p class="cta__ja">お問い合わせ</p>
+        <p class="txt">ご相談やお見積りのご依頼など<br>お気軽にお問い合わせください。</p>
+      </div>
+    </div>
+  </a>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <div class="footer__id">
+          <a href="/" class="footer__logo" aria-label="株式会社Lic."><span class="logo-mark"></span></a>
+          <ul class="sns"><li><a href="https://x.com/licinc_official" target="_blank" rel="noopener" aria-label="X"><span class="sns__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 4h4.2l10.8 16h-4.2zM19.2 4l-6.1 7M10.9 13l-6.1 7"/></svg></span></a></li><li><a href="https://www.youtube.com/@lic.inc-official" target="_blank" rel="noopener" aria-label="YouTube"><span class="sns__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5.5" width="19" height="13" rx="3.5"/><path d="M10 9.2v5.6l4.8-2.8z"/></svg></span></a></li></ul>
+        </div>
+        <p class="footer__addr"><strong>株式会社Lic.</strong>〒154-0004<br>東京都世田谷区太子堂4丁目18番15号<br>TASUKI PRIME SANGENJAYA 3F-3</p>
+      </div>
+      <nav class="footer__col footer__col--menu" aria-label="フッターメニュー">
+        <ul class="footer__nav"><li><a href="/about/"><span class="en">About us</span></a></li><li><a href="/business/"><span class="en">Business</span></a></li><li><a href="/sustainability/"><span class="en">Sustainability</span></a></li><li><a href="/news/"><span class="en">News</span></a></li><li><a href="/recruit/"><span class="en">Recruit</span></a></li><li><a href="/column/"><span class="en">Column</span></a></li></ul>
+      </nav>
+    </div>
+    <div class="footer__bottom">
+      <small>© 2026 Lic. All Rights Reserved.</small>
+      <span class="footer__links"><a href="/privacy-policy/">プライバシーポリシー</a>
+      <a href="#" class="totop" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">Back to top<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a></span>
+    </div>
+  </div>
+</footer>
+<script src="/assets/main.js?v=20261126a"></script>
+</body>
+</html>

@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LINEステップ配信のシナリオ設計｜6つの手順と通数の考え方｜株式会社Lic.</title>
+<link rel="canonical" href="https://lic-inc.co.jp/column/line-step-delivery/">
+<meta property="og:site_name" content="株式会社Lic.">
+<meta property="og:locale" content="ja_JP">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://lic-inc.co.jp/#org", "name": "株式会社Lic.", "alternateName": "Lic.", "url": "https://lic-inc.co.jp/", "logo": "https://lic-inc.co.jp/images/favicon.png", "address": {"@type": "PostalAddress", "postalCode": "154-0004", "addressRegion": "東京都", "addressLocality": "世田谷区", "streetAddress": "太子堂4丁目18番15号 TASUKI PRIME SANGENJAYA 3F-3", "addressCountry": "JP"}, "founder": {"@type": "Person", "name": "野田貫太"}, "sameAs": ["https://x.com/licinc_official", "https://www.youtube.com/@lic.inc-official"]}, {"@type": "WebSite", "@id": "https://lic-inc.co.jp/#website", "url": "https://lic-inc.co.jp/", "name": "株式会社Lic.", "inLanguage": "ja", "publisher": {"@id": "https://lic-inc.co.jp/#org"}}]}</script>
+<meta name="description" content="LINEステップ配信のシナリオ設計を6つの手順で解説。公式の仕様と設計上の意味、登録直後から14日間の流れの例、配信数と料金の試算方法、上限超過で止まる仕様、ブロックを増やさない注意点のチェックリストがわかります。">
+<meta property="og:title" content="LINEステップ配信のシナリオ設計｜6つの手順と通数の考え方｜株式会社Lic.">
+<meta property="og:description" content="LINEステップ配信のシナリオ設計を6つの手順で解説。公式の仕様と設計上の意味、登録直後から14日間の流れの例、配信数と料金の試算方法、上限超過で止まる仕様、ブロックを増やさない注意点のチェックリストがわかります。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://lic-inc.co.jp/column/line-step-delivery/">
+<meta property="og:image" content="https://lic-inc.co.jp/images/column/line-step-delivery.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="/images/favicon.png">
+<link rel="apple-touch-icon" href="/images/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css?v=20261126a">
+<link rel="alternate" type="application/rss+xml" title="株式会社Lic. コラム" href="https://lic-inc.co.jp/column/feed.xml"><meta property="article:published_time" content="2026-11-02T09:00:00+09:00"><meta property="article:modified_time" content="2026-11-02T09:00:00+09:00"><meta property="article:section" content="Web広告"><meta property="article:tag" content="LINE公式アカウント"><meta property="article:tag" content="ステップ配信"><meta property="article:tag" content="LINE構築"><link rel="preload" as="image" href="/images/column/line-step-delivery.webp" fetchpriority="high">
+</head>
+<body>
+
+<header class="header" id="header">
+  <a href="/" class="header__logo" aria-label="株式会社Lic. トップへ"><span class="logo-mark"></span></a>
+  <nav class="gnav" aria-label="メインメニュー"><ul><li><a href="/about/"><span class="flip"><span class="en">About us</span></span></a></li><li><a href="/business/"><span class="flip"><span class="en">Business</span></span></a></li><li><a href="/sustainability/"><span class="flip"><span class="en">Sustainability</span></span></a></li><li><a href="/news/"><span class="flip"><span class="en">News</span></span></a></li><li><a href="/recruit/"><span class="flip"><span class="en">Recruit</span></span></a></li><li><a href="/column/" aria-current="page"><span class="flip"><span class="en">Column</span></span></a></li></ul></nav>
+  <a href="/contact/" class="head-contact">Contact</a>
+  <button class="menu-btn" id="menuBtn" aria-label="メニュー" aria-expanded="false"><i></i><i></i></button>
+</header>
+<div class="drawer" aria-label="メニュー">
+  <ul><li><a href="/about/"><span class="en">About us</span><span class="ja">当社について</span></a></li><li><a href="/business/"><span class="en">Business</span><span class="ja">事業内容</span></a></li><li><a href="/sustainability/"><span class="en">Sustainability</span><span class="ja">サステナビリティ</span></a></li><li><a href="/news/"><span class="en">News</span><span class="ja">ニュース</span></a></li><li><a href="/recruit/"><span class="en">Recruit</span><span class="ja">リクルート</span></a></li><li><a href="/column/"><span class="en">Column</span><span class="ja">コラム</span></a></li></ul>
+  <a href="/contact/" class="btn btn--white">お問い合わせ<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
+</div>
+
+<main>
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "LINEステップ配信のシナリオ設計｜6つの手順と通数の考え方", "description": "LINEステップ配信のシナリオ設計を6つの手順で解説。公式の仕様と設計上の意味、登録直後から14日間の流れの例、配信数と料金の試算方法、上限超過で止まる仕様、ブロックを増やさない注意点のチェックリストがわかります。", "image": {"@type": "ImageObject", "url": "https://lic-inc.co.jp/images/column/line-step-delivery.jpg", "width": 1200, "height": 630}, "datePublished": "2026-11-02T09:00:00+09:00", "dateModified": "2026-11-02T09:00:00+09:00", "author": {"@type": "Organization", "name": "株式会社Lic. 編集部", "url": "https://lic-inc.co.jp/column/policy/"}, "publisher": {"@type": "Organization", "name": "株式会社Lic.", "url": "https://lic-inc.co.jp/", "logo": {"@type": "ImageObject", "url": "https://lic-inc.co.jp/images/favicon.png"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://lic-inc.co.jp/column/line-step-delivery/"}, "articleSection": "Web広告", "keywords": "LINE公式アカウント,ステップ配信,LINE構築", "wordCount": 6105, "inLanguage": "ja", "isPartOf": {"@id": "https://lic-inc.co.jp/#website"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "最適な通数と配信間隔はありますか？", "acceptedAnswer": {"@type": "Answer", "text": "公式に決まった正解はなく、検討の長さや商材によって変わります。LINEの仕様上、ステップ間は1〜30日の範囲です。解消すべき疑問の数から通数を決め、クリックやブロックを見て調整しましょう。"}}, {"@type": "Question", "name": "無料プランでも使えますか？", "acceptedAnswer": {"@type": "Answer", "text": "料金プランのページでは、ステップ配信も通数の対象として案内されています。無料プランは月200通までのため、登録が増えると上限に達しやすくなります。上限を超えるとステップ配信が停止するので、登録者数の見込みと合わせて確認します。"}}, {"@type": "Question", "name": "既存の友だちにも配信できますか？", "acceptedAnswer": {"@type": "Answer", "text": "開始条件に友だち追加を選ぶと、指定日以降に追加された友だちが対象です。すでにいる友だちにはオーディエンスを開始条件にする方法があります。過去の日付を指定しても、待ち時間は設定した時点から数えられるため、配信の時期に注意します。"}}, {"@type": "Question", "name": "途中で文面を変えると、配信中の人に影響しますか？", "acceptedAnswer": {"@type": "Answer", "text": "配信開始後の変更は、条件を満たす前の人には新しい内容が、すでに満たした人には古い内容が送られると案内されています。修正後の数字を比べるときは、変更日を記録しておきましょう。"}}]}</script>
+<section class="art-head art-head--c">
+  <div class="wrap">
+    <div class="art-head__meta"><a href="/column/category/ads/" class="card__cat">Web広告</a><time datetime="2026-11-02">公開 2026.11.02</time><span>約11分で読めます</span></div>
+    <h1 class="art-head__title">LINEステップ配信のシナリオ設計｜6つの手順と通数の考え方</h1>
+    <p class="art-head__by">株式会社Lic. 編集部</p>
+  </div>
+</section>
+<nav class="crumbs wrap" aria-label="パンくずリスト"><ol><li><a href="/">ホーム</a></li><li><a href="/column/">コラム</a></li><li><a href="/column/category/ads/">Web広告</a></li><li><span aria-current="page">LINEステップ配信のシナリオ設計｜6つの手順と通数の考え方</span></li></ol></nav><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://lic-inc.co.jp/"}, {"@type": "ListItem", "position": 2, "name": "コラム", "item": "https://lic-inc.co.jp/column/"}, {"@type": "ListItem", "position": 3, "name": "Web広告", "item": "https://lic-inc.co.jp/column/category/ads/"}, {"@type": "ListItem", "position": 4, "name": "LINEステップ配信のシナリオ設計｜6つの手順と通数の考え方"}]}</script>
+<div class="wrap"><figure class="art-hero art-hero--c"><img src="/images/column/line-step-delivery.webp" alt="LINEステップ配信のシナリオ設計｜6つの手順と通数の考え方" width="1200" height="630" fetchpriority="high"></figure></div>
+<div class="wrap art">
+  <nav class="art-toc" aria-label="目次">
+    <p class="art-toc__label">Contents ／ 目次</p>
+    <ol><li><a href="#s1">ステップ配信の仕様は、設計の制約として読む</a></li><li><a href="#s2">シナリオ設計の6つの手順</a></li><li><a href="#s3">登録直後から14日間の流れの例</a></li><li><a href="#s4">配信数と料金の考え方</a></li><li><a href="#s5">ブロックを増やさないシナリオの注意点</a></li><li><a href="#s6">よくある質問</a></li><li><a href="#s7">まとめ</a></li></ol>
+  </nav>
+  <article class="prose prose--c">
+<p>LINEのステップ配信のシナリオは、ゴールを1つに決め、登録した人の迷いが解ける順番にメッセージを並べ、止める条件まで決めて作ります。何通送るかを先に決めるのではなく、申し込みまでに答えるべき疑問の数から通数を決めるのが基本です。料金は送信回数に友だち数を掛けて試算し、上限を超えると配信が止まる仕様も踏まえます。設計手順、登録直後からの流れの例、通数の試算、ブロックを増やさない注意点を説明します。</p>
+<h2 id="s1"><span class="h2__no">01</span><span class="h2__t">ステップ配信の仕様は、設計の制約として読む</span></h2>
+<p>ステップ配信は、開始条件に当てはまった人へ、用意した順番と間隔でメッセージを自動配信する機能です。LINEヤフーのマニュアルにある主な仕様を、設計の視点で整理すると次のようになります。</p>
+<div class="tbl"><table><thead><tr><th>公式マニュアルの仕様</th><th>設計での意味</th></tr></thead><tbody><tr><td>開始条件は友だち追加またはオーディエンス</td><td>友だち追加の起点だけでなく、行動を起点にしたシナリオも作れる</td></tr><tr><td>友だち追加を条件にするとき、追加経路を選べる</td><td>広告ごとの入口に合わせて流れを分けられる</td></tr><tr><td>ステップ間の待ち時間は1〜30日</td><td>間隔は日単位で考える</td></tr><tr><td>分岐条件は性別、年齢、OS、エリアの属性またはオーディエンス</td><td>自己申告の回答で分けたいときは、別の仕組みが必要になることがある</td></tr><tr><td>1ルート10ステップ、1シナリオ100ステップまで</td><td>長く作りすぎない目安にもなる</td></tr><tr><td>ステップ配信の作成上限は50件</td><td>入口ごとに無計画に増やさない</td></tr><tr><td>指定時間内に配信できなければ翌日の同じ時間に配信</td><td>3時間以上の幅をとることが推奨されている</td></tr></tbody></table></div>
+<p>実際の友だち追加日とシステムの判定日がずれ、配信の進行が1日前後することもあるとされています。「ちょうど3日後の19時に必ず届く」前提で文面を書かないほうが安全です。「明日の夜に」のような時間を断定する書き方は避けます。</p>
+<p>なお、2022年の機能追加で開始条件と分岐条件にオーディエンスを使えるようになり、クリックリターゲティングや追加経路オーディエンスなどを指定できます。過去のメッセージのクリック状況に応じて案内を変える設計も可能です。</p>
+<h2 id="s2"><span class="h2__no">02</span><span class="h2__t">シナリオ設計の6つの手順</span></h2>
+<p>いきなり文面を書くと、伝えたいことを並べた宣伝の連続になりがちです。次の6つの順で進めると、後の修正が少なくなります。</p>
+<h3>手順1. ゴールを1つに決める</h3>
+<p>「資料請求」「来店予約」「個別面談の申し込み」など、シナリオの最後に取ってほしい行動を1つに決めます。ゴールが複数あると、各メッセージの役割がぼやけて、読者も迷います。</p>
+<h3>手順2. 入口ごとに読者の前提を書き出す</h3>
+<p>SNS広告から来た人と、店頭のQRコードから来た人では、知っていることが違います。入口ごとに、登録時点で読者が何を知っていて、何を期待しているかを書き出します。広告が複数ある場合は、広告の文面と特典もこの段階で確認します。広告だけ変えてシナリオが古いままだと、登録直後の数通が広告と話がかみ合わなくなります。</p>
+<h3>手順3. 申し込みまでに解消する疑問を並べる</h3>
+<p>営業担当者やチャットで実際に聞かれる質問を集め、検討の順に並べます。多くの場合、次の順序が自然です。</p>
+<p>1. 自分に関係がある話か</p>
+<p>2. どんな解決方法があるのか</p>
+<p>3. なぜこの会社の商品なのか</p>
+<p>4. 費用はいくらか、どこまで含まれるのか</p>
+<p>5. 申し込むと何が起きるのか</p>
+<p>この疑問の数が、そのまま通数の目安になります。疑問が3つなら3通で足りるかもしれません。</p>
+<h3>手順4. 1通に1つの役割を割り当てる</h3>
+<p>各メッセージに「読み終えた人にしてほしい行動」を1つだけ決めます。1通の配信は最大3吹き出しで、通数は吹き出しの数ではなく送信回数で数えるとLINEヤフーの料金プランのページで案内されています。話題が多い場合は1回に詰め込まず、役割で分けます。</p>
+<h3>手順5. 分岐と停止の条件を決める</h3>
+<p>ここは設計で漏れやすい部分です。次の3つを文面より先に決めます。</p>
+<ul class="list"><li><strong>進む条件</strong>：リンクをクリックした人に、次の詳しい案内を送るか</li><li><strong>分ける条件</strong>：検討段階や商品の種類で、どの時点から内容を変えるか</li><li><strong>止める条件</strong>：申し込み済みの人、担当者が対応中の人をどう外すか</li></ul>
+<p>公式機能だけで足りない場合は、拡張ツールを検討します。ただし、ツールの導入は設計が固まってからで十分です。</p>
+<h3>手順6. 見る数字と見直しの日を決める</h3>
+<p>シナリオを公開すると、見直されないまま残りやすいものです。公開前に、見る数字と、見直す日をカレンダーに入れておきます。</p>
+<div class="tbl"><table><thead><tr><th>確認する数字</th><th>下がったときに疑うこと</th></tr></thead><tbody><tr><td>各通の開封</td><td>配信の時間帯、1通前までの内容</td></tr><tr><td>各通のクリック</td><td>案内の順番、リンク先との内容の一致</td></tr><tr><td>ゴールの達成数</td><td>最後の案内、リンク先のページやフォーム</td></tr><tr><td>経路別のブロック数</td><td>広告の約束とシナリオのずれ</td></tr></tbody></table></div>
+<p>配信中にメッセージや分岐を変更すると、まだ条件を満たしていない人には新しい内容、条件を満たした人には古い内容が送られます。分岐の変更はバージョンとして記録されるため、いつ何を変えたかを記録しておくと、比較が楽になります。</p>
+<h2 id="s3"><span class="h2__no">03</span><span class="h2__t">登録直後から14日間の流れの例</span></h2>
+<p>次の表は、例として、予約制の個人向けオンライン講座の無料体験をゴールにした場合の流れです。商材と日数は説明用の仮のものです。</p>
+<div class="tbl"><table><thead><tr><th>タイミング</th><th>配信の役割</th><th>内容の例</th><th>読者にしてほしい行動</th></tr></thead><tbody><tr><td>登録直後（あいさつ）</td><td>広告の約束を果たす</td><td>特典、これから届く内容と頻度</td><td>特典を受け取る</td></tr><tr><td>1日後</td><td>自分ごとにする</td><td>よくあるつまずきを3つ紹介</td><td>当てはまるものをタップ</td></tr><tr><td>3日後</td><td>解決方法を伝える</td><td>独学と講座、それぞれ合う人</td><td>選び方のページを見る</td></tr><tr><td>5日後</td><td>講座の違いを伝える</td><td>カリキュラムと進め方</td><td>詳細を見る</td></tr><tr><td>7日後</td><td>不安を減らす</td><td>費用の内訳、よくある質問</td><td>質問をチャットで送る</td></tr><tr><td>9日後</td><td>行動を案内する</td><td>無料体験の内容と申し込み手順</td><td>体験を予約する</td></tr><tr><td>14日後</td><td>区切りをつける</td><td>今後は月に数回の情報に変わることの案内</td><td>配信頻度の変更を知る</td></tr></tbody></table></div>
+<h3>分岐を足すなら1か所から</h3>
+<p>はじめから複雑な分岐を作ると、確認すべきルートが一気に増え、文面の修正も大変になります。最初は「9日後の案内をクリックした人」と「していない人」の1か所だけで分けるくらいが無理のない範囲です。</p>
+<h3>文面の例</h3>
+<p>```</p>
+<p>【5日後の配信例】</p>
+<p>ご登録ありがとうございます、{アカウント名}です。</p>
+<p>前回は、独学と講座の違いをお送りしました。</p>
+<p>今回は、講座の4週間でどこまで進むのかを1枚にまとめました。</p>
+<p>▼週ごとの内容を見る</p>
+<p>{リンク}</p>
+<p>次回は、費用の内訳とよくある質問をお送りします。</p>
+<p>```</p>
+<p>次回の予告を入れると、読み続ける理由になり、シナリオ全体の見通しも示せます。ただし、配信が前後することがあるので、日時は書きません。</p>
+<h2 id="s4"><span class="h2__no">04</span><span class="h2__t">配信数と料金の考え方</span></h2>
+<p>ステップ配信の費用は、機能の利用料ではなく、送った通数で考えます。</p>
+<h3>公式の料金プランと通数の数え方</h3>
+<div class="tbl"><table><thead><tr><th>プラン</th><th>月額固定費（税別）</th><th>無料メッセージ</th><th>追加メッセージ</th></tr></thead><tbody><tr><td>コミュニケーションプラン</td><td>0円</td><td>月200通</td><td>不可</td></tr><tr><td>ライトプラン</td><td>5,000円</td><td>月5,000通</td><td>不可</td></tr><tr><td>スタンダードプラン</td><td>15,000円</td><td>月30,000通</td><td>可</td></tr></tbody></table></div>
+<p>（LINEヤフー for Businessの料金プラン、2026年11月時点）</p>
+<p>追加メッセージの単価は2026年10月1日に改定され、LINEヤフーの案内では月20万通までが1通3円、月20万通を超えた分が1通2.5円（いずれも税別）です。</p>
+<p>料金プランのページでは、ステップ配信は通数の対象で、あいさつメッセージ、応答メッセージ、LINEチャットの送受信は対象外と案内されています。Messaging APIの料金のドキュメントでは、ブロック中のユーザーへの送信は通数に含まれないとされています。</p>
+<h3>通数の試算方法</h3>
+<p>ステップ配信の通数は、次の式でざっくり見積もれます。</p>
+<p><strong>月の新規友だち数 × シナリオの通数（あいさつを除く）＋ 一斉配信の回数 × 配信対象の友だち数</strong></p>
+<p>例：数字は計算用の仮のものです。</p>
+<div class="tbl"><table><thead><tr><th>項目</th><th>数字</th><th>通数</th></tr></thead><tbody><tr><td>月の新規友だち300人 × ステップ5通</td><td>300 × 5</td><td>1,500通</td></tr><tr><td>一斉配信 月2回 × 友だち2,000人</td><td>2 × 2,000</td><td>4,000通</td></tr><tr><td>合計</td><td></td><td>5,500通</td></tr></tbody></table></div>
+<p>この例はライトプランの5,000通を超えます。実際はブロックや月をまたぐ配信で数字は動きますが、新規友だちの増加が広告で急に増えると、通数も同時に増える点が大事です。広告予算を増やす計画と、通数の見積もりは一緒に確認します。</p>
+<h3>上限を超えると、すべてのステップ配信が止まる</h3>
+<p>LINEヤフーのマニュアルでは、当月の通数上限を超えると、利用中のすべてのステップ配信が停止するとされています。再開にはプランや上限の変更が必要で、再開を押すと利用中のすべてのステップ配信が再開するため、再開したくないものは先に止めておく必要があります。</p>
+<p>無料のコミュニケーションプランやライトプランには追加メッセージがありません。「月の途中で気づいたらシナリオが止まっていた」を避けるには、月の前半に通数の消化を確認する習慣をつけます。</p>
+<h3>拡張ツールの料金は別にかかる</h3>
+<p>Lステップなどの拡張ツールを使う場合は、ツールの料金に加えて<a href="/column/line-oa-setup/" class="in-link">LINE公式アカウント</a>の料金も別にかかります。Lステップの料金ページでは、公式アカウントの料金は別途で、LINEヤフーから請求されると案内されています。回答に応じて流れを変えるなど、公式の分岐で足りないときに、費用と運用の手間を比べて決めます。</p>
+<h2 id="s5"><span class="h2__no">05</span><span class="h2__t">ブロックを増やさないシナリオの注意点</span></h2>
+<p>ブロックは、通数よりも「期待と違う」ことで起きやすいものです。シナリオの作り方で防げる点を挙げます。</p>
+<h3>シナリオで起きやすい4つのずれ</h3>
+<ul class="list"><li><strong>広告の約束とのずれ</strong>：特典を約束したのに、1通目が会社紹介になっている</li><li><strong>検討段階とのずれ</strong>：情報収集中の人に、2通目から申し込みを急かしている</li><li><strong>状況とのずれ</strong>：申し込み済みの人に、申し込みの案内を送っている</li><li><strong>頻度のずれ</strong>：シナリオの配信日に一斉配信が重なり、同じ日に複数の案内が届く</li></ul>
+<p>とくに最後の点は、シナリオと一斉配信の担当者が別々のときに起きがちです。キャンペーンを送る前に、シナリオの配信予定と重ならないかを確認します。</p>
+<h3>仕様から考える注意点</h3>
+<p>LINEヤフーのマニュアルでは、配信中にブロックされると配信は止まり、ブロック解除後は新規追加として扱われるとされています。解除した人にシナリオの1通目から改めて届く可能性があるため、古い案内が残っていないか定期的に見直しましょう。</p>
+<p>ブロックの計測にも注意が必要です。分析マニュアルによると、経路別のブロック数は選択期間中に発生した数で、その期間に登録した人だけのブロック数ではありません。友だち期間が90日以上の人のブロックは「その他」に計上されます。経路の良し悪しを比べるときは、この仕様を踏まえて読みます。</p>
+<h3>公開前のチェックリスト</h3>
+<ul class="list"><li>[ ] 1通目で、広告やQRコードで約束した内容を渡している</li><li>[ ] あいさつで、届く内容と頻度の目安を伝えている</li><li>[ ] 全部の通に、読者が得られる情報がある</li><li>[ ] 申し込み済みの人を外す方法がある</li><li>[ ] 一斉配信と重なる日の扱いを決めている</li><li>[ ] 日時を断定する文面がない</li><li>[ ] リンク先がスマートフォンで動き、内容が案内と一致している</li><li>[ ] 月の通数の見積もりと、上限を超えたときの対応を決めている</li></ul>
+<h3>シナリオは公開してからが本番</h3>
+<p>シナリオは一度作れば自動で動きますが、内容は自動で新しくなりません。広告の訴求、LPの内容、料金、キャンペーンが変わるたびに文面の修正が発生します。他の業務と兼務する担当者の場合、配信は動いているのに、中身だけが古くなるという形で放置されやすいです。見直しの担当者と周期を、最初に決めておくと安心です。</p>
+<h2 id="s6"><span class="h2__no">06</span><span class="h2__t">よくある質問</span></h2>
+<h3>最適な通数と配信間隔はありますか？</h3>
+<p>公式に決まった正解はなく、検討の長さや商材によって変わります。LINEの仕様上、ステップ間は1〜30日の範囲です。解消すべき疑問の数から通数を決め、クリックやブロックを見て調整しましょう。</p>
+<h3>無料プランでも使えますか？</h3>
+<p>料金プランのページでは、ステップ配信も通数の対象として案内されています。無料プランは月200通までのため、登録が増えると上限に達しやすくなります。上限を超えるとステップ配信が停止するので、登録者数の見込みと合わせて確認します。</p>
+<h3>既存の友だちにも配信できますか？</h3>
+<p>開始条件に友だち追加を選ぶと、指定日以降に追加された友だちが対象です。すでにいる友だちにはオーディエンスを開始条件にする方法があります。過去の日付を指定しても、待ち時間は設定した時点から数えられるため、配信の時期に注意します。</p>
+<h3>途中で文面を変えると、配信中の人に影響しますか？</h3>
+<p>配信開始後の変更は、条件を満たす前の人には新しい内容が、すでに満たした人には古い内容が送られると案内されています。修正後の数字を比べるときは、変更日を記録しておきましょう。</p>
+<h2 id="s7" class="is-sum"><span class="h2__no">07</span><span class="h2__t">まとめ</span></h2>
+<ul class="list"><li>シナリオはゴールを1つに決め、解消する疑問の順番から通数を決める</li><li>分岐と停止の条件は、文面より先に決める</li><li>費用は「新規友だち数 × シナリオ通数 ＋ 一斉配信分」で試算し、広告の増額と一緒に見直す</li><li>通数上限を超えると、利用中のすべてのステップ配信が止まる</li><li>ブロックを増やさないために、広告の約束、検討段階、申し込み状況、頻度のずれを防ぐ</li></ul>
+<p>Lic.では、LINEのシナリオを広告の訴求やLPの内容と切り離さず、登録の前後を一続きで設計しています。</p>
+<p class="ref-head">参考</p>
+<ul class="ref"><li>LINEヤフー for Business「ステップ配信マニュアル」 <a href="https://www.lycbiz.com/jp/manual/OfficialAccountManager/step-message/" target="_blank" rel="noopener">https://www.lycbiz.com/jp/manual/OfficialAccountManager/step-message/</a></li><li>LINEヤフー for Business「LINE公式アカウントの「ステップ配信」機能において、新たに「オーディエンス」を開始条件・条件分岐として設定可能に」 <a href="https://www.lycbiz.com/jp/news/line-official-account/20220214" target="_blank" rel="noopener">https://www.lycbiz.com/jp/news/line-official-account/20220214</a></li><li>LINEヤフー for Business「LINE公式アカウントの料金プラン」 <a href="https://www.lycbiz.com/jp/service/line-official-account/plan/" target="_blank" rel="noopener">https://www.lycbiz.com/jp/service/line-official-account/plan/</a></li><li>LINEヤフー for Business「【重要】LINE公式アカウント 追加メッセージ料金改定のお知らせ」 <a href="https://www.lycbiz.com/jp/news/line-official-account/20261001/" target="_blank" rel="noopener">https://www.lycbiz.com/jp/news/line-official-account/20261001/</a></li><li>LINE Developers「Messaging APIの料金」 <a href="https://developers.line.biz/ja/docs/messaging-api/pricing/" target="_blank" rel="noopener">https://developers.line.biz/ja/docs/messaging-api/pricing/</a></li><li>LINEヤフー for Business「分析 - 友だちマニュアル」 <a href="https://www.lycbiz.com/jp/manual/OfficialAccountManager/insight_friends/" target="_blank" rel="noopener">https://www.lycbiz.com/jp/manual/OfficialAccountManager/insight_friends/</a></li><li>Lステップ「料金プラン」 <a href="https://linestep.jp/lp/01/plan.html" target="_blank" rel="noopener">https://linestep.jp/lp/01/plan.html</a></li></ul>
+    <p class="art-tags"><span>#LINE公式アカウント</span><span>#ステップ配信</span><span>#LINE構築</span></p>
+    
+    <aside class="art-author">
+      <p class="art-author__label">この記事を書いた人</p>
+      <p class="art-author__name">株式会社Lic. 編集部</p>
+      <p class="art-author__d">SNS広告・採用広告の運用と、LP・映像などのクリエイティブ制作を手がける株式会社Lic.の編集部です。日々の運用で得た知見をもとに、媒体の公式情報を出典として確認しながら執筆しています。</p>
+      <p class="art-author__links"><a href="/about/">会社概要</a><a href="/column/policy/">編集方針</a></p>
+    </aside>
+    <aside class="art-cv">
+      <p class="art-cv__en">Contact</p>
+      <p class="art-cv__t">広告運用・採用広告のご相談はLic.へ</p>
+      <p class="art-cv__d">採用SNS広告・リードSNS広告の運用から、インハウス化の支援まで。記事の内容を自社に当てはめるとどうなるか、一緒に考えます。</p>
+      <p class="art-cv__btns"><a href="/contact/" class="art-cv__btn">お問い合わせ<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a><a href="/business/#marketing" class="art-cv__btn art-cv__btn--line">マーケティング事業を見る<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a></p>
+    </aside>
+    <nav class="art-pn" aria-label="前後の記事"><a href="/column/instagram-job-ads/" class="art-pn__prev"><small>前の記事</small><span>Instagram求人広告の出し方｜必須の6情報と広告文テンプレ</span></a><a href="/column/sns-ad-to-line/" class="art-pn__next"><small>次の記事</small><span>SNS広告からLINEへの導線｜LP直送との違いと向く商材</span></a></nav>
+  </article>
+</div>
+<section class="sec sec--white sec--tight">
+  <div class="wrap">
+    <div class="sec-title sec-title--row rv">
+      <div><span class="eyebrow">Related</span><h2 class="h-ja">あわせて読みたい</h2></div>
+      <a href="/column/category/ads/" class="more"><span class="ja">Web広告の記事をもっと見る</span><span class="more__arrow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span></a>
+    </div>
+    <div class="cards">
+    <a href="/column/line-oa-build-cost/" class="card card--j rv">
+      <div class="card__img"><img src="/images/column/line-oa-build-cost-s.webp" alt="LINE公式アカウント構築の費用｜作業範囲と公式料金との違い" width="640" height="336" loading="lazy"></div>
+      <p class="card__meta"><span class="card__cat">Web広告</span><time datetime="2026-11-02">2026.11.02</time></p>
+      <h3 class="card__title">LINE公式アカウント構築の費用｜作業範囲と公式料金との違い</h3>
+    </a>
+    <a href="/column/line-oa-setup/" class="card card--j rv rv-d1">
+      <div class="card__img"><img src="/images/column/line-oa-setup-s.webp" alt="LINE公式アカウントの作り方｜開設手順と初期設定7項目" width="640" height="336" loading="lazy"></div>
+      <p class="card__meta"><span class="card__cat">Web広告</span><time datetime="2026-11-02">2026.11.02</time></p>
+      <h3 class="card__title">LINE公式アカウントの作り方｜開設手順と初期設定7項目</h3>
+    </a>
+    <a href="/column/sns-ad-to-line/" class="card card--j rv rv-d2">
+      <div class="card__img"><img src="/images/column/sns-ad-to-line-s.webp" alt="SNS広告からLINEへの導線｜LP直送との違いと向く商材" width="640" height="336" loading="lazy"></div>
+      <p class="card__meta"><span class="card__cat">Web広告</span><time datetime="2026-11-02">2026.11.02</time></p>
+      <h3 class="card__title">SNS広告からLINEへの導線｜LP直送との違いと向く商材</h3>
+    </a></div>
+  </div>
+</section>
+
+<section class="cta on-dark">
+  <a href="/contact/" class="cta__link" aria-label="お問い合わせページへ">
+    <div class="cta__bg"><img src="/images/cinema.jpg" alt="" loading="lazy"></div>
+    <div class="wrap cta__in">
+      <div class="cta__head rv">
+        <p class="cta__en">Contact</p>
+        <span class="cta__arrow" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span>
+      </div>
+      <div class="cta__side rv rv-d1">
+        <p class="cta__ja">お問い合わせ</p>
+        <p class="txt">ご相談やお見積りのご依頼など<br>お気軽にお問い合わせください。</p>
+      </div>
+    </div>
+  </a>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <div class="footer__id">
+          <a href="/" class="footer__logo" aria-label="株式会社Lic."><span class="logo-mark"></span></a>
+          <ul class="sns"><li><a href="https://x.com/licinc_official" target="_blank" rel="noopener" aria-label="X"><span class="sns__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 4h4.2l10.8 16h-4.2zM19.2 4l-6.1 7M10.9 13l-6.1 7"/></svg></span></a></li><li><a href="https://www.youtube.com/@lic.inc-official" target="_blank" rel="noopener" aria-label="YouTube"><span class="sns__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5.5" width="19" height="13" rx="3.5"/><path d="M10 9.2v5.6l4.8-2.8z"/></svg></span></a></li></ul>
+        </div>
+        <p class="footer__addr"><strong>株式会社Lic.</strong>〒154-0004<br>東京都世田谷区太子堂4丁目18番15号<br>TASUKI PRIME SANGENJAYA 3F-3</p>
+      </div>
+      <nav class="footer__col footer__col--menu" aria-label="フッターメニュー">
+        <ul class="footer__nav"><li><a href="/about/"><span class="en">About us</span></a></li><li><a href="/business/"><span class="en">Business</span></a></li><li><a href="/sustainability/"><span class="en">Sustainability</span></a></li><li><a href="/news/"><span class="en">News</span></a></li><li><a href="/recruit/"><span class="en">Recruit</span></a></li><li><a href="/column/"><span class="en">Column</span></a></li></ul>
+      </nav>
+    </div>
+    <div class="footer__bottom">
+      <small>© 2026 Lic. All Rights Reserved.</small>
+      <span class="footer__links"><a href="/privacy-policy/">プライバシーポリシー</a>
+      <a href="#" class="totop" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">Back to top<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a></span>
+    </div>
+  </div>
+</footer>
+<script src="/assets/main.js?v=20261126a"></script>
+</body>
+</html>

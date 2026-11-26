@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CPA・CPC・CTRとは？意味と計算式、数字が悪いときの診断表｜株式会社Lic.</title>
+<link rel="canonical" href="https://lic-inc.co.jp/column/ad-metrics-guide/">
+<meta property="og:site_name" content="株式会社Lic.">
+<meta property="og:locale" content="ja_JP">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://lic-inc.co.jp/#org", "name": "株式会社Lic.", "alternateName": "Lic.", "url": "https://lic-inc.co.jp/", "logo": "https://lic-inc.co.jp/images/favicon.png", "address": {"@type": "PostalAddress", "postalCode": "154-0004", "addressRegion": "東京都", "addressLocality": "世田谷区", "streetAddress": "太子堂4丁目18番15号 TASUKI PRIME SANGENJAYA 3F-3", "addressCountry": "JP"}, "founder": {"@type": "Person", "name": "野田貫太"}, "sameAs": ["https://x.com/licinc_official", "https://www.youtube.com/@lic.inc-official"]}, {"@type": "WebSite", "@id": "https://lic-inc.co.jp/#website", "url": "https://lic-inc.co.jp/", "name": "株式会社Lic.", "inLanguage": "ja", "publisher": {"@id": "https://lic-inc.co.jp/#org"}}]}</script>
+<meta name="description" content="CPA・CPC・CTRの意味と違い、計算式を早見表で整理。レポートの数字が悪いときにCPAをCPM・CTR・CVRに分解して直す場所を探す診断表と、利益から目標CPAを逆算する計算テンプレも紹介します。">
+<meta property="og:title" content="CPA・CPC・CTRとは？意味と計算式、数字が悪いときの診断表｜株式会社Lic.">
+<meta property="og:description" content="CPA・CPC・CTRの意味と違い、計算式を早見表で整理。レポートの数字が悪いときにCPAをCPM・CTR・CVRに分解して直す場所を探す診断表と、利益から目標CPAを逆算する計算テンプレも紹介します。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://lic-inc.co.jp/column/ad-metrics-guide/">
+<meta property="og:image" content="https://lic-inc.co.jp/images/column/ad-metrics-guide.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="/images/favicon.png">
+<link rel="apple-touch-icon" href="/images/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css?v=20261126a">
+<link rel="alternate" type="application/rss+xml" title="株式会社Lic. コラム" href="https://lic-inc.co.jp/column/feed.xml"><meta property="article:published_time" content="2026-11-02T09:00:00+09:00"><meta property="article:modified_time" content="2026-11-02T09:00:00+09:00"><meta property="article:section" content="Web広告"><meta property="article:tag" content="CPA"><meta property="article:tag" content="CPC"><meta property="article:tag" content="CTR"><meta property="article:tag" content="CVR"><meta property="article:tag" content="広告指標"><meta property="article:tag" content="広告運用"><link rel="preload" as="image" href="/images/column/ad-metrics-guide.webp" fetchpriority="high">
+</head>
+<body>
+
+<header class="header" id="header">
+  <a href="/" class="header__logo" aria-label="株式会社Lic. トップへ"><span class="logo-mark"></span></a>
+  <nav class="gnav" aria-label="メインメニュー"><ul><li><a href="/about/"><span class="flip"><span class="en">About us</span></span></a></li><li><a href="/business/"><span class="flip"><span class="en">Business</span></span></a></li><li><a href="/sustainability/"><span class="flip"><span class="en">Sustainability</span></span></a></li><li><a href="/news/"><span class="flip"><span class="en">News</span></span></a></li><li><a href="/recruit/"><span class="flip"><span class="en">Recruit</span></span></a></li><li><a href="/column/" aria-current="page"><span class="flip"><span class="en">Column</span></span></a></li></ul></nav>
+  <a href="/contact/" class="head-contact">Contact</a>
+  <button class="menu-btn" id="menuBtn" aria-label="メニュー" aria-expanded="false"><i></i><i></i></button>
+</header>
+<div class="drawer" aria-label="メニュー">
+  <ul><li><a href="/about/"><span class="en">About us</span><span class="ja">当社について</span></a></li><li><a href="/business/"><span class="en">Business</span><span class="ja">事業内容</span></a></li><li><a href="/sustainability/"><span class="en">Sustainability</span><span class="ja">サステナビリティ</span></a></li><li><a href="/news/"><span class="en">News</span><span class="ja">ニュース</span></a></li><li><a href="/recruit/"><span class="en">Recruit</span><span class="ja">リクルート</span></a></li><li><a href="/column/"><span class="en">Column</span><span class="ja">コラム</span></a></li></ul>
+  <a href="/contact/" class="btn btn--white">お問い合わせ<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
+</div>
+
+<main>
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "CPA・CPC・CTRとは？意味と計算式、数字が悪いときの診断表", "description": "CPA・CPC・CTRの意味と違い、計算式を早見表で整理。レポートの数字が悪いときにCPAをCPM・CTR・CVRに分解して直す場所を探す診断表と、利益から目標CPAを逆算する計算テンプレも紹介します。", "image": {"@type": "ImageObject", "url": "https://lic-inc.co.jp/images/column/ad-metrics-guide.jpg", "width": 1200, "height": 630}, "datePublished": "2026-11-02T09:00:00+09:00", "dateModified": "2026-11-02T09:00:00+09:00", "author": {"@type": "Organization", "name": "株式会社Lic. 編集部", "url": "https://lic-inc.co.jp/column/policy/"}, "publisher": {"@type": "Organization", "name": "株式会社Lic.", "url": "https://lic-inc.co.jp/", "logo": {"@type": "ImageObject", "url": "https://lic-inc.co.jp/images/favicon.png"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://lic-inc.co.jp/column/ad-metrics-guide/"}, "articleSection": "Web広告", "keywords": "CPA,CPC,CTR,CVR,広告指標,広告運用", "wordCount": 6200, "inLanguage": "ja", "isPartOf": {"@id": "https://lic-inc.co.jp/#website"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "CTRやCVRの「平均」はどれくらいですか？", "acceptedAnswer": {"@type": "Answer", "text": "媒体、業種、配信面、目的によって大きく違うため、ひとつの平均値はあまり参考になりません。他社の平均と比べるより、自社の過去の数字や、同じ条件で配信した別のクリエイティブと比べるほうが、判断に使える情報が得られます。"}}, {"@type": "Question", "name": "CPCとCPA、どちらを重視すべきですか？", "acceptedAnswer": {"@type": "Answer", "text": "成果を目的にした広告なら、最終的にはCPA（または成約単価）で判断します。CPCが安くても成果につながらないクリックばかりなら意味がありません。CPCは、CPAが悪いときに原因を探すための途中の指標として使うと便利です。"}}, {"@type": "Question", "name": "配信してすぐの数字で判断してもいいですか？", "acceptedAnswer": {"@type": "Answer", "text": "表示やクリックが少ない段階の数字は、偶然に大きく左右されます。配信前に「何件・何日たまったら判断する」と決めておき、それまでは大きな変更を控えるのが安全です。"}}, {"@type": "Question", "name": "レポートで最低限見るべき指標は？", "acceptedAnswer": {"@type": "Answer", "text": "まずはCPA（または成約単価）と成果の件数です。そのうえで、悪化したときに備えてCPM・CTR・CVRの3つを並べておけば、原因の当たりをすぐにつけられます。"}}]}</script>
+<section class="art-head art-head--c">
+  <div class="wrap">
+    <div class="art-head__meta"><a href="/column/category/ads/" class="card__cat">Web広告</a><time datetime="2026-11-02">公開 2026.11.02</time><span>約11分で読めます</span></div>
+    <h1 class="art-head__title">CPA・CPC・CTRとは？意味と計算式、数字が悪いときの診断表</h1>
+    <p class="art-head__by">株式会社Lic. 編集部</p>
+  </div>
+</section>
+<nav class="crumbs wrap" aria-label="パンくずリスト"><ol><li><a href="/">ホーム</a></li><li><a href="/column/">コラム</a></li><li><a href="/column/category/ads/">Web広告</a></li><li><span aria-current="page">CPA・CPC・CTRとは？意味と計算式、数字が悪いときの診断表</span></li></ol></nav><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://lic-inc.co.jp/"}, {"@type": "ListItem", "position": 2, "name": "コラム", "item": "https://lic-inc.co.jp/column/"}, {"@type": "ListItem", "position": 3, "name": "Web広告", "item": "https://lic-inc.co.jp/column/category/ads/"}, {"@type": "ListItem", "position": 4, "name": "CPA・CPC・CTRとは？意味と計算式、数字が悪いときの診断表"}]}</script>
+<div class="wrap"><figure class="art-hero art-hero--c"><img src="/images/column/ad-metrics-guide.webp" alt="CPA・CPC・CTRとは？意味と計算式、数字が悪いときの診断表" width="1200" height="630" fetchpriority="high"></figure></div>
+<div class="wrap art">
+  <nav class="art-toc" aria-label="目次">
+    <p class="art-toc__label">Contents ／ 目次</p>
+    <ol><li><a href="#s1">広告指標は「表示→クリック→成果」の3段で読む</a></li><li><a href="#s2">主要指標の意味と計算式【早見表】</a></li><li><a href="#s3">CPAはCPM・CTR・CVRの3つに分解できる</a></li><li><a href="#s4">CPAやCTRなどの数字が悪いときの診断表</a></li><li><a href="#s5">管理画面で起きやすい読み違い：同じCTRでも数え方が違う</a></li><li><a href="#s6">目標CPAの決め方：利益から逆算するテンプレ</a></li><li><a href="#s7">広告の週次レポートのテンプレ：指標を並べる順番</a></li><li><a href="#s8">よくある質問</a></li><li><a href="#s9">まとめ</a></li></ol>
+  </nav>
+  <article class="prose prose--c">
+<p>CPA・CPC・<a href="/column/ctr-improvement/" class="in-link">CTR</a>のうち、CTRは「表示のうちクリックされた割合」、CPCは「1クリックあたりの費用」、CPAは「成果1件あたりの費用」です。定義を覚えたら、次はどの指標が「表示→クリック→成果」のどこを測っているかを押さえると、悪い数字が見つかったときに直す場所を特定できます。</p>
+<p>主要指標の意味と計算式の早見表、CPAを分解して原因を探す方法、数字が悪いときの診断表、管理画面で起きやすい読み違い、<a href="/column/target-cpa/" class="in-link">目標CPA</a>の決め方をまとめました。CPAは「<a href="/column/cpm-basics/" class="in-link">CPM</a>・CTR・<a href="/column/cvr-improvement/" class="in-link">CVR</a>」の3つに分けて見れば、直すべき場所がほぼ1つに絞れます。</p>
+<h2 id="s1"><span class="h2__no">01</span><span class="h2__t">広告指標は「表示→クリック→成果」の3段で読む</span></h2>
+<p>広告を見た人が購入や問い合わせに至るまでには、大きく3つの段階があります。</p>
+<ul class="list"><li><strong>表示</strong>：広告がユーザーの画面に出る</li><li><strong>クリック</strong>：興味を持った人がリンク先へ移動する</li><li><strong>成果（コンバージョン）</strong>：リンク先で購入・問い合わせ・予約などをする</li></ul>
+<p>広告の指標は、ほぼすべてがこの3段のどこかの「量」「割合」「単価」を表しています。たとえばCTRは「表示→クリック」の割合、CVRは「クリック→成果」の割合、CPAは「成果」1件あたりの単価です。</p>
+<p>初めて見る指標に出会ったら、「これは何を何で割った数字か」「3段のどこを測っているか」を確認する。それだけで、ほとんどの指標の位置づけがわかります。</p>
+<h2 id="s2"><span class="h2__no">02</span><span class="h2__t">主要指標の意味と計算式【早見表】</span></h2>
+<p>まずは主要な指標を一覧にします。英字の略語は、Cost（費用）、Rate（率）、Per（あたり）の組み合わせだと覚えると読み解きやすくなります。</p>
+<div class="tbl"><table><thead><tr><th>指標</th><th>意味</th><th>計算式</th><th>主に表すもの</th></tr></thead><tbody><tr><td>インプレッション</td><td>広告の表示回数</td><td>媒体が計測</td><td>配信の量</td></tr><tr><td>リーチ</td><td>広告を見た人数（重複なし）</td><td>媒体が計測</td><td>届いた人の数</td></tr><tr><td>フリークエンシー</td><td>1人あたりの平均表示回数</td><td>インプレッション ÷ リーチ</td><td>同じ人への当たり方</td></tr><tr><td>CPM</td><td>1,000回表示あたりの費用</td><td>広告費 ÷ インプレッション × 1,000</td><td>配信の仕入れ値</td></tr><tr><td>CTR</td><td>表示のうちクリックされた割合</td><td>クリック ÷ インプレッション × 100</td><td>クリエイティブの引き</td></tr><tr><td>CPC</td><td>1クリックあたりの費用</td><td>広告費 ÷ クリック</td><td>集客の単価</td></tr><tr><td>CVR</td><td>クリックのうち成果に至った割合</td><td>成果 ÷ クリック × 100</td><td>着地先（LP）の力</td></tr><tr><td>CPA</td><td>成果1件あたりの費用</td><td>広告費 ÷ 成果</td><td>獲得の効率</td></tr><tr><td>ROAS</td><td>広告費に対する売上の割合</td><td>広告経由の売上 ÷ 広告費 × 100</td><td>売上ベースの効率</td></tr></tbody></table></div>
+<h3>CPM・CTR・CPCは「クリックまで」の指標</h3>
+<p>CPMは配信の仕入れ値にあたる数字で、競合が多い時期やターゲットでは上がりやすくなります。CTRは広告が目に留まり、押したいと思わせられたかを表します。CPCはその2つの結果として決まる数字で、CPMが同じでもCTRが上がればCPCは下がります。</p>
+<h3>CVR・CPA・ROASは「成果」の指標</h3>
+<p>CVRは、クリック後の着地先がどれだけ成果につなげたかを表します。広告がいくら良くても、LPやフォームで離脱されればCVRは上がりません。CPAは多くの獲得型広告で最終的な評価軸になる指標で、<a href="/column/roas-basics/" class="in-link">ROAS</a>は購入金額が人によって異なるECなどでよく使われます。</p>
+<h3>似た言葉との違い</h3>
+<ul class="list"><li><strong>CPAとCPO</strong>：CPOは注文（Order）1件あたりの費用です。成果を「注文」に限定したCPAと考えるとわかりやすいでしょう</li><li><strong>ROASとROI</strong>：ROASは「売上」÷広告費、ROIは「利益」÷投資額です。ROASが高くても、原価が高い商品では利益が残らないことがあります</li><li><strong>CTRとCVR</strong>：分母が違います。CTRは表示回数、CVRはクリック数が分母です</li></ul>
+<h3>CPC・CPMは「課金方式」の名前でもある</h3>
+<p>CPCとCPMは、指標の名前であると同時に、広告費がどのタイミングで発生するかを表す言葉としても使われます。クリックされたときに費用が発生する方式はクリック課金（CPC課金）、表示回数に応じて費用が発生する方式はインプレッション課金（CPM課金）と呼ばれます。動画広告では、再生された回数に応じて課金するCPV（Cost Per View）が使われることもあります。</p>
+<p>どの方式で課金されていても、指標としてのCPCやCPMは計算できます。たとえばインプレッション課金の広告でも、広告費をクリック数で割ればCPCが出ます。選べる課金方式は媒体やキャンペーンの目的によって異なるため、管理画面で確認しておきましょう。</p>
+<h2 id="s3"><span class="h2__no">03</span><span class="h2__t">CPAはCPM・CTR・CVRの3つに分解できる</span></h2>
+<p>上の計算式を組み合わせると、CPAは次のように分解できます。</p>
+<ul class="list"><li>CPA ＝ CPC ÷ CVR</li><li>CPC ＝ CPM ÷ 1,000 ÷ CTR（CTRは小数で計算）</li></ul>
+<p>つまりCPAは、「表示の単価（CPM）」「クリックされやすさ（CTR）」「成果のつながりやすさ（CVR）」の3つで決まります。CPAが悪いときに、いきなり「予算を止める」「ターゲットを変える」と動くのではなく、まず3つのどれが悪いのかを確かめるのが近道です。</p>
+<h3>仮の数字で計算してみる</h3>
+<p>わかりやすくするため、仮の数字で計算してみます（実際の相場を示すものではありません）。</p>
+<div class="tbl"><table><thead><tr><th>項目</th><th>改善前</th><th>CTRを2倍にした場合</th><th>CVRを2倍にした場合</th></tr></thead><tbody><tr><td>広告費</td><td>10万円</td><td>10万円</td><td>10万円</td></tr><tr><td>インプレッション</td><td>10万回</td><td>10万回</td><td>10万回</td></tr><tr><td>CTR</td><td>1％</td><td>2％</td><td>1％</td></tr><tr><td>クリック</td><td>1,000回</td><td>2,000回</td><td>1,000回</td></tr><tr><td>CVR</td><td>1％</td><td>1％</td><td>2％</td></tr><tr><td>成果</td><td>10件</td><td>20件</td><td>20件</td></tr><tr><td>CPA</td><td>1万円</td><td>5,000円</td><td>5,000円</td></tr></tbody></table></div>
+<p>CTRを上げても、CVRを上げても、CPAは同じように半分になります。違うのは手を入れる場所です。CTRならクリエイティブ、CVRならLPやフォームが主な対象になります。</p>
+<aside class="note"><p class="note__label">Point</p><p>改善の打ち手は、3つの指標のうち「目標との差がいちばん大きいもの」から選ぶのが基本です。全部を同時に変えると、何が効いたのかがわからなくなります。</p></aside>
+<h2 id="s4"><span class="h2__no">04</span><span class="h2__t">CPAやCTRなどの数字が悪いときの診断表</span></h2>
+<p>レポートで気になる数字を見つけたときに、疑う場所と最初の打ち手を整理しました。迷ったら、上から順に確認してください。</p>
+<div class="tbl"><table><thead><tr><th>症状</th><th>まず疑う場所</th><th>最初の打ち手</th></tr></thead><tbody><tr><td>CPMが高い</td><td>ターゲットの狭さ、競合の多い時期、広告への反応の悪さ</td><td>ターゲットを広げる、反応の良いクリエイティブに寄せる</td></tr><tr><td>CTRが低い</td><td>訴求軸のずれ、冒頭（フック）の弱さ、配信面に合わない素材</td><td>訴求軸の違う案を2〜3本試す、配信面ごとに素材を作り分ける</td></tr><tr><td>CTRは高いがCVRが低い</td><td>広告とLPの内容の食い違い、LPの情報不足、フォームの負担</td><td>LPの冒頭を広告の訴求とそろえる、フォーム項目を減らす</td></tr><tr><td>CVRが急に落ちた</td><td>計測タグの外れ、フォームの不具合、LPの変更</td><td>テスト送信で計測とフォームの動作を確認する</td></tr><tr><td>フリークエンシーが高くCTRが下がってきた</td><td>同じ人への出しすぎ（広告の疲弊）</td><td>新しいクリエイティブを追加する、配信対象を広げる</td></tr><tr><td>CPAは良いが件数が増えない</td><td>配信量の上限、ターゲットの母数不足</td><td>予算を段階的に増やす、新しいターゲットを試す</td></tr></tbody></table></div>
+<p>CVRは広告とLPの両方の影響を受けます。LPの問題に見える数字でも、実は広告の訴求が期待のずれた人を連れてきていることがあります。LINE登録や問い合わせを成果にしている場合は、CPAが良くても、その先の反応や成約で止まっていることもあります。媒体の管理画面だけでは見えない部分なので、広告別にLPの離脱、LINEの反応、成約までを並べて見ると、直す場所を取り違えにくくなります。</p>
+<h3>「急に悪化した」ときは設定より先に計測を疑う</h3>
+<p>よくあるのが、成果が急にゼロ近くまで落ちたのに、原因は広告ではなく計測だったというケースです。LPやフォームを作り替えたときにタグが外れる、サンクスページのURLが変わる、といったことは珍しくありません。数字が急変したときは、配信設定を触る前に、テスト送信で計測が動いているかを確かめましょう。</p>
+<h2 id="s5"><span class="h2__no">05</span><span class="h2__t">管理画面で起きやすい読み違い：同じCTRでも数え方が違う</span></h2>
+<p>指標の名前が同じでも、媒体やツールによって数え方が違うことがあります。ここを知らないと、比べてはいけない数字を比べてしまいます。</p>
+<h3>クリックの種類が違う</h3>
+<p><a href="/column/meta-ad-basics/" class="in-link">Meta広告</a>の管理画面には、あらゆるクリックを含む指標と、リンク先へのクリックだけを数える指標が並んでいます。Metaのヘルプでも、リンククリックは広告主が指定したリンク先への移動を数えるもので、コメント欄の操作などは含まないと説明されています。プロフィールのタップやいいねまで含むクリックで計算したCTRは、リンククリックで計算したCTRより大きくなります。社内で「CTR」と言うときに、どちらを指すのかを決めておきましょう。</p>
+<h3>コンバージョン率が100％を超えることもある</h3>
+<p>Google広告のヘルプでは、コンバージョン率はコンバージョン数を広告のインタラクション数で割ったもので、複数のコンバージョンアクションを測定していると100％を超えることがあると説明されています。「問い合わせ」と「資料請求」を両方コンバージョンにしている場合などは、何を数えているかを確認してから数字を読む必要があります。</p>
+<h3>媒体の数字と自社の数字は一致しない</h3>
+<p>媒体の管理画面に表示される成果と、Googleアナリティクスなどの解析ツールや受注データの数字は、計測方法や「どの広告の成果とみなすか（アトリビューション）」の考え方が違うため、一致しないのが普通です。どちらが正しいかを議論するより、「予算の判断はこの数字で行う」と基準を決めておくほうが、運用はぶれません。</p>
+<h2 id="s6"><span class="h2__no">06</span><span class="h2__t">目標CPAの決め方：利益から逆算するテンプレ</span></h2>
+<p>CPAは低いほど良いように見えますが、本当に見るべきは「その金額で利益が残るか」です。目標CPAは、次の順番で逆算します。</p>
+<ul class="list"><li>1件の成果から得られる粗利を出す（売上 − 原価）</li><li>そのうち広告費にかけてよい上限を決める（これが上限CPA）</li><li>上限から、確保したい利益を差し引いて目標CPAにする</li></ul>
+<h3>問い合わせ型は「成約まで」をつなげて計算する</h3>
+<p>問い合わせや予約を成果にしている場合は、その先の商談化率と成約率もかけ合わせます。</p>
+<ul class="list"><li>上限CPA（問い合わせ1件）＝ 成約1件で許容できる広告費 × 商談化率 × 成約率</li></ul>
+<p>仮に、成約1件で30万円まで広告費をかけられ、問い合わせの半分が商談になり、商談の2割が成約するなら、問い合わせ1件にかけられる上限は30万円 × 0.5 × 0.2 ＝ 3万円です（数字は計算例です）。この計算をしておくと、「CPAが安い広告」と「成約につながる広告」が違うときに、正しく判断できます。</p>
+<h3>リピートがある商材はLTVで考える</h3>
+<p>サブスクリプションやリピート購入が多い商材では、初回購入だけで判断すると、本来は利益が出る広告を止めてしまうことがあります。1人の顧客が長期的にもたらす粗利（LTV）を踏まえて上限CPAを決めましょう。</p>
+<h2 id="s7"><span class="h2__no">07</span><span class="h2__t">広告の週次レポートのテンプレ：指標を並べる順番</span></h2>
+<p>指標を理解しても、レポートの並べ方がばらばらだと、毎週「どこを見ればいいか」を探すことになります。おすすめは、左から右へ「表示→クリック→成果→お金」の順に並べることです。</p>
+<div class="tbl"><table><thead><tr><th>列の順番</th><th>並べる指標</th><th>見るポイント</th></tr></thead><tbody><tr><td>1. 投下</td><td>広告費</td><td>予算どおりに使えているか</td></tr><tr><td>2. 表示</td><td>インプレッション、リーチ、フリークエンシー、CPM</td><td>配信量と仕入れ値に変化はないか</td></tr><tr><td>3. クリック</td><td>クリック、CTR、CPC</td><td>クリエイティブの反応が落ちていないか</td></tr><tr><td>4. 成果</td><td>コンバージョン、CVR、CPA</td><td>目標CPAとの差はどれくらいか</td></tr><tr><td>5. その先</td><td>商談・成約・売上、ROAS</td><td>事業の成果につながっているか</td></tr></tbody></table></div>
+<p>行は「キャンペーン別」「クリエイティブ別」「週別」など、比べたい単位で分けます。前の週との差を矢印や色で示しておくと、悪化した段階がひと目でわかり、先ほどの診断表にそのまま当てはめられます。</p>
+<p>媒体が1つでLPも1枚なら、この表は表計算ソフトで十分に自社で回せます。媒体やLPが増えると、数字の集計と受注データとの突き合わせに時間がかかるようになり、兼務の担当者だと「その先」の列から空欄になりがちです。集計に時間を取られて打ち手を考える時間がなくなっていないかを、ときどき確かめましょう。</p>
+<h3>媒体ごとに足しておきたい指標</h3>
+<p>SNS広告で動画を使う場合は、動画の再生数や、どこまで見られたかを示す視聴の指標も加えておくと、CTRが低い原因が「冒頭で離脱されている」のか「最後まで見られているのに押されない」のかを切り分けられます。指標の名前や定義は媒体ごとに異なるため、レポートの欄外に「この数字は何を数えているか」を一言書いておくと、社内での読み違いを防げます。</p>
+<h2 id="s8"><span class="h2__no">08</span><span class="h2__t">よくある質問</span></h2>
+<h3>CTRやCVRの「平均」はどれくらいですか？</h3>
+<p>媒体、業種、配信面、目的によって大きく違うため、ひとつの平均値はあまり参考になりません。他社の平均と比べるより、自社の過去の数字や、同じ条件で配信した別のクリエイティブと比べるほうが、判断に使える情報が得られます。</p>
+<h3>CPCとCPA、どちらを重視すべきですか？</h3>
+<p>成果を目的にした広告なら、最終的にはCPA（または成約単価）で判断します。CPCが安くても成果につながらないクリックばかりなら意味がありません。CPCは、CPAが悪いときに原因を探すための途中の指標として使うと便利です。</p>
+<h3>配信してすぐの数字で判断してもいいですか？</h3>
+<p>表示やクリックが少ない段階の数字は、偶然に大きく左右されます。配信前に「何件・何日たまったら判断する」と決めておき、それまでは大きな変更を控えるのが安全です。</p>
+<h3>レポートで最低限見るべき指標は？</h3>
+<p>まずはCPA（または成約単価）と成果の件数です。そのうえで、悪化したときに備えてCPM・CTR・CVRの3つを並べておけば、原因の当たりをすぐにつけられます。</p>
+<h2 id="s9" class="is-sum"><span class="h2__no">09</span><span class="h2__t">まとめ</span></h2>
+<ul class="list"><li>広告の指標は「表示→クリック→成果」の3段のどこを測っているかで理解する</li><li>CPAはCPM・CTR・CVRの3つに分解でき、目標との差が大きいものから直す</li><li>数字が急に悪化したときは、配信設定より先に計測とフォームを確認する</li><li>同じ名前の指標でも、クリックの種類や成果の数え方が媒体ごとに違う</li><li>目標CPAは利益から逆算し、問い合わせ型は商談化率・成約率までつなげて決める</li></ul>
+<p>指標を分解して読めるようになると、「なんとなく悪い」が「ここを直せばいい」に変わります。Lic.では、広告の数字を管理画面の中だけで終わらせず、LPや成約までつなげて見ることを大切にしています。</p>
+<p class="ref-head">参考</p>
+<ul class="ref"><li>Google 広告ヘルプ「コンバージョン率」 <a href="https://support.google.com/google-ads/answer/2684489?hl=ja" target="_blank" rel="noopener">https://support.google.com/google-ads/answer/2684489?hl=ja</a></li><li>Google 広告ヘルプ「平均コンバージョン単価」 <a href="https://support.google.com/google-ads/answer/6396841?hl=ja" target="_blank" rel="noopener">https://support.google.com/google-ads/answer/6396841?hl=ja</a></li><li>Google 広告ヘルプ「広告費用対効果の概要」 <a href="https://support.google.com/google-ads/answer/1722066?hl=ja" target="_blank" rel="noopener">https://support.google.com/google-ads/answer/1722066?hl=ja</a></li><li>Metaビジネスヘルプセンター「リンククリック」 <a href="https://ja-jp.facebook.com/business/help/659185130844708" target="_blank" rel="noopener">https://ja-jp.facebook.com/business/help/659185130844708</a></li></ul>
+    <p class="art-tags"><span>#CPA</span><span>#CPC</span><span>#CTR</span><span>#CVR</span><span>#広告指標</span><span>#広告運用</span></p>
+    
+    <aside class="art-author">
+      <p class="art-author__label">この記事を書いた人</p>
+      <p class="art-author__name">株式会社Lic. 編集部</p>
+      <p class="art-author__d">SNS広告・採用広告の運用と、LP・映像などのクリエイティブ制作を手がける株式会社Lic.の編集部です。日々の運用で得た知見をもとに、媒体の公式情報を出典として確認しながら執筆しています。</p>
+      <p class="art-author__links"><a href="/about/">会社概要</a><a href="/column/policy/">編集方針</a></p>
+    </aside>
+    <aside class="art-cv">
+      <p class="art-cv__en">Contact</p>
+      <p class="art-cv__t">広告運用・採用広告のご相談はLic.へ</p>
+      <p class="art-cv__d">採用SNS広告・リードSNS広告の運用から、インハウス化の支援まで。記事の内容を自社に当てはめるとどうなるか、一緒に考えます。</p>
+      <p class="art-cv__btns"><a href="/contact/" class="art-cv__btn">お問い合わせ<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a><a href="/business/#marketing" class="art-cv__btn art-cv__btn--line">マーケティング事業を見る<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a></p>
+    </aside>
+    <nav class="art-pn" aria-label="前後の記事"><a href="/column/ad-review-rejected/" class="art-pn__prev"><small>前の記事</small><span>広告審査に落ちる理由と対処法｜よくある10の原因と見直し方</span></a><a href="/column/kpi-tree/" class="art-pn__next"><small>次の記事</small><span>KPIツリーの作り方｜5ステップと広告の課題が見つかるテンプレ</span></a></nav>
+  </article>
+</div>
+<section class="sec sec--white sec--tight">
+  <div class="wrap">
+    <div class="sec-title sec-title--row rv">
+      <div><span class="eyebrow">Related</span><h2 class="h-ja">あわせて読みたい</h2></div>
+      <a href="/column/category/ads/" class="more"><span class="ja">Web広告の記事をもっと見る</span><span class="more__arrow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span></a>
+    </div>
+    <div class="cards">
+    <a href="/column/sns-ad-cpa-reduce/" class="card card--j rv">
+      <div class="card__img"><img src="/images/column/sns-ad-cpa-reduce-s.webp" alt="SNS広告のCPAを下げる順番｜3指標の切り分けと逆効果の打ち手" width="640" height="336" loading="lazy"></div>
+      <p class="card__meta"><span class="card__cat">Web広告</span><time datetime="2026-11-02">2026.11.02</time></p>
+      <h3 class="card__title">SNS広告のCPAを下げる順番｜3指標の切り分けと逆効果の打ち手</h3>
+    </a>
+    <a href="/column/numbers-we-watch/" class="card card--j rv rv-d1">
+      <div class="card__img"><img src="/images/column/numbers-we-watch-s.webp" alt="広告レポートの見方｜成果を正しく判断する10のチェックポイント" width="640" height="336" loading="lazy"></div>
+      <p class="card__meta"><span class="card__cat">Web広告</span><time datetime="2026-11-02">2026.11.02</time></p>
+      <h3 class="card__title">広告レポートの見方｜成果を正しく判断する10のチェックポイント</h3>
+    </a>
+    <a href="/column/cvr-improvement/" class="card card--j rv rv-d2">
+      <div class="card__img"><img src="/images/column/cvr-improvement-s.webp" alt="CVRの改善方法｜LP修正の前に見直す広告とのズレと12の打ち手" width="640" height="336" loading="lazy"></div>
+      <p class="card__meta"><span class="card__cat">Web広告</span><time datetime="2026-11-02">2026.11.02</time></p>
+      <h3 class="card__title">CVRの改善方法｜LP修正の前に見直す広告とのズレと12の打ち手</h3>
+    </a></div>
+  </div>
+</section>
+
+<section class="cta on-dark">
+  <a href="/contact/" class="cta__link" aria-label="お問い合わせページへ">
+    <div class="cta__bg"><img src="/images/cinema.jpg" alt="" loading="lazy"></div>
+    <div class="wrap cta__in">
+      <div class="cta__head rv">
+        <p class="cta__en">Contact</p>
+        <span class="cta__arrow" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span>
+      </div>
+      <div class="cta__side rv rv-d1">
+        <p class="cta__ja">お問い合わせ</p>
+        <p class="txt">ご相談やお見積りのご依頼など<br>お気軽にお問い合わせください。</p>
+      </div>
+    </div>
+  </a>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <div class="footer__id">
+          <a href="/" class="footer__logo" aria-label="株式会社Lic."><span class="logo-mark"></span></a>
+          <ul class="sns"><li><a href="https://x.com/licinc_official" target="_blank" rel="noopener" aria-label="X"><span class="sns__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 4h4.2l10.8 16h-4.2zM19.2 4l-6.1 7M10.9 13l-6.1 7"/></svg></span></a></li><li><a href="https://www.youtube.com/@lic.inc-official" target="_blank" rel="noopener" aria-label="YouTube"><span class="sns__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5.5" width="19" height="13" rx="3.5"/><path d="M10 9.2v5.6l4.8-2.8z"/></svg></span></a></li></ul>
+        </div>
+        <p class="footer__addr"><strong>株式会社Lic.</strong>〒154-0004<br>東京都世田谷区太子堂4丁目18番15号<br>TASUKI PRIME SANGENJAYA 3F-3</p>
+      </div>
+      <nav class="footer__col footer__col--menu" aria-label="フッターメニュー">
+        <ul class="footer__nav"><li><a href="/about/"><span class="en">About us</span></a></li><li><a href="/business/"><span class="en">Business</span></a></li><li><a href="/sustainability/"><span class="en">Sustainability</span></a></li><li><a href="/news/"><span class="en">News</span></a></li><li><a href="/recruit/"><span class="en">Recruit</span></a></li><li><a href="/column/"><span class="en">Column</span></a></li></ul>
+      </nav>
+    </div>
+    <div class="footer__bottom">
+      <small>© 2026 Lic. All Rights Reserved.</small>
+      <span class="footer__links"><a href="/privacy-policy/">プライバシーポリシー</a>
+      <a href="#" class="totop" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">Back to top<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a></span>
+    </div>
+  </div>
+</footer>
+<script src="/assets/main.js?v=20261126a"></script>
+</body>
+</html>

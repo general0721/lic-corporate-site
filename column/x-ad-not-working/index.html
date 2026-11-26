@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>X広告の成果が出ないときの切り分け方｜計測から見直す4段階｜株式会社Lic.</title>
+<link rel="canonical" href="https://lic-inc.co.jp/column/x-ad-not-working/">
+<meta property="og:site_name" content="株式会社Lic.">
+<meta property="og:locale" content="ja_JP">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://lic-inc.co.jp/#org", "name": "株式会社Lic.", "alternateName": "Lic.", "url": "https://lic-inc.co.jp/", "logo": "https://lic-inc.co.jp/images/favicon.png", "address": {"@type": "PostalAddress", "postalCode": "154-0004", "addressRegion": "東京都", "addressLocality": "世田谷区", "streetAddress": "太子堂4丁目18番15号 TASUKI PRIME SANGENJAYA 3F-3", "addressCountry": "JP"}, "founder": {"@type": "Person", "name": "野田貫太"}, "sameAs": ["https://x.com/licinc_official", "https://www.youtube.com/@lic.inc-official"]}, {"@type": "WebSite", "@id": "https://lic-inc.co.jp/#website", "url": "https://lic-inc.co.jp/", "name": "株式会社Lic.", "inLanguage": "ja", "publisher": {"@id": "https://lic-inc.co.jp/#org"}}]}</script>
+<meta name="description" content="X広告の成果が出ないときの原因を、計測、配信、クリエイティブ、遷移先の4段階で切り分ける方法を解説。症状別の判断表、公式ヘルプに基づく確認点、見直す順番、指標の記録シート、外部へ相談するときの整理例がわかります。">
+<meta property="og:title" content="X広告の成果が出ないときの切り分け方｜計測から見直す4段階｜株式会社Lic.">
+<meta property="og:description" content="X広告の成果が出ないときの原因を、計測、配信、クリエイティブ、遷移先の4段階で切り分ける方法を解説。症状別の判断表、公式ヘルプに基づく確認点、見直す順番、指標の記録シート、外部へ相談するときの整理例がわかります。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://lic-inc.co.jp/column/x-ad-not-working/">
+<meta property="og:image" content="https://lic-inc.co.jp/images/column/x-ad-not-working.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="/images/favicon.png">
+<link rel="apple-touch-icon" href="/images/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css?v=20261126a">
+<link rel="alternate" type="application/rss+xml" title="株式会社Lic. コラム" href="https://lic-inc.co.jp/column/feed.xml"><meta property="article:published_time" content="2026-11-02T09:00:00+09:00"><meta property="article:modified_time" content="2026-11-02T09:00:00+09:00"><meta property="article:section" content="Web広告"><meta property="article:tag" content="X広告"><meta property="article:tag" content="SNS広告"><meta property="article:tag" content="広告改善"><link rel="preload" as="image" href="/images/column/x-ad-not-working.webp" fetchpriority="high">
+</head>
+<body>
+
+<header class="header" id="header">
+  <a href="/" class="header__logo" aria-label="株式会社Lic. トップへ"><span class="logo-mark"></span></a>
+  <nav class="gnav" aria-label="メインメニュー"><ul><li><a href="/about/"><span class="flip"><span class="en">About us</span></span></a></li><li><a href="/business/"><span class="flip"><span class="en">Business</span></span></a></li><li><a href="/sustainability/"><span class="flip"><span class="en">Sustainability</span></span></a></li><li><a href="/news/"><span class="flip"><span class="en">News</span></span></a></li><li><a href="/recruit/"><span class="flip"><span class="en">Recruit</span></span></a></li><li><a href="/column/" aria-current="page"><span class="flip"><span class="en">Column</span></span></a></li></ul></nav>
+  <a href="/contact/" class="head-contact">Contact</a>
+  <button class="menu-btn" id="menuBtn" aria-label="メニュー" aria-expanded="false"><i></i><i></i></button>
+</header>
+<div class="drawer" aria-label="メニュー">
+  <ul><li><a href="/about/"><span class="en">About us</span><span class="ja">当社について</span></a></li><li><a href="/business/"><span class="en">Business</span><span class="ja">事業内容</span></a></li><li><a href="/sustainability/"><span class="en">Sustainability</span><span class="ja">サステナビリティ</span></a></li><li><a href="/news/"><span class="en">News</span><span class="ja">ニュース</span></a></li><li><a href="/recruit/"><span class="en">Recruit</span><span class="ja">リクルート</span></a></li><li><a href="/column/"><span class="en">Column</span><span class="ja">コラム</span></a></li></ul>
+  <a href="/contact/" class="btn btn--white">お問い合わせ<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
+</div>
+
+<main>
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "X広告の成果が出ないときの切り分け方｜計測から見直す4段階", "description": "X広告の成果が出ないときの原因を、計測、配信、クリエイティブ、遷移先の4段階で切り分ける方法を解説。症状別の判断表、公式ヘルプに基づく確認点、見直す順番、指標の記録シート、外部へ相談するときの整理例がわかります。", "image": {"@type": "ImageObject", "url": "https://lic-inc.co.jp/images/column/x-ad-not-working.jpg", "width": 1200, "height": 630}, "datePublished": "2026-11-02T09:00:00+09:00", "dateModified": "2026-11-02T09:00:00+09:00", "author": {"@type": "Organization", "name": "株式会社Lic. 編集部", "url": "https://lic-inc.co.jp/column/policy/"}, "publisher": {"@type": "Organization", "name": "株式会社Lic.", "url": "https://lic-inc.co.jp/", "logo": {"@type": "ImageObject", "url": "https://lic-inc.co.jp/images/favicon.png"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://lic-inc.co.jp/column/x-ad-not-working/"}, "articleSection": "Web広告", "keywords": "X広告,SNS広告,広告改善", "wordCount": 6986, "inLanguage": "ja", "isPartOf": {"@id": "https://lic-inc.co.jp/#website"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "配信を始めてどのくらいで判断すべきですか？", "acceptedAnswer": {"@type": "Answer", "text": "一律の期間は公式には確認できません。少なくとも確定前の数字で判断せず、許容CPAに対してどれだけ費用を使ったかを基準にしましょう。少額で件数が集まらない場合は、クリックやサイト訪問などの手前の指標で素材を比べ、最終的には成果の件数で確かめます。"}}, {"@type": "Question", "name": "予算を増やせば成果は出ますか？", "acceptedAnswer": {"@type": "Answer", "text": "原因によります。配信量が足りないだけなら効果が見込めますが、計測や遷移先に問題があるときに増やしても、同じ問題が大きくなるだけです。第4段階までの確認を終えてから検討するのが無難です。"}}, {"@type": "Question", "name": "一度にまとめて改善してはいけませんか？", "acceptedAnswer": {"@type": "Answer", "text": "配信が止まる、計測が壊れているといった明らかな問題はすぐ直してください。ただ、効果を見たい変更は、なるべく1つずつ行います。素材とLPを同時に変えると、改善しても理由がわからず、次に生かせません。"}}, {"@type": "Question", "name": "X広告自体が自社に合っていないこともありますか？", "acceptedAnswer": {"@type": "Answer", "text": "あります。切り分けを進めて計測、配信、素材、遷移先に大きな問題がなく、複数の切り口を試しても目標に届かなければ、媒体や商材の相性を検討する材料になります。ただ、確認が途中の段階では判断しないほうが無難です。"}}]}</script>
+<section class="art-head art-head--c">
+  <div class="wrap">
+    <div class="art-head__meta"><a href="/column/category/ads/" class="card__cat">Web広告</a><time datetime="2026-11-02">公開 2026.11.02</time><span>約12分で読めます</span></div>
+    <h1 class="art-head__title">X広告の成果が出ないときの切り分け方｜計測から見直す4段階</h1>
+    <p class="art-head__by">株式会社Lic. 編集部</p>
+  </div>
+</section>
+<nav class="crumbs wrap" aria-label="パンくずリスト"><ol><li><a href="/">ホーム</a></li><li><a href="/column/">コラム</a></li><li><a href="/column/category/ads/">Web広告</a></li><li><span aria-current="page">X広告の成果が出ないときの切り分け方｜計測から見直す4段階</span></li></ol></nav><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://lic-inc.co.jp/"}, {"@type": "ListItem", "position": 2, "name": "コラム", "item": "https://lic-inc.co.jp/column/"}, {"@type": "ListItem", "position": 3, "name": "Web広告", "item": "https://lic-inc.co.jp/column/category/ads/"}, {"@type": "ListItem", "position": 4, "name": "X広告の成果が出ないときの切り分け方｜計測から見直す4段階"}]}</script>
+<div class="wrap"><figure class="art-hero art-hero--c"><img src="/images/column/x-ad-not-working.webp" alt="X広告の成果が出ないときの切り分け方｜計測から見直す4段階" width="1200" height="630" fetchpriority="high"></figure></div>
+<div class="wrap art">
+  <nav class="art-toc" aria-label="目次">
+    <p class="art-toc__label">Contents ／ 目次</p>
+    <ol><li><a href="#s1">X広告の成果が出ないときに最初に決めること</a></li><li><a href="#s2">なぜ計測から見直すのか</a></li><li><a href="#s3">第1段階：計測を疑う</a></li><li><a href="#s4">第2段階：配信を疑う</a></li><li><a href="#s5">第3段階：クリエイティブを疑う</a></li><li><a href="#s6">第4段階：遷移先を疑う</a></li><li><a href="#s7">週に1回つける記録シート</a></li><li><a href="#s8">外部に相談するときに整理しておくこと</a></li><li><a href="#s9">よくある質問</a></li><li><a href="#s10">まとめ</a></li></ol>
+  </nav>
+  <article class="prose prose--c">
+<p><a href="/column/x-ad-basics/" class="in-link">X広告</a>の成果が出ないときは、計測、配信、クリエイティブ、遷移先の順に確認すると、原因を切り分けやすくなります。先に素材を変えたくなるものの、成果の数字そのものが正しくなければ、どの改善も判断できないためです。複数を同時に変えると原因がわからなくなるので、1段階ずつ進めます。症状別の判断表と、各段階の確認点、記録シートを順に説明します。</p>
+<h2 id="s1"><span class="h2__no">01</span><span class="h2__t">X広告の成果が出ないときに最初に決めること</span></h2>
+<p>調べ始める前に、「成果が出ない」の中身を言葉にします。同じ言葉でも、確認する場所がまったく違うからです。</p>
+<div class="tbl"><table><thead><tr><th>今の状態</th><th>疑う場所</th><th>最初に見る数字</th></tr></thead><tbody><tr><td>広告が表示されない、表示が急に減った</td><td>配信</td><td>インプレッション、消化金額、審査の状況</td></tr><tr><td>表示はされるがクリックされない</td><td>クリエイティブ、配信の相手</td><td>CTR、エンゲージメント、CPM</td></tr><tr><td>クリックはあるがサイトに来ない</td><td>遷移先の読み込み、計測</td><td>リンククリックとサイト訪問の差</td></tr><tr><td>サイトに来るが申し込まれない</td><td>遷移先、広告との内容のずれ</td><td>CVR、LPの離脱箇所</td></tr><tr><td>媒体の成果と社内の件数が合わない</td><td>計測</td><td>媒体のCV数と社内の申込数</td></tr><tr><td>件数はあるのに売上につながらない</td><td>配信の相手、訴求、受け皿の後工程</td><td>商談化率、成約率、LINEの反応</td></tr></tbody></table></div>
+<p>あわせて、比較する基準も決めておきます。目標<a href="/column/ad-metrics-guide/" class="in-link">CPA</a>に届いていないのか、以前より悪化したのか、始めたばかりで件数が少ないのかによって、次の行動が変わります。悪化なら「いつから」を特定し、同じ時期に何を変えたかを思い出すだけで、原因に近づくこともあります。</p>
+<h2 id="s2"><span class="h2__no">02</span><span class="h2__t">なぜ計測から見直すのか</span></h2>
+<p>見直す順番は、「前の段階が正しくないと、次の段階の判断ができない」ことを基準に決めます。</p>
+<p>1. <strong>計測</strong>：数字が信用できるか</p>
+<p>2. <strong>配信</strong>：狙った相手に、必要な量が届いているか</p>
+<p>3. <strong>クリエイティブ</strong>：届いた相手が反応しているか</p>
+<p>4. <strong>遷移先</strong>：反応した相手が行動を完了できるか</p>
+<p>配信や素材の良し悪しは、計測が正しい前提で初めて判断できます。逆に、計測が壊れたまま素材を入れ替えると、良い素材を止めてしまうかもしれません。ただし、広告が全く表示されないときだけは、配信の確認を先にしてください。</p>
+<h2 id="s3"><span class="h2__no">03</span><span class="h2__t">第1段階：計測を疑う</span></h2>
+<h3>成果を数える仕組みが動いているか</h3>
+<p>Xのウェブコンバージョンでは、XピクセルかコンバージョンAPIが必要です。公式ヘルプでは、ピクセルヘルパーでの動作確認や、イベントマネージャーでの状況確認を案内しています。自分で完了ページまで進み、次の点を見ます。</p>
+<ul class="list"><li>完了ページで該当のイベントが発火しているか</li><li>ベースコードがすべてのページに入っているか</li><li>同じ種類のコンバージョンを複数のイベントとして作っていないか</li><li>ピクセルとコンバージョンAPIを併用している場合、重複して数えないようconversion_idのパラメータをそろえているか</li></ul>
+<p>公式ヘルプでは、コンバージョンが欠けて見える原因として、コードの設置場所の誤りを挙げ、iframeなどの中に入れると別のドメインから発火して、ファーストパーティのCookieが使えなくなる場合があると説明しています。また、購入のような同じ種類のイベントを複数作ると信号が分かれ、成果に悪影響が出るおそれがあるとしています。</p>
+<h3>媒体と社内の数字の差を読む</h3>
+<p>媒体の数字と社内の数字は、完全には一致しません。Xの公式ヘルプの説明をもとに整理すると、主な理由は次のとおりです。</p>
+<div class="tbl"><table><thead><tr><th>差が出る場面</th><th>理由</th></tr></thead><tbody><tr><td>リンククリックよりサイト訪問が少ない</td><td>Xはクリック時点で数えるが、解析ツールはページが読み込まれて初めて数える</td></tr><tr><td>Xの成果が解析ツールより多い</td><td>Xの既定は操作後30日、表示後1日の期間で数えるため、解析ツールの数え方と異なることがある</td></tr><tr><td>直近の数字が後で変わる</td><td>レポートは配信から24〜48時間ほどで確定し、それまでは推定値</td></tr><tr><td>期間の設定を変えたら過去の数字も変わった</td><td>アトリビューション期間の変更は遡って反映される</td></tr></tbody></table></div>
+<p>差があること自体は普通です。確認したいのは、差の大きさが急に変わっていないかです。例：先月まで媒体の数字が社内の1.2倍だったのに今月は3倍になった、という変化があれば、計測の設定が変わった可能性を疑います。社内の申込データと週単位で並べておくと、こうした変化に気づきやすくなります。</p>
+<h2 id="s4"><span class="h2__no">04</span><span class="h2__t">第2段階：配信を疑う</span></h2>
+<h3>表示されないときの確認リスト</h3>
+<p>表示が少ない、または止まっているときは、Xの公式ヘルプが挙げる次の点を上から確認します。</p>
+<ul class="list"><li><strong>支払い</strong>：有効な支払い方法が登録されているか。与信の上限に達していないか</li><li><strong>審査</strong>：アカウントや投稿が審査で止まっていないか。クリエイティブの画面で状況を確認する</li><li><strong>入札と予算</strong>：入札額が低すぎないか</li><li><strong>ターゲティング</strong>：狭すぎる、広すぎる、条件が矛盾していないか</li><li><strong>広告グループの予算</strong>：キャンペーンの予算より先に上限に達していないか</li><li><strong>日付の範囲</strong>：管理画面の既定の表示は直近7日のため、配信期間外を見ていないか</li></ul>
+<p>最後の項目は見落としやすいところです。止まっているように見えて、表示の範囲が合っていないだけの場合があります。</p>
+<h3>届いている相手がずれていないか</h3>
+<p>配信量があっても、相手がずれていれば成果は出ません。ここで見るのは次の3点です。</p>
+<p><strong>目的と目標が欲しい成果と合っているか</strong>。公式ヘルプによると、ウェブサイト誘導のキャンペーンでは、サイト訪問を目標にすると訪問しそうな人に、リンクのクリックを目標にするとクリックしそうな人に配信されます。問い合わせが欲しいのにエンゲージメントの目的で出していれば、まずここを直します。</p>
+<p><strong>切り口を混ぜすぎていないか</strong>。公式の最適化の案内は、地域やデバイスに加えるオーディエンスの種類を1キャンペーン1つにすることを勧めています。キーワード、関心、フォロワー類似を同じ箱に入れると、どの切り口が効いたかを判断できません。</p>
+<p><strong>キャンペーン同士で競合していないか</strong>。公式の案内でも、ほぼ同じオーディエンスを狙う複数のキャンペーンは配信を奪い合い、成果が落ちる場合があると注意しています。キャンペーンを増やした後に悪化したなら、この可能性も見ます。</p>
+<p>また、すでに申し込んだ人を除外できているかも確認します。カスタムオーディエンスは除外にも使えます。公式では100ユーザー以上が使える条件とされています。</p>
+<h2 id="s5"><span class="h2__no">05</span><span class="h2__t">第3段階：クリエイティブを疑う</span></h2>
+<p>配信されていて計測も問題ないのにクリックが集まらないなら、素材を疑います。見るときは、最初と比べて下がっているのか、最初から低いのかを分けてください。</p>
+<div class="tbl"><table><thead><tr><th>症状</th><th>考えられる原因</th><th>次に試すこと</th></tr></thead><tbody><tr><td>最初は良かったがCTRが落ちてきた</td><td>同じ相手に同じ広告が繰り返し出ている</td><td>新しい素材を足す、切り口の違う訴求に入れ替える</td></tr><tr><td>最初からCTRが低い</td><td>冒頭で自分ごとと感じてもらえない、相手と訴求が合っていない</td><td>冒頭の1行、画像の最初の見え方を変えて比べる</td></tr><tr><td>いいねは多いがリンククリックが少ない</td><td>反応は取れているが、次の行動につながらない</td><td>何ができるページかを文面で明確にする</td></tr><tr><td>クリックは多いが申し込まれない</td><td>期待と遷移先の内容がずれている、興味本位のクリックが多い</td><td>広告の表現とLPの冒頭をそろえる（第4段階へ）</td></tr></tbody></table></div>
+<p>Xの公式ガイドは、常に3〜5個のクリエイティブを回すこと、頻繁に更新することを勧めています。アプリ向けの案内では少なくとも2週間ごとの更新という目安も示しています。表示が減ったときに新しい投稿へ入れ替えることも、公式の案内にあります。</p>
+<p>素材の検証で手間がかかるのは、作ることより比べ方です。1本ずつ全部を変えると、何が効いたのかがわかりません。例えば、「冒頭の1行だけ」を3案作り、画像は同じにして比べます。次は反応の良かった1行を残して画像を変えます。この順番で続けると、更新のたびに判断の材料が残ります。</p>
+<p>ただし、この作業は週単位で続くものです。1人の担当者が他の仕事と兼務だと、企画、制作、確認、配信設定のどこかで止まりがちです。今の体制で月に何本更新できるのかを、一度数えてみると、次の計画が現実的になります。</p>
+<h2 id="s6"><span class="h2__no">06</span><span class="h2__t">第4段階：遷移先を疑う</span></h2>
+<p>クリックはあるのに成果が増えないときは、広告の先を確認します。</p>
+<h3>クリックとサイト訪問の差を見る</h3>
+<p>Xの管理画面では、リンククリックに加えて、サイト訪問やランディングページビューなどの指標を列に追加できます。公式ヘルプでは、差が出る主な理由として読み込みの遅さと、ユーザーがサイトの読み込みを見て離れる行動を挙げています。差が以前より広がっているなら、読み込みの速度や、リンク先の設定を確認します。</p>
+<h3>広告とLPの冒頭がつながっているか</h3>
+<p>スマートフォンで自社の広告をタップし、最初に見える画面を確かめます。次の点を見ると、ずれが見つかりやすくなります。</p>
+<ul class="list"><li>広告で約束した内容が、最初の画面に出ているか</li><li>Xの文体で読んだ人が、急に別の会社の案内に来た印象を受けないか</li><li>申し込みまでの手順が多すぎないか</li><li>入力の途中で止まる箇所がないか</li></ul>
+<p>遷移先をLINEにしている場合は、さらに段階が増えます。友だち追加の数だけでは、広告の質を判断できません。追加後のメッセージへの反応、予約や問い合わせまでを追うと、広告で獲得した人の質が見えてきます。</p>
+<h3>件数はあるのに売上につながらない場合</h3>
+<p>成果地点より後の問題は、媒体の管理画面には表れません。問い合わせ後の商談化率や成約率を切り口別に分けると、「件数は多いが成約しない切り口」が見つかることがあります。ここまで見て初めて、広告を止めるべきか、受け皿や営業の流れを変えるべきかを判断できます。広告だけを直しても、受け皿がずれていれば成果は変わりません。</p>
+<h2 id="s7"><span class="h2__no">07</span><span class="h2__t">週に1回つける記録シート</span></h2>
+<p>原因の切り分けは、1回の点検より継続の記録で進みます。次の項目を週単位で並べると、どの段階で変化があったかが見えます。数字は記入のしかたを示す例です。</p>
+<div class="tbl"><table><thead><tr><th>項目</th><th>第1週（例）</th><th>第2週（例）</th><th>見る段階</th></tr></thead><tbody><tr><td>消化金額</td><td>7万円</td><td>7万円</td><td>配信</td></tr><tr><td>インプレッション</td><td>15万</td><td>14万</td><td>配信</td></tr><tr><td>CTR</td><td>1.0%</td><td>0.7%</td><td>クリエイティブ</td></tr><tr><td>リンククリック</td><td>1,500</td><td>980</td><td>クリエイティブ</td></tr><tr><td>サイト訪問</td><td>1,200</td><td>760</td><td>遷移先、計測</td></tr><tr><td>媒体のCV数</td><td>20</td><td>12</td><td>計測、遷移先</td></tr><tr><td>社内の申込数</td><td>18</td><td>11</td><td>計測</td></tr><tr><td>商談または予約の数</td><td>6</td><td>4</td><td>受け皿</td></tr><tr><td>今週変えたこと</td><td>素材Aを追加</td><td>変更なし</td><td>全体</td></tr></tbody></table></div>
+<p>この例では媒体と社内の数字の差は安定しており、計測の問題ではなさそうです。<a href="/column/ctr-improvement/" class="in-link">CTR</a>が下がっているので、素材の疲れを次に疑います。実際の判断は、件数の少なさや時期の影響も考えて行ってください。</p>
+<h3>判断を急がないための目安</h3>
+<p>件数が少ない段階で結論を出すと、偶然の差に振り回されます。公式に一律の基準は確認できなかったため、次のような社内の基準を先に決めておく方法が現実的です。</p>
+<ul class="list"><li>例：同じ広告グループで消化が<a href="/column/target-cpa/" class="in-link">目標CPA</a>の3倍を超えても成果が0件なら見直す</li><li>例：確定前の数字を避けるため、前々日までの数字で判断する</li><li>例：1回の見直しで変える項目は1つにする</li></ul>
+<p>倍率は社内で決める仮の例です。予算や単価に合わせて調整してください。</p>
+<h2 id="s8"><span class="h2__no">08</span><span class="h2__t">外部に相談するときに整理しておくこと</span></h2>
+<p>自力で切り分けを進めても、広告、LP、LINEの数字が別々のツールや別々の担当にあると、つなげて読むのに時間がかかります。社内で続けるか外部の意見を入れるかは、今回の点検にどれだけ時間がかかったかで判断できます。</p>
+<p>現状を見てもらうときは、次のように伝えると話が早く進みます。数字は仮のものです。</p>
+<aside class="note"><p class="note__label">Point</p><p>例：X広告を2か月配信しています。成果は資料請求で、目標CPAは1万円、現在は約1万8千円です。計測は完了ページのピクセルで動作を確認済みです。媒体のCV数と社内の件数の差は1割程度です。CTRは最初の月の1.0%から0.7%に低下し、素材の更新は1か月前が最後です。LPのCVRは2%で変化していません。素材と配信の切り口、どちらを先に見直すべきか意見を聞きたいです。</p></aside>
+<h2 id="s9"><span class="h2__no">09</span><span class="h2__t">よくある質問</span></h2>
+<h3>配信を始めてどのくらいで判断すべきですか？</h3>
+<p>一律の期間は公式には確認できません。少なくとも確定前の数字で判断せず、許容CPAに対してどれだけ費用を使ったかを基準にしましょう。少額で件数が集まらない場合は、クリックやサイト訪問などの手前の指標で素材を比べ、最終的には成果の件数で確かめます。</p>
+<h3>予算を増やせば成果は出ますか？</h3>
+<p>原因によります。配信量が足りないだけなら効果が見込めますが、計測や遷移先に問題があるときに増やしても、同じ問題が大きくなるだけです。第4段階までの確認を終えてから検討するのが無難です。</p>
+<h3>一度にまとめて改善してはいけませんか？</h3>
+<p>配信が止まる、計測が壊れているといった明らかな問題はすぐ直してください。ただ、効果を見たい変更は、なるべく1つずつ行います。素材とLPを同時に変えると、改善しても理由がわからず、次に生かせません。</p>
+<h3>X広告自体が自社に合っていないこともありますか？</h3>
+<p>あります。切り分けを進めて計測、配信、素材、遷移先に大きな問題がなく、複数の切り口を試しても目標に届かなければ、媒体や商材の相性を検討する材料になります。ただ、確認が途中の段階では判断しないほうが無難です。</p>
+<h2 id="s10" class="is-sum"><span class="h2__no">10</span><span class="h2__t">まとめ</span></h2>
+<ul class="list"><li>まず「成果が出ない」の中身を、数字の状態で言葉にする</li><li>見直す順番は計測、配信、クリエイティブ、遷移先。表示が全く出ないときだけ配信を先に確認する</li><li>媒体と社内の数字の差は普通にあり、差の変化を見る</li><li>素材は一度に全部変えず、比べる要素を1つにする</li><li>週次の記録で、変えたことと数字の変化を並べる</li></ul>
+<p>Lic.では、X広告の数字をLPやLINEの反応までつなげて読み、広告と受け皿を分けずに見直すことを大切にしています。</p>
+<p class="ref-head">参考</p>
+<ul class="ref"><li>X Business「Why aren&#x27;t my ads receiving impressions?」 <a href="https://business.x.com/en/help/troubleshooting/why-arent-my-ads-receiving-impressions" target="_blank" rel="noopener">https://business.x.com/en/help/troubleshooting/why-arent-my-ads-receiving-impressions</a></li><li>X Business「Intro to campaign optimization」 <a href="https://business.x.com/en/help/campaign-editing-and-optimization/intro-to-optimizing" target="_blank" rel="noopener">https://business.x.com/en/help/campaign-editing-and-optimization/intro-to-optimizing</a></li><li>X Business「X Ads campaigns 101」 <a href="https://business.x.com/en/help/campaign-setup/campaigns-101" target="_blank" rel="noopener">https://business.x.com/en/help/campaign-setup/campaigns-101</a></li><li>X Business「Optimizing app installs or re-engagements」 <a href="https://business.x.com/en/help/campaign-editing-and-optimization/optimizing-app-campaigns" target="_blank" rel="noopener">https://business.x.com/en/help/campaign-editing-and-optimization/optimizing-app-campaigns</a></li><li>X Business「Common analytics discrepancies」 <a href="https://business.x.com/en/help/campaign-measurement-and-analytics/common-analytics-discrepancies" target="_blank" rel="noopener">https://business.x.com/en/help/campaign-measurement-and-analytics/common-analytics-discrepancies</a></li><li>X Business「Create a website conversions campaign」 <a href="https://business.x.com/en/help/campaign-setup/create-website-conversions-campaign" target="_blank" rel="noopener">https://business.x.com/en/help/campaign-setup/create-website-conversions-campaign</a></li><li>X Business「Create a website traffic campaign」 <a href="https://business.x.com/en/help/campaign-setup/create-a-website-traffic-campaign" target="_blank" rel="noopener">https://business.x.com/en/help/campaign-setup/create-a-website-traffic-campaign</a></li><li>X ヘルプセンター「Optimizing for website traffic campaigns」 <a href="https://help.x.com/en/business-and-advertising/optimizing-website-traffic-campaigns" target="_blank" rel="noopener">https://help.x.com/en/business-and-advertising/optimizing-website-traffic-campaigns</a></li><li>X Business「Conversion tracking for websites」 <a href="https://business.x.com/en/help/campaign-measurement-and-analytics/conversion-tracking-for-websites" target="_blank" rel="noopener">https://business.x.com/en/help/campaign-measurement-and-analytics/conversion-tracking-for-websites</a></li><li>X ヘルプセンター「About Conversion Tracking」 <a href="https://help.x.com/en/business-and-advertising/about-conversion-tracking" target="_blank" rel="noopener">https://help.x.com/en/business-and-advertising/about-conversion-tracking</a></li><li>X Business「X Pixel Helper」 <a href="https://business.x.com/en/help/troubleshooting/faqs-about-pixels" target="_blank" rel="noopener">https://business.x.com/en/help/troubleshooting/faqs-about-pixels</a></li><li>X Business「Custom Audiences」 <a href="https://business.x.com/en/help/campaign-setup/campaign-targeting/custom-audiences" target="_blank" rel="noopener">https://business.x.com/en/help/campaign-setup/campaign-targeting/custom-audiences</a></li></ul>
+    <p class="art-tags"><span>#X広告</span><span>#SNS広告</span><span>#広告改善</span></p>
+    
+    <aside class="art-author">
+      <p class="art-author__label">この記事を書いた人</p>
+      <p class="art-author__name">株式会社Lic. 編集部</p>
+      <p class="art-author__d">SNS広告・採用広告の運用と、LP・映像などのクリエイティブ制作を手がける株式会社Lic.の編集部です。日々の運用で得た知見をもとに、媒体の公式情報を出典として確認しながら執筆しています。</p>
+      <p class="art-author__links"><a href="/about/">会社概要</a><a href="/column/policy/">編集方針</a></p>
+    </aside>
+    <aside class="art-cv">
+      <p class="art-cv__en">Contact</p>
+      <p class="art-cv__t">広告運用・採用広告のご相談はLic.へ</p>
+      <p class="art-cv__d">採用SNS広告・リードSNS広告の運用から、インハウス化の支援まで。記事の内容を自社に当てはめるとどうなるか、一緒に考えます。</p>
+      <p class="art-cv__btns"><a href="/contact/" class="art-cv__btn">お問い合わせ<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a><a href="/business/#marketing" class="art-cv__btn art-cv__btn--line">マーケティング事業を見る<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a></p>
+    </aside>
+    <nav class="art-pn" aria-label="前後の記事"><a href="/column/instagram-ad-not-working/" class="art-pn__prev"><small>前の記事</small><span>Instagram広告が効果ない4つの原因｜見直す順番</span></a><a href="/column/line-oa-build-cost/" class="art-pn__next"><small>次の記事</small><span>LINE公式アカウント構築の費用｜作業範囲と公式料金との違い</span></a></nav>
+  </article>
+</div>
+<section class="sec sec--white sec--tight">
+  <div class="wrap">
+    <div class="sec-title sec-title--row rv">
+      <div><span class="eyebrow">Related</span><h2 class="h-ja">あわせて読みたい</h2></div>
+      <a href="/column/category/ads/" class="more"><span class="ja">Web広告の記事をもっと見る</span><span class="more__arrow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span></a>
+    </div>
+    <div class="cards">
+    <a href="/column/tiktok-ad-not-working/" class="card card--j rv">
+      <div class="card__img"><img src="/images/column/tiktok-ad-not-working-s.webp" alt="TikTok広告が効果ない原因4つ｜向かない商材の見分け方も解説" width="640" height="336" loading="lazy"></div>
+      <p class="card__meta"><span class="card__cat">Web広告</span><time datetime="2026-11-02">2026.11.02</time></p>
+      <h3 class="card__title">TikTok広告が効果ない原因4つ｜向かない商材の見分け方も解説</h3>
+    </a>
+    <a href="/column/x-ad-agency/" class="card card--j rv rv-d1">
+      <div class="card__img"><img src="/images/column/x-ad-agency-s.webp" alt="X広告の運用代行で見る6つの基準｜自社運用との分かれ目と質問例" width="640" height="336" loading="lazy"></div>
+      <p class="card__meta"><span class="card__cat">Web広告</span><time datetime="2026-11-02">2026.11.02</time></p>
+      <h3 class="card__title">X広告の運用代行で見る6つの基準｜自社運用との分かれ目と質問例</h3>
+    </a>
+    <a href="/column/sns-ad-cpa-reduce/" class="card card--j rv rv-d2">
+      <div class="card__img"><img src="/images/column/sns-ad-cpa-reduce-s.webp" alt="SNS広告のCPAを下げる順番｜3指標の切り分けと逆効果の打ち手" width="640" height="336" loading="lazy"></div>
+      <p class="card__meta"><span class="card__cat">Web広告</span><time datetime="2026-11-02">2026.11.02</time></p>
+      <h3 class="card__title">SNS広告のCPAを下げる順番｜3指標の切り分けと逆効果の打ち手</h3>
+    </a></div>
+  </div>
+</section>
+
+<section class="cta on-dark">
+  <a href="/contact/" class="cta__link" aria-label="お問い合わせページへ">
+    <div class="cta__bg"><img src="/images/cinema.jpg" alt="" loading="lazy"></div>
+    <div class="wrap cta__in">
+      <div class="cta__head rv">
+        <p class="cta__en">Contact</p>
+        <span class="cta__arrow" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span>
+      </div>
+      <div class="cta__side rv rv-d1">
+        <p class="cta__ja">お問い合わせ</p>
+        <p class="txt">ご相談やお見積りのご依頼など<br>お気軽にお問い合わせください。</p>
+      </div>
+    </div>
+  </a>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <div class="footer__id">
+          <a href="/" class="footer__logo" aria-label="株式会社Lic."><span class="logo-mark"></span></a>
+          <ul class="sns"><li><a href="https://x.com/licinc_official" target="_blank" rel="noopener" aria-label="X"><span class="sns__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 4h4.2l10.8 16h-4.2zM19.2 4l-6.1 7M10.9 13l-6.1 7"/></svg></span></a></li><li><a href="https://www.youtube.com/@lic.inc-official" target="_blank" rel="noopener" aria-label="YouTube"><span class="sns__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5.5" width="19" height="13" rx="3.5"/><path d="M10 9.2v5.6l4.8-2.8z"/></svg></span></a></li></ul>
+        </div>
+        <p class="footer__addr"><strong>株式会社Lic.</strong>〒154-0004<br>東京都世田谷区太子堂4丁目18番15号<br>TASUKI PRIME SANGENJAYA 3F-3</p>
+      </div>
+      <nav class="footer__col footer__col--menu" aria-label="フッターメニュー">
+        <ul class="footer__nav"><li><a href="/about/"><span class="en">About us</span></a></li><li><a href="/business/"><span class="en">Business</span></a></li><li><a href="/sustainability/"><span class="en">Sustainability</span></a></li><li><a href="/news/"><span class="en">News</span></a></li><li><a href="/recruit/"><span class="en">Recruit</span></a></li><li><a href="/column/"><span class="en">Column</span></a></li></ul>
+      </nav>
+    </div>
+    <div class="footer__bottom">
+      <small>© 2026 Lic. All Rights Reserved.</small>
+      <span class="footer__links"><a href="/privacy-policy/">プライバシーポリシー</a>
+      <a href="#" class="totop" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">Back to top<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a></span>
+    </div>
+  </div>
+</footer>
+<script src="/assets/main.js?v=20261126a"></script>
+</body>
+</html>

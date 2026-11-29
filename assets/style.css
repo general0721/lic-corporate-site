@@ -940,3 +940,24 @@ svg{width:1em;height:1em;fill:none;stroke:currentColor;stroke-width:1.5;stroke-l
 .vals--text .val{display:block;border-top:1px solid var(--line);padding-top:clamp(24px,3vw,40px)}
 .vals--text .val__body{max-width:none}
 @media (max-width:900px){.vals--text{grid-template-columns:1fr;gap:40px}}
+
+/* ---------- Column：この記事の要点・テーマの記事 ---------- */
+.prose--c .art-sum{margin:2.4em 0 .4em;padding:clamp(24px,3vw,32px);border:1px solid var(--ink);display:flex;flex-direction:column;gap:14px}
+.prose--c .art-sum__label,.prose--c .art-series__label{font-size:11px;font-weight:700;letter-spacing:.16em;color:var(--mute)}
+.prose--c .art-sum ul{display:flex;flex-direction:column;gap:10px;font-size:15px;line-height:1.9}
+.prose--c .art-sum li{position:relative;padding-left:22px}
+.prose--c .art-sum li::before{content:"";position:absolute;left:2px;top:1em;width:8px;height:1px;background:currentColor}
+.prose--c .art-sum__foot{font-size:12px;line-height:1.8;color:var(--mute);padding-top:12px;border-top:1px solid var(--line)}
+.prose--c .art-series{margin:3em 0 1em;padding-top:20px;border-top:1px solid var(--ink);display:flex;flex-direction:column;gap:12px}
+.prose--c .art-series ol{display:flex;flex-direction:column;counter-reset:sr}
+.prose--c .art-series li{counter-increment:sr;display:flex;align-items:baseline;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);font-size:14px;font-weight:700;line-height:1.7}
+.prose--c .art-series li::before{content:counter(sr,decimal-leading-zero);font-family:var(--serif);font-weight:500;color:var(--mute);flex:none}
+.prose--c .art-series li a{text-decoration:none}
+.prose--c .art-series li a:hover{opacity:.6}
+.prose--c .art-series li span{color:var(--mute)}
+.prose--c .art-series small{margin-left:auto;flex:none;font-size:11px;font-weight:400;color:var(--mute);letter-spacing:.08em}
+
+/* ---------- トップ：コラム4本 ---------- */
+.cards--4{grid-template-columns:repeat(4,1fr)}
+@media(max-width:1100px){.cards--4{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:860px){.cards--4{grid-template-columns:1fr}}
